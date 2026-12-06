@@ -1,0 +1,68 @@
+# EP18 · Tus llaves
+
+**Estado:** por hacer · necesita tomas. **Duración objetivo:** unos 2:20.
+**Formato:** metáfora corta (los primeros 20 s) + demo con cuatro pasos.
+
+## Gancho
+«¿Dejarías la llave de tu negocio debajo del felpudo? Eso es lo que hace tu código cuando pegas una clave dentro.»
+
+## Negocio de ejemplo: inmobiliaria (ficticia: «Pisos Brisa»)
+Su app usa una clave de la API de Claude para escribir los anuncios y otra de Gmail para mandar las visitas. Alguien la
+programó con las claves pegadas en `config.js` y subió el proyecto a GitHub.
+
+## Recorrido
+1. **Metáfora:** felpudo que se levanta, llave dorada con la etiqueta `sk-ant-…FICTICIA`.
+2. **Qué es una llave aquí:** claves de API, contraseñas y tokens. Quien la tiene entra como si fueras tú y gasta
+   a tu nombre.
+3. **Paso uno · `.env`:** las llaves salen del código y van a un archivo aparte.
+4. **Paso dos · `.gitignore`:** ese archivo no se sube nunca (se ve `git status` sin el `.env`).
+5. **Paso tres · `.env.example`:** una copia con los nombres y sin los valores, para saber qué falta.
+6. **Paso cuatro · Si se escapa:** no basta con borrarla del código, porque queda en el historial. Se **revoca** en
+   la consola y se crea otra.
+7. **Extra con Claude Code:** que Claude tampoco lea el `.env`, con la regla `Read(./.env)` en las reglas de deny.
+   Desmiente un mito: el archivo `.claudeignore` no sirve para esto.
+
+## Detalle propio
+El repositorio de esta serie es público. Se puede contar en primera persona: «mi repositorio es público, así que
+esto me lo aplico yo el primero».
+
+## Escenas clave
+| Momento | Qué se ve |
+|---|---|
+| Felpudo | Felpudo 3D con «BIENVENIDO»; se levanta y aparece la llave |
+| El viaje | La llave sale del portátil, entra en el logo de GitHub y aparecen siluetas que la buscan |
+| `.env` | La línea de la clave se recorta del código y cae dentro de una caja fuerte con la etiqueta `.env` |
+| `.gitignore` | Una barrera tipo parking que no deja pasar a la caja fuerte hacia GitHub |
+| Revocar | La llave se parte en dos y aparece una nueva |
+
+## Piezas visuales propias
+- `Felpudo` y `CajaFuerte`.
+- `Barrera` (parking) para el `.gitignore`.
+
+## Logos e imágenes
+| NECESITA | ESTADO |
+|---|---|
+| logo_github, logo_github_gato, logo_git | TIENES |
+| logo_vscode, logo_claude_code | TIENES |
+| logo_anthropic (consola de claves) | TIENES |
+| logo_gmail | TIENES |
+| Icono llave, candado (linea-coral) | TIENES |
+| Captura de la consola de claves de Anthropic | Hay referencias en `imagenes/referencias/` · se recrea |
+
+## Tomas (con claves ficticias)
+- `toma_01`: en Visual Studio Code, crear `.env` con `CLAUDE_API_KEY=sk-ant-FICTICIA-123`.
+- `toma_02`: crear `.gitignore` con `.env` dentro.
+- `toma_03`: terminal con `git status`: el `.env` no aparece.
+- `toma_04`: crear `.env.example` con los nombres sin valores.
+- `toma_05` (opcional): `/permissions` y añadir `Read(./.env)` en deny.
+
+## Qué comprobar
+- La regla `Read(./.env)` y que `.claudeignore` no tiene efecto: code.claude.com/docs/en/permissions (vista el
+  6 dic 2026).
+- La protección de GitHub que bloquea claves al subir (push protection) y si está activa por defecto en repos
+  públicos: docs.github.com, en «secret scanning».
+- Cómo se revoca una clave en la consola de Anthropic: docs.claude.com.
+- No decir en cuántos minutos encuentran una clave los bots, salvo que haya una fuente seria.
+
+## Avance
+«En el siguiente episodio, qué dejas hacer a Claude sin preguntarte.»

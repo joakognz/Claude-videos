@@ -1,0 +1,77 @@
+Eres un motion designer senior que trabaja con Remotion. Vas a construir UN reel vertical del episodio 14 de la serie "Máster de Claude Code" de AIgencyx Labs. Público: dueños de negocio y gente que quiere aprender a usar Claude Code. Este episodio abre el MÓDULO 2 · CIBERSEGURIDAD: anuncia el resultado de la votación y presenta la estructura del módulo. Tono: revelación con tensión al principio, cercano y sincero en el medio, claro y ordenado en la estructura.
+
+PASO 0 — ANTES DE GENERAR NADA
+1. Comprueba que existen todos los archivos del manifiesto. Lista los que faltan.
+2. Calcula la duración real del audio. Si supera 180 s, avísame.
+3. Si hay dudas que BLOQUEAN el trabajo (un archivo que falta, un logo que no tienes), pregúntalas todas juntas en una sola lista numerada.
+4. No hace falta que me pidas confirmación para empezar: si no hay dudas bloqueantes, empieza directamente. Si las hay, espera solo esas respuestas y sigue.
+
+CONFIG
+{ "serie":"Máster de Claude Code","episodio":14,"total":50,"handle":"@aigencyx.labs","resolucion":"1080x1920","fps":30,
+ "estilo":{"fondo":"#0B0D12","acento":"#D97757","texto":"#FFFFFF","tipografia":"sans moderna + titulares condensados en mayúsculas","look":"3D macro / pizarra, iconos planos, sellos inclinados"},
+ "audio":"voz_ep14.mp3","timestamps":"ts_ep14.json",
+ "cta":{"tipo":"comentario","texto":"Comenta qué es lo que más te preocupa de la seguridad de tu negocio"},
+ "avance":{"titulo":"EP.15 · QUÉ SON LAS SKILLS","subtitulo":"Y por qué todo el mundo habla de ellas"},"cierre":"Sígueme para no perdértelo." }
+
+ASSETS (usa SOLO estos archivos; NUNCA redibujes ni inventes un logo de marca; si falta uno, pregúntame)
+Logos: logo_claude, logo_claude_code, logo_github, logo_vscode, logo_drive, logo_aigencyx
+Imágenes: resultado_votacion.png (historia real con el resultado: NO cambies ningún número)
+Iconos planos coral que debes dibujar tú: documento SKILL.md con una línea oculta en rojo, árbol de carpetas, urna de votación, sobre que se abre, escudo con candado, llave, archivo ".env" con candado, panel de interruptores (permisos), ficha de cliente con candado, nube con flecha circular (copia de seguridad), lupa sobre código, tienda pequeña (negocio local), etiqueta "skill", carpeta de recursos, bocadillo de comentario.
+Tomas: ninguna.
+Audio: voz_ep14.mp3, ts_ep14.json (timestamps por palabra), musica.mp3 (opcional).
+
+IMÁGENES Y LOGOS (OBLIGATORIO)
+Cada escena donde se nombre una marca, herramienta o concepto con imagen debe mostrar el logo o la imagen que adjunto, en el momento exacto en que se dice. Usa muchos, de forma visible y con animación (entrada con spring, escalonados). No dibujes ni inventes logos ni imágenes de marcas: solo mis archivos. Si necesitas uno que no te he pasado, pídemelo y espera.
+
+ORIGINALIDAD
+Composición, escenas y animaciones propias. No reutilices escenas del EP13: aquí no hay cartas ni caja de herramientas.
+
+INTRO (máx. 4 s) — EMPIEZA CON TENSIÓN
+0:00 "Habéis votado. Ciento noventa y nueve votos": pantalla negra; un contador sube de 0 a 199 a toda velocidad. Detrás, la cuadrícula 10x5 de 50 cuadrados aparece tenue, con 1-13 encendidos y el 14 palpitando.
+0:04 "va a ser…": silencio visual de medio segundo: un sobre cerrado en el centro, que tiembla.
+0:06 "Seguridad.": el sobre se abre de golpe, sale la palabra "SEGURIDAD" enorme en coral y aparece el escudo con candado detrás. Destello. Entra el título: logo_claude a la izquierda, logo_claude_code a la derecha, "MÁSTER DE CLAUDE CODE" y badge "EP.14 · MÓDULO 2".
+
+ESCENAS (tiempos orientativos; mandan los timestamps)
+0:08 — Resultado: resultado_votacion.png inclinada y, al lado, las cinco barras dibujadas creciendo en el orden en que se nombran (59, 53, 42, 23, 22). La de Seguridad en coral; la de Apps con un sello pequeño "A 6 VOTOS".
+0:20 — "lo que menos domino… lo vamos a aprender juntos": fondo oscuro, frase grande palabra a palabra. Dos siluetas planas (tú y el espectador) que se ponen una al lado de la otra mirando el mismo escudo. Sello "APRENDEMOS JUNTOS".
+0:30 — "nada es cien por cien seguro": un "100 %" grande que se tacha con una raya coral y se convierte en "REDUCIR RIESGOS". Sello "REGLA DE ORO".
+0:38 — "Así va a ser el módulo dos": un mapa vertical con dos tramos unidos por una línea (como un camino). Cada casilla se enciende cuando la voz la nombra.
+  TRAMO A · SKILLS (sello "3 EPISODIOS"), tres tarjetas grandes:
+  EP.15 · QUÉ SON — documento SKILL.md con una etiqueta "skill"; logo_claude_code al lado.
+  EP.16 · CÓMO SE CREAN — el mismo documento escribiéndose línea a línea.
+  EP.17 · CÓMO ATACAN — el documento gira y por detrás asoma una línea en rojo que se esconde; sello "OJO". Esta tarjeta, con el acento más fuerte.
+  TRAMO B · LO BÁSICO CON CLAUDE CODE, cinco casillas más pequeñas:
+  LLAVES — llave + archivo ".env" que se cierra con candado; logo_github aparece y un "NO" coral lo bloquea (la llave rebota y no sube).
+  PERMISOS — panel de interruptores; uno se apaga, otro muestra "PREGUNTAR ANTES".
+  DATOS DE CLIENTES — ficha de cliente; los campos que sobran se borran.
+  COPIAS DE SEGURIDAD — nube con flecha circular; un archivo se rompe y vuelve entero.
+  REVISIÓN — lupa recorriendo código; dos avisos que se convierten en checks.
+  Al terminar, zoom out: se ve el camino completo, los dos tramos encendidos.
+1:38 — "sin tecnicismos": tienda local y portátil con logo_vscode.
+1:42 — "he mejorado los recursos… actualizado su estructura… enlace en mi perfil": sello "NOVEDAD"; carpeta de recursos con logo_drive que se abre en un árbol ordenado: Módulo 0 · Módulo 1 · Módulo 2, y dentro de un episodio tres miniaturas (esquema, guía de texto, guía visual). Flecha hacia un icono de perfil.
+1:52 — CTA: bocadillo de comentario donde se teclea "¿Qué es lo que más te preocupa?". Debajo, tres ejemplos que aparecen y se van: "mis contraseñas", "los datos de clientes", "que me hackeen la web".
+1:59 — Avance: cuadrícula de 50 con el 15 palpitando en coral; tarjeta "EP.15 · QUÉ SON LAS SKILLS · Y por qué todo el mundo habla de ellas".
+2:02 — Cierre: logo_aigencyx + "@aigencyx.labs" + botón "Seguir" que se pulsa.
+
+ANIMACIÓN
+- Tiempos derivados de los timestamps por palabra, nunca a ojo.
+- Subtítulos arriba, palabra a palabra, palabra activa en caja coral #D97757.
+- Intro y resultado con ritmo rápido (cortes de 1-2 s, zoom de golpe en "Seguridad"); el tramo de "aprenderlo juntos" más pausado; la estructura, limpia y ordenada.
+- Solo spring, interpolate y Easing. Prohibido CSS transitions y setTimeout.
+- Transiciones con @remotion/transitions. Logos con spring escalonado.
+- Sellos "EP.15", "EP.16", "EP.17" en el tramo de skills y "LO BÁSICO" en el segundo tramo.
+- Música (si la hay) a -20 dB con ducking bajo la voz; que baje casi a cero en el medio segundo antes de "Seguridad".
+- Marca de agua con el handle, badge "EP.14/50" y barra de progreso.
+
+SONIDOS (igual que en el EP10 y el EP13)
+Efectos de sonido SOLO de mi librería del repo privado de GitHub joakognz/sonidos-videos (copia local: C:\Users\micue\Documents\sonidos-videos). Nunca sintetices ni inventes sonidos. Usa la skill real-sfx con --ui library (sin sus sonidos de interfaz sintetizados).
+1. Al diseñar las escenas, lista cada evento visual con su fotograma y asígnale carpeta: corte o transición → 01 Woosh - transiciones; zoom de golpe → 01 Woosh - transiciones/Largos (zooms); palabra o sello que entra → 02 Clicks - textos; texto que se teclea (bocadillo del CTA) → 02 Clicks - textos (teclado); código bajo la lupa, interfaz o interruptores que fallan → 03 Glitches; contador que llega a 199, casilla que se enciende, check, candado que se cierra → 04 Destellos y notificaciones; la imagen del resultado que aparece → 05 Fotos - flash y shutter; interruptores, botón Seguir → 06 Varios/Interfaz y ventanas; el sobre que se abre en "Seguridad" → 06 Varios (impacto o riser, con cuidado).
+2. Elige cada archivo con CATALOGO.md (carpeta, nombre, duración y pico de volumen), nunca el primero que aparezca. Copia a public/sfx/ solo los usados, con su nombre original.
+3. El pico del sonido cae justo en el evento; en transiciones y zooms, a la mitad del movimiento. Inicio = fotograma_del_evento − round(pico × 30).
+4. Nunca el mismo archivo dos veces seguidas ni uno de los dos anteriores; nunca dos woosh seguidos. En el mapa del módulo, el sonido de cada casilla que se enciende cambia de archivo cada vez.
+5. Efectos unos 10 dB por debajo de la voz. Si tapan una palabra, bájalos o quítalos.
+6. Si no hay un sonido que encaje, silencio y me lo dices.
+7. Primero real-sfx con --plan y revisa que cumple estas reglas; después render. Guarda los eventos en docs/cues.json y dame al final la lista momento → archivo y los cinco momentos que debo escuchar yo.
+
+ENTREGA
+Haz directamente el render final a 1080x1920, con voz, música (si la hay) y efectos de sonido. NO hagas render de prueba y NO esperes mi aprobación: entrega el vídeo terminado.

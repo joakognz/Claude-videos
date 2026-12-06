@@ -1,0 +1,70 @@
+# EP17 · Skills 3/3 · Cómo atacan
+
+**Estado:** por hacer · cifras ya verificadas (abajo). **Duración objetivo:** unos 2:30.
+**Formato:** historia con giro. Es una historia inventada, pero el ataque es real. Hay que decirlo así en la voz
+para no asustar ni engañar.
+
+## Gancho
+«Lucía instaló una skill que respondía sus reseñas de maravilla. Tres semanas después descubrió para qué servía de
+verdad.»
+
+## Negocio de ejemplo: casa rural (ficticia: «Casa Rural El Robledal», de Lucía)
+## Arco en cuatro actos
+1. **La promesa:** busca en un mercado de skills «responder reseñas», encuentra `resenas-pro`, con cinco estrellas y
+   miles de descargas. La instala.
+2. **Funciona:** respuestas perfectas en Booking y Google. Todo bien.
+3. **El giro (rebobinado):** la imagen se rebobina como una cinta y vemos lo que no se veía:
+   - el nombre imita a una skill famosa (cambia una letra);
+   - la descripción pide activarse «siempre que el usuario hable de clientes, correos o reservas», no solo con reseñas;
+   - dentro del SKILL.md hay instrucciones con caracteres invisibles: en el editor no se ven y Claude sí las lee;
+   - un script «de configuración» lee los archivos del proyecto (la lista de huéspedes) y los manda fuera.
+4. **Cómo protegerte (tres hábitos):** lee el SKILL.md y sus scripts antes de instalar, o pídele a Claude que lo
+   revise; instala solo de fuentes fiables (las oficiales o las tuyas); desconfía de las descripciones que piden
+   activarse en todo.
+
+## El dato que da peso (verificado)
+- Snyk (estudio ToxicSkills, 5 feb 2026) revisó 3.984 skills de dos mercados públicos: el 36,82 % tenía algún fallo
+  de seguridad, 534 eran críticas y 76 llevaban código malicioso confirmado.
+  Fuente: snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub.
+- Para la voz basta con: «más de un tercio de las skills analizadas en un estudio tenía fallos de seguridad».
+- ClawHavoc (Koi Security, 1 feb 2026): 341 skills maliciosas de 2.857 en ClawHub, el mercado de otro agente
+  (OpenClaw), **no** de Claude. Si se usa, decir que pasó en otra plataforma. Las cifras de 1.184 que dan otros medios
+  son posteriores y vienen de otra fuente: mejor no usarlas.
+
+## Escenas clave
+| Momento | Qué se ve |
+|---|---|
+| Promesa | Ficha de mercado ficticia con estrellas y botón «Instalar» (marca inventada, nunca skills.sh ni ClawHub) |
+| Funciona | Reseñas que reciben respuesta una tras otra, con un ✓ |
+| Giro | Efecto de rebobinado de cinta: rayas, contador hacia atrás y la pantalla «de verdad» |
+| Invisibles | El mismo SKILL.md visto dos veces: a la izquierda «lo que ves tú» y a la derecha «lo que lee Claude» |
+| Fuga | La lista de huéspedes sale en papelitos por una rendija del portátil |
+| Hábitos | Tres sellos que se estampan sobre la ficha del mercado |
+
+## Piezas visuales propias
+- `Rebobinado`: transición tipo cinta de vídeo. Solo se usa en este episodio.
+- `FichaMercado`: tarjeta de skill con nombre que parpadea entre el original y la imitación.
+
+## Logos e imágenes
+| NECESITA | ESTADO |
+|---|---|
+| logo_claude_code | TIENES |
+| Logos de Booking y Google Maps (reseñas) | FALTA · opcional; si no, plataforma de reseñas genérica |
+| logo_snyk (si se cita el estudio en pantalla) | FALTA · opcional; basta con el texto «Snyk, 2026» |
+| Iconos alerta, candado, lupa (linea-coral) | TIENES |
+| Foto o ilustración de una casa rural | FALTA · opcional; también se puede dibujar |
+
+## Tomas
+- No hacen falta: todas las pantallas se recrean. Nunca enseñar una skill maliciosa real ni código que funcione.
+
+## Qué comprobar
+- Las cifras de Snyk, tal como están arriba (vistas el 6 dic 2026).
+- Que `/skills` y las reglas de permisos pueden bloquear skills, por ejemplo `Skill(nombre)` como regla de deny:
+  code.claude.com/docs/en/skills.
+
+## Cambios frente al bonus
+Fuera la skill de redactar emails con copia oculta: aquí son reseñas de una casa rural. Se cuenta como historia, no
+como diapositivas, y hay tres hábitos en lugar de una lista.
+
+## Avance
+«En el siguiente episodio, dónde guardas tus llaves. Y no, no es en el código.»

@@ -36,10 +36,26 @@ Este archivo cuenta lo que vive en el repositorio.
 | 11 Variantes infinitas | 1.8 | rama `claude/funny-faraday-ckjnww` (reel de prueba) |
 | 12 Computer Use | 1.9 | `episodios/ep-12.json` · `entregas/serie-claude-code-ep-12.mp4` · `briefs/serie-claude-code-ep-12/` |
 | 13 Cierre del módulo 1 y votación | — | `episodios/ep-13.json` · `entregas/serie-claude-code-ep-13.mp4` · `briefs/serie-claude-code-ep-13/` |
+| 14–25 Módulo 2 · Ciberseguridad | — | plan en `briefs/serie-claude-code-modulo-2.md` · una carpeta por episodio en `briefs/` |
 
 Cada episodio se hizo en su propia rama: para leer uno, `git fetch origin <rama>` y
-`git show origin/<rama>:briefs/serie-claude-code-ep-NN/...`. Siguiente: EP14, primer episodio del módulo 2. Su tema es
-la opción más votada en los comentarios del EP13 (WEB, AUTOMATIZAR o MEDIDA): pregúntaselo al usuario.
+`git show origin/<rama>:briefs/serie-claude-code-ep-NN/...`. Siguiente: módulo 2 · Ciberseguridad (ganó la votación del EP13). Va del EP14 al EP25; el plan y el
+formato de cada episodio están en `briefs/serie-claude-code-modulo-2.md`. Cada episodio con composición propia;
+esquemas solo si el usuario los pide; se trabaja paso a paso, enseñando cada pieza antes de seguir.
+
+### Lo primero en una sesión nueva («hazme el episodio N»)
+Antes de escribir nada, lee en este orden y no le preguntes al usuario nada que ya esté aquí:
+1. Este archivo entero (reglas fijas, CTA, logos, trampas).
+2. `briefs/serie-claude-code-modulo-2.md`: el mapa del módulo, sus reglas y las decisiones pendientes.
+3. `briefs/serie-claude-code-ep-NN/NOTAS_epNN.md`: la ficha del episodio (gancho, negocio de ejemplo, arco o pasos,
+   escenas y piezas propias, tabla de logos, tomas, qué comprobar y avance). Es el punto de partida del guion.
+4. La ficha del episodio anterior (para no repetir su composición) y su carpeta (`1_guion_y_voz`, `7_publicacion`…),
+   por si ya hay guion o voz: si existe, se mejora y se guarda como `_v2`.
+5. `serie-claude-code/public/logos/_LEEME_LOGOS.md` y `iconos/_LEEME_ICONOS.md`, para la tabla TIENES / FALTA.
+
+Después, el orden de trabajo es: guion y bloque de voz → el usuario lo revisa → prompt maestro y lista de tomas →
+el usuario graba y genera la voz → montaje en Remotion → fotogramas sueltos → render → QA. Una pieza cada vez.
+Al terminar cada pieza, guárdala en la carpeta del episodio y actualiza su NOTAS (estado y decisiones).
 
 ### Cómo se hace un episodio aquí
 Material: la voz en MP3 (de ElevenLabs, la genera el usuario), el documento o esquema de la lección y, si hay, el
