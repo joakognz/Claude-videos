@@ -7,7 +7,12 @@ import { Easing, interpolate, spring } from "remotion";
 import { MONO, TITULO, UI } from "../tema";
 
 export { MONO, TITULO, UI };
-export const FPS = 30;
+/** Fotogramas por segundo. 30 por defecto; un episodio puede pedir otro con "fps" en el JSON (el EP.14 va a 50).
+ *  Lo fijan calcularMaster y Master (ponerFps) antes de que se use: todo lo demás va por tiempo. */
+export let FPS = 30;
+export const ponerFps = (n: number) => {
+  FPS = n;
+};
 export const W = 1080;
 export const H = 1920;
 

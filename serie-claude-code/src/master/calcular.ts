@@ -4,12 +4,13 @@ import { staticFile } from "remotion";
 import { duracionAudio, leerTimestamps } from "../datos";
 import { BLOQUES } from "./bloques";
 import { envolventeMusica } from "./componentes/Sonido";
-import { FPS, crearLinea } from "./nucleo";
+import { FPS, crearLinea, ponerFps } from "./nucleo";
 import { lib } from "./sfx";
 import type { Evento, Palabra } from "./nucleo";
 import type { EpisodioMaster } from "./tipos";
 
 export const calcularMaster: CalculateMetadataFunction<EpisodioMaster> = async ({ props }) => {
+  ponerFps(props.fps ?? 30);
   const duracion = await duracionAudio(staticFile(props.voz.audio));
   let palabras = props.voz.palabras as Palabra[] | undefined;
   if (!palabras) {
@@ -44,6 +45,7 @@ export const calcularMaster: CalculateMetadataFunction<EpisodioMaster> = async (
   const frames = Math.ceil(duracion * FPS);
   return {
     durationInFrames: frames,
+    fps: FPS,
     props: {
       ...props,
       calc: {

@@ -149,7 +149,7 @@
  ],
  "motion_blur": {
   "samples": 10,
-  "shutterAngle": 280
+  "shutterAngle": 360
  },
  "sfx_cortes": [
   "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
@@ -160,5 +160,6 @@
   "01 Woosh - transiciones/Woosh rapido 40.wav",
   "01 Woosh - transiciones/VS_Short Whoosh 1.wav",
   "01 Woosh - transiciones/Woosh rapido 30.wav"
- ]
+ ],
+ "fps": 50
 }

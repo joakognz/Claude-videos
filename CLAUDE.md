@@ -103,7 +103,7 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
 ### Estilo del módulo 2 (desde el EP.14, lo pidió el usuario)
 - Movimiento con slide left / slide up / fade / zoom y curvas que arrancan y frenan suave (`componentes/ep14/Mov14.tsx`),
   y transición `slide` entre bloques (`bloques[].transicion` en el JSON).
-- **Motion blur siempre, bastante fuerte:** `"motion_blur": {"samples": 10, "shutterAngle": 280}` en el JSON. Para
+- **Motion blur siempre, bastante fuerte:** `"fps": 50` y `"motion_blur": {"samples": 10, "shutterAngle": 360}` en el JSON (la plantilla acepta cualquier fps; por defecto 30). Para
   fotogramas rápidos, `SIN_BLUR=1`.
 - Títulos en **Owners Wide** (prueba, `public/fonts/owners-trial/`, se puede publicar). No trae tildes ni eñe: usa
   `tildes()` / `E` / `Titular` de `Mov14.tsx`, que las dibujan. Es muy ancha: comprueba que nada se corte.

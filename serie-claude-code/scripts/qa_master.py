@@ -25,7 +25,7 @@ dur_v = float(probe(["-show_entries", "format=duration", "-of", "csv=p=0"]))
 wh = probe(["-select_streams", "v", "-show_entries", "stream=width,height,r_frame_rate", "-of", "csv=p=0"])
 voz = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(ROOT, "public", ep["voz"]["audio"])], capture_output=True, text=True).stdout
 print("Formato y duración")
-linea(f"{wh} · {dur_v:.2f} s (voz {float(voz):.2f} s)", wh.startswith("1080,1920,30/1") and abs(dur_v - float(voz)) < 0.1)
+linea(f"{wh} · {dur_v:.2f} s (voz {float(voz):.2f} s)", wh.startswith(f"1080,1920,{ep.get('fps', 30)}/1") and abs(dur_v - float(voz)) < 0.1)
 
 # subtítulos: misma lógica que src/master/componentes/Subtitulos.tsx
 SIZE, ANCHO = 66, 960

@@ -47,6 +47,8 @@ export type EpisodioMaster = {
   sonidos?: "libreria";
   /** motion blur de cámara para todo el reel menos subtítulos e insignias (EP.14 en adelante) */
   motion_blur?: { samples: number; shutterAngle?: number };
+  /** fotogramas por segundo (30 si no se dice) */
+  fps?: number;
   /** woosh de la librería para los cortes entre bloques (se rotan) */
   sfx_cortes?: string[];
   /** lo calcula calculateMetadata */

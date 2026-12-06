@@ -17,7 +17,7 @@ Lo pidió el usuario y vale para los siguientes episodios:
 - **Movimiento:** slide left, slide up, fade y zoom con curvas que arrancan y frenan suave (`componentes/ep14/Mov14.tsx`:
   curvas IO, OUT, IN y BACK, `E`, `Titular`, `Trazo`, `Flash`). Entre bloques, transición `slide` con la dirección
   en `bloques[].transicion` del JSON.
-- **Motion blur siempre, bastante fuerte:** `"motion_blur": {"samples": 10, "shutterAngle": 280}` en el JSON
+- **Motion blur siempre, bastante fuerte:** `"fps": 50` y `"motion_blur": {"samples": 10, "shutterAngle": 360}` en el JSON (la plantilla acepta cualquier fps; por defecto 30)
   (`CameraMotionBlur` envuelve las escenas; subtítulos e insignia quedan nítidos). El render tarda bastante más.
   Para revisar fotogramas rápido: `SIN_BLUR=1 node scripts/fotogramas.mjs …`.
 - **Fuente de títulos: Owners Wide** (versión de prueba, en `public/fonts/owners-trial/`; el usuario confirmó que se

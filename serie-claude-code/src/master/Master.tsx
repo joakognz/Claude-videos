@@ -3,12 +3,12 @@ import { CameraMotionBlur } from "@remotion/motion-blur";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import type { TransitionPresentation } from "@remotion/transitions";
 import React, { useMemo } from "react";
-import { AbsoluteFill, Easing, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, useCurrentFrame, useVideoConfig } from "remotion";
 import { BLOQUES } from "./bloques";
 import { Insignia, MarcaAgua } from "./componentes/Insignia";
 import { Sonido } from "./componentes/Sonido";
 import { Subtitulos, VeloSuperior, trocear } from "./componentes/Subtitulos";
-import { C, FPS, crearLinea } from "./nucleo";
+import { C, FPS, crearLinea, ponerFps } from "./nucleo";
 import { slide } from "@remotion/transitions/slide";
 import { avance } from "./transicion";
 import type { EpisodioMaster } from "./tipos";
@@ -16,9 +16,12 @@ import type { EpisodioMaster } from "./tipos";
 /** slide left = el bloque nuevo llega desde la derecha; slide up = llega desde abajo */
 const DIRECCION = { izq: "from-right", der: "from-left", arriba: "from-bottom", abajo: "from-top" } as const;
 
-export const TRANS = 20; // fotogramas de cada transición entre bloques (0,67 s)
+/** fotogramas de cada transición entre bloques (0,67 s; 20 a 30 fps) */
+const trans = () => Math.round((20 / 30) * FPS);
 
 export const Master: React.FC<EpisodioMaster> = (ep) => {
+  ponerFps(useVideoConfig().fps);
+  const TRANS = trans();
   const frame = useCurrentFrame();
   const calc = ep.calc!;
   const L = useMemo(() => crearLinea(calc.palabras, calc.duracion), [calc]);
