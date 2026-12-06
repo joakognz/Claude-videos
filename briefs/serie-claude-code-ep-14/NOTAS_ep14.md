@@ -1,7 +1,7 @@
 # EP14 · Ganó Seguridad: así será el módulo 2
 
-**Estado:** montado en Remotion (`episodios/ep-14.json`, composición «Master» con bloques propios `ep14_*`), render y
-QA al final de esta ficha. Guion definitivo en `1_guion_y_voz/voz_ep14_v2.txt`; voz de ElevenLabs «Manu Gordillo»
+**Estado:** montado en Remotion (`episodios/ep-14.json`, composición «Master» con bloques propios `ep14_*`), render a 50 fps y QA
+en verde (abajo). Entregado en `entregas/serie-claude-code-ep-14.mp4`. Guion definitivo en `1_guion_y_voz/voz_ep14_v2.txt`; voz de ElevenLabs «Manu Gordillo»
 v4, stability 50 y similarity 75 (`audio/raw/serie-claude-code/ep-14.mp3`, 1:46).
 
 ## Decisiones tomadas (guion v2, el del usuario)
@@ -47,6 +47,12 @@ Lo pidió el usuario y vale para los siguientes episodios:
 - Las cifras coinciden con la imagen de la votación (59 / 53 / 42 / 23 / 22 = 199).
 - Fotogramas revisados en todo el vídeo: sin textos cortados ni solapes (Owners Wide es muy ancha: los titulares
   largos van en dos líneas).
+
+## Render y QA
+- 1080x1920 a 50 fps, 107,5 s, motion blur 10 muestras · 360°. Render de unos 36 min con 4 núcleos.
+- `qa_master.py`: todo en verde. -13,9 LUFS, pico real -1,8 dBTP, hueco máximo sin cambio visible 0,83 s y
+  subtítulos de 2 líneas como mucho.
+- Revisado un fotograma cada 2,5 s.
 
 ## Avance
 «En el siguiente episodio, qué son las skills y por qué todo el mundo habla de ellas.»
