@@ -1,0 +1,25 @@
+Habéis votado. Ciento noventa y nueve votos. Y el módulo dos del Máster de Claude Code va a ser…
+
+Seguridad.
+
+Cincuenta y nueve votos. Apps a medida se ha quedado a solo seis. Automatizaciones, cuarenta y dos. Web, veintitrés. Y escalar, veintidós.
+
+Y me parece la mejor elección. Es lo que casi todo el mundo se salta cuando empieza a crear con inteligencia artificial. Y es justo lo que más caro sale cuando falla.
+
+Antes de empezar, una regla: nada es cien por cien seguro. Esto va de reducir riesgos, no de prometer milagros.
+
+Así va a ser el módulo dos. Doce episodios, en tres tramos.
+
+Empezamos fuerte: tres episodios sobre las skills. Qué son y por qué todo el mundo habla de ellas. Cómo se crean. Y cómo alguien puede esconder un ataque dentro de una sin que te des cuenta. Este último te va a dejar con la boca abierta.
+
+Después, lo básico cuando trabajas con Claude Code. Tus claves, y por qué nunca se suben a GitHub. Los permisos: qué le dejas tocar y cuándo tiene que preguntarte. Los datos de tus clientes. Y las copias de seguridad.
+
+Y para cerrar, lo más práctico: lo que tienes que decirle exactamente a Claude para que tus webs, tus apps, tus programas para clientes y tus automatizaciones nazcan seguros.
+
+Todo con ejemplos de negocios como el tuyo y sin tecnicismos.
+
+Y una novedad: he mejorado los recursos del máster y hemos actualizado su estructura. Esquemas, guías de texto y guías visuales de cada episodio, todo ordenado por módulos.
+
+¿Los quieres? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.
+
+En el siguiente episodio, qué son las skills y por qué todo el mundo habla de ellas. Sígueme para no perdértelo.

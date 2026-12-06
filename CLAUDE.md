@@ -36,7 +36,8 @@ Este archivo cuenta lo que vive en el repositorio.
 | 11 Variantes infinitas | 1.8 | rama `claude/funny-faraday-ckjnww` (reel de prueba) |
 | 12 Computer Use | 1.9 | `episodios/ep-12.json` · `entregas/serie-claude-code-ep-12.mp4` · `briefs/serie-claude-code-ep-12/` |
 | 13 Cierre del módulo 1 y votación | — | `episodios/ep-13.json` · `entregas/serie-claude-code-ep-13.mp4` · `briefs/serie-claude-code-ep-13/` |
-| 14–25 Módulo 2 · Ciberseguridad | — | plan en `briefs/serie-claude-code-modulo-2.md` · una carpeta por episodio en `briefs/` |
+| 14 Ganó Seguridad: así será el módulo 2 | — | `episodios/ep-14.json` · `entregas/serie-claude-code-ep-14.mp4` · `briefs/serie-claude-code-ep-14/` (rama `claude/nice-lamport-m6fqhn`) |
+| 15–25 Módulo 2 · Ciberseguridad | — | plan en `briefs/serie-claude-code-modulo-2.md` · una carpeta por episodio en `briefs/` |
 
 Cada episodio se hizo en su propia rama: para leer uno, `git fetch origin <rama>` y
 `git show origin/<rama>:briefs/serie-claude-code-ep-NN/...`. Siguiente: módulo 2 · Ciberseguridad (ganó la votación del EP13). Va del EP14 al EP25; el plan y el
@@ -98,6 +99,17 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
   (`componentes/ep13/Piezas13.tsx`): `Carta` (carta 9:16 que se da la vuelta y enseña una ilustración),
   `CajaHerramientas` (se abre, recibe piezas que caen dentro y se cierra), `FilaModulo`, `EditorFlujo` (editor de
   automatizaciones recreado, con nodos, conexiones y un pedido que viaja) y `Comentario` (caja de comentario de Instagram).
+
+### Estilo del módulo 2 (desde el EP.14, lo pidió el usuario)
+- Movimiento con slide left / slide up / fade / zoom y curvas que arrancan y frenan suave (`componentes/ep14/Mov14.tsx`),
+  y transición `slide` entre bloques (`bloques[].transicion` en el JSON).
+- **Motion blur siempre, bastante fuerte:** `"motion_blur": {"samples": 10, "shutterAngle": 280}` en el JSON. Para
+  fotogramas rápidos, `SIN_BLUR=1`.
+- Títulos en **Owners Wide** (prueba, `public/fonts/owners-trial/`, se puede publicar). No trae tildes ni eñe: usa
+  `tildes()` / `E` / `Titular` de `Mov14.tsx`, que las dibujan. Es muy ancha: comprueba que nada se corte.
+- Iconos propios con cara y personalidad en `componentes/ep14/Iconos14.tsx`: al usuario no le gustan los antiguos.
+- Sonidos de su librería (repo privado `joakognz/sonidos-videos`, clonar en `/home/user/sonidos-videos`): JSON
+  `"sonidos": "libreria"`, `lib()` en `src/master/sfx.ts`, y `node scripts/cues.mjs episodios/ep-NN.json` antes del render.
 
 ### Reglas fijas
 - **Estilo:** fondo #0B0D12, acento coral #D97757, texto blanco. Tipos: Sora (títulos), Inter (subtítulos) y

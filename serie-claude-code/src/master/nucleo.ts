@@ -180,4 +180,6 @@ export const largoCurva = (cv: Curva) => {
 
 // ── sonido ───────────────────────────────────────────────────────────────────────────────────────────────────────
 export type Sfx = "golpe" | "tick" | "whoosh" | "pop" | "tecleo" | "envio";
-export type Evento = { t: number; sfx: Sfx; vol: number; dur?: number };
+/** Efecto de sonido: `sfx` (efectos sintetizados de la serie, EP.1–13) o `src` (archivo de la librería del usuario en
+ *  public/sfx/, con `t` ya adelantado al pico; ver lib() en sfx.ts). `nombre` describe el momento (para cues.json). */
+export type Evento = { t: number; sfx?: Sfx; src?: string; vol: number; dur?: number; nombre?: string };

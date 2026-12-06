@@ -5,6 +5,7 @@ import { duracionAudio, leerTimestamps } from "../datos";
 import { BLOQUES } from "./bloques";
 import { envolventeMusica } from "./componentes/Sonido";
 import { FPS, crearLinea } from "./nucleo";
+import { lib } from "./sfx";
 import type { Evento, Palabra } from "./nucleo";
 import type { EpisodioMaster } from "./tipos";
 
@@ -30,8 +31,15 @@ export const calcularMaster: CalculateMetadataFunction<EpisodioMaster> = async (
     const B = BLOQUES[b.tipo];
     if (!B) throw new Error(`Tipo de bloque desconocido: ${b.tipo}`);
     eventos.push(...B.eventos(L, props));
-    if (i > 0) eventos.push({ t: cortes[i] - 0.3, sfx: "whoosh", vol: 0.28 });
+    if (i === 0) return;
+    if (props.sonidos === "libreria") {
+      // transición entre bloques: woosh de la librería con el pico a mitad del movimiento (se rota la lista)
+      const lista = props.sfx_cortes ?? [];
+      if (lista.length) eventos.push(lib(lista[(i - 1) % lista.length], cortes[i], 0.26, `transición al bloque ${b.tipo}`));
+    } else eventos.push({ t: cortes[i] - 0.3, sfx: "whoosh", vol: 0.28 });
   });
+  // silencios de la música que pide algún bloque (p. ej. justo antes de una revelación)
+  const silencios = props.bloques.flatMap((b) => BLOQUES[b.tipo].silencioMusica?.(L) ?? []);
   const mus = props.musica;
   const frames = Math.ceil(duracion * FPS);
   return {
@@ -43,10 +51,24 @@ export const calcularMaster: CalculateMetadataFunction<EpisodioMaster> = async (
         frames,
         palabras,
         cortes,
-        musica: mus ? envolventeMusica(palabras, duracion, mus.db ?? -20, mus.duckingDb ?? -8) : [],
+        musica: mus ? silenciar(envolventeMusica(palabras, duracion, mus.db ?? -20, mus.duckingDb ?? -8), silencios) : [],
         eventos: eventos.filter((e) => e.t >= 0 && e.t < duracion).sort((a, b) => a.t - b.t),
       },
     },
     defaultOutName: `claude-code-ep-${String(props.episodio).padStart(2, "0")}`,
   };
 };
+
+/** Baja la música casi a cero en cada tramo [a, b] (con rampas de 0,25 s a la entrada y 0,4 s a la salida). */
+const silenciar = (vol: number[], tramos: [number, number][]) =>
+  tramos.length === 0
+    ? vol
+    : vol.map((v, f) => {
+        const t = f / FPS;
+        const k = tramos.reduce((m, [a, b]) => {
+          const entra = Math.min(1, Math.max(0, (t - (a - 0.25)) / 0.25));
+          const sale = Math.min(1, Math.max(0, (b + 0.4 - t) / 0.4));
+          return Math.max(m, Math.min(entra, sale));
+        }, 0);
+        return Math.round(v * (1 - 0.92 * k) * 10000) / 10000;
+      });

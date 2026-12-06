@@ -15,6 +15,7 @@
     "@remotion/fonts": "4.0.539",
     "@remotion/media": "4.0.539",
     "@remotion/media-utils": "4.0.539",
+    "@remotion/motion-blur": "4.0.539",
     "@remotion/renderer": "4.0.539",
     "@remotion/transitions": "^4.0.539",
     "mediabunny": "1.62.0",

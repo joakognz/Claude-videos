@@ -1,45 +1,52 @@
 # EP14 · Ganó Seguridad: así será el módulo 2
 
-**Estado:** guion, prompt maestro y caption hechos (en esta carpeta). Faltan dos decisiones (abajo) y la voz.
-**Duración objetivo:** unos 2:00 (el guion actual tiene unas 294 palabras).
+**Estado:** montado en Remotion (`episodios/ep-14.json`, composición «Master» con bloques propios `ep14_*`), render y
+QA al final de esta ficha. Guion definitivo en `1_guion_y_voz/voz_ep14_v2.txt`; voz de ElevenLabs «Manu Gordillo»
+v4, stability 50 y similarity 75 (`audio/raw/serie-claude-code/ep-14.mp3`, 1:46).
 
-## Por qué es distinto a los demás
-Es el único episodio del módulo sin lección: es un resultado y una promesa. Su motor es la **tensión**: la gente votó en
-el EP13 y quiere saber quién ganó. Se retrasa la respuesta lo justo y se cambia el arranque de siempre («Episodio N de
-cincuenta…») por «Habéis votado».
+## Decisiones tomadas (guion v2, el del usuario)
+- **CTA:** el fijo desde el EP14 (Comenta AUDITORIA, todo en el link de la bio). No se promete nada por privado.
+- **Tramo de prompts (EP21–25):** entra en el guion: «lo que tienes que decirle exactamente a Claude para que tus
+  webs, tus apps, tus programas para clientes y tus automatizaciones nazcan seguros».
+- **Confesión quitada:** ya no dice «lo que menos domino». En su lugar, por qué es la mejor elección (lo que todos se
+  saltan y lo que más caro sale) y la regla «nada es cien por cien seguro».
+- **Novedad:** recursos mejorados y estructura nueva (esquemas, guías de texto y guías visuales, ordenado por módulos).
 
-## Arco (cuatro tiempos)
-1. **Suspense:** contador que sube de 0 a 199 votos; las cinco opciones tapadas.
-2. **Revelación:** el sobre se abre en «SEGURIDAD». Después, las cifras de las otras cuatro, de mayor a menor.
-3. **Confesión:** «habéis elegido justo lo que menos domino… lo vamos a aprender juntos». Es el tono de todo el módulo.
-   Aquí también va la frase de que nada es cien por cien seguro.
-4. **Ruta:** el mapa del módulo en dos tramos (skills EP15–17 → lo básico EP18–20 → prompts para cada tipo de
-   proyecto EP21–25), la novedad de los recursos, el CTA y el avance.
+## Estilo nuevo (desde el módulo 2)
+Lo pidió el usuario y vale para los siguientes episodios:
+- **Movimiento:** slide left, slide up, fade y zoom con curvas que arrancan y frenan suave (`componentes/ep14/Mov14.tsx`:
+  curvas IO, OUT, IN y BACK, `E`, `Titular`, `Trazo`, `Flash`). Entre bloques, transición `slide` con la dirección
+  en `bloques[].transicion` del JSON.
+- **Motion blur siempre, bastante fuerte:** `"motion_blur": {"samples": 10, "shutterAngle": 280}` en el JSON
+  (`CameraMotionBlur` envuelve las escenas; subtítulos e insignia quedan nítidos). El render tarda bastante más.
+  Para revisar fotogramas rápido: `SIN_BLUR=1 node scripts/fotogramas.mjs …`.
+- **Fuente de títulos: Owners Wide** (versión de prueba, en `public/fonts/owners-trial/`; el usuario confirmó que se
+  puede publicar). No trae tildes, eñe ni ¿¡: `tildes()` las dibuja encima de la letra base sin tocar la fuente.
+- **Iconos nuevos con personalidad** (`componentes/ep14/Iconos14.tsx`), estilo pegatina con cara: escudo, sobre de
+  gala, llave, candado, documento de skill, bicho, fachadas de negocios, carpetas, engranajes, dedo… Sustituyen a
+  los iconos y dibujos antiguos de la serie.
+- **Sonidos de la librería del usuario** (repo `joakognz/sonidos-videos`): JSON `"sonidos": "libreria"`, función
+  `lib()` en `src/master/sfx.ts` (el pico del sonido cae en el momento), catálogo en `sfxCatalogo.ts`
+  (`scripts/sfx_libreria.py`). `node scripts/cues.mjs episodios/ep-14.json` comprueba las reglas, copia a
+  `public/sfx/` los archivos usados y escribe `5_proyecto_remotion/cues_ep14.json` (momento → archivo).
 
-## Piezas visuales propias
-- `ContadorVotos`: números que ruedan como un marcador de estadio, con frenazo final en 199.
-- `Sobre`: el sobre de la gala se abre y la palabra sube en 3D.
-- `RutaModulo`: un camino con tres tramos y casillas que se encienden. Que no se parezca a la `Rejilla` de 50.
-- Sello «NOVEDAD» para los recursos mejorados.
-
-## Material
-| NECESITA | ESTADO |
+## Escenas
+| Bloque | Qué pasa |
 |---|---|
-| `resultado_votacion.png` (4_assets_extra) | TIENES |
-| logo_claude, logo_claude_code | TIENES |
-| logo_aigencyx | TIENES |
-| Icono candado (iconos/linea-coral/candado.svg) | TIENES |
-| Tomas de pantalla | No hacen falta |
+| `ep14_votado` | HABÉIS VOTADO, marcador que rueda hasta 199, MÓDULO 2, sobre de gala que tiembla y se abre en SEGURIDAD (la música calla hasta la revelación) |
+| `ep14_cifras` | La imagen del resultado; la cámara pasa por cada fila con un marco coral, corona y sello «¡GANADORA!», «A SOLO 6 VOTOS» |
+| `ep14_eleccion` | LA MEJOR ELECCIÓN; camino IDEA → CREAR → SEGURIDAD (fantasma) → PUBLICAR, la bolita se salta la seguridad y PUBLICAR se rompe: «SI FALLA, SALE CARO» |
+| `ep14_regla` | UNA REGLA: NADA ES 100% (tachado) SEGURO; medidor de riesgo que baja y varita tachada: SIN MILAGROS |
+| `ep14_ruta` | Mapa del módulo (12 paradas, 3 tramos). Tramo 1: tres tarjetas de skills (la del ataque con bicho escondido). Tramo 2: carrusel de tarjetas con slide left (claves, permisos, datos, copias). Tramo 3: mensaje a Claude que se escribe y cuatro tipos de proyecto que reciben su escudo |
+| `ep14_negocios` | Fila de fachadas de negocios; jerga tachada (API, TOKEN…): SIN TECNICISMOS |
+| `ep14_novedad` | Carpeta del máster que se abre en módulos; esquema, guía de texto y guía visual en cada episodio |
+| `ep14_cta` | Caja de comentario escribe AUDITORIA, respuesta pública «¡Hecho! Lo tienes en el link de mi bio», perfil recreado con el link; AUDITORÍA PARA TU NEGOCIO |
+| `ep14_avance` | Carretera de paradas hasta EP.15 «QUÉ SON LAS SKILLS»; botón Seguir → Siguiendo |
 
-## Pendiente de decidir
-- **CTA:** el guion pide «comenta qué es lo que más te preocupa de la seguridad de tu negocio». La regla desde el
-  EP14 es el CTA de AUDITORIA con el link de la bio. Opción mixta: «Comenta AUDITORIA… y dime qué te preocupa más».
-- **Tramo de prompts:** falta una frase en el guion, el prompt y el caption sobre EP21 a EP25 (el prompt de seguridad,
-  y webs, apps, SaaS y automatizaciones seguras). Propuesta: «Y para cerrar, te daré lo que tienes que decirle a
-  Claude para que tus webs, tus apps y tus automatizaciones nazcan seguras».
-
-## Qué comprobar antes del render
-- Las cifras de la votación coinciden con `votos_ep13_v2.csv` (59 / 53 / 42 / 23 / 22 = 199).
+## Comprobado
+- Las cifras coinciden con la imagen de la votación (59 / 53 / 42 / 23 / 22 = 199).
+- Fotogramas revisados en todo el vídeo: sin textos cortados ni solapes (Owners Wide es muy ancha: los titulares
+  largos van en dos líneas).
 
 ## Avance
 «En el siguiente episodio, qué son las skills y por qué todo el mundo habla de ellas.»

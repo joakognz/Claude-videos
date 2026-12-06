@@ -4,6 +4,7 @@
  *
  *   node scripts/fotogramas.mjs episodios/ep-08.json 5.2 18.4 36 …   → out/fotogramas/ep-08/t005.20.jpg …
  *   ESCALA=0.5 node scripts/fotogramas.mjs …                         → a media resolución (más rápido)
+ *   SIN_BLUR=1 node scripts/fotogramas.mjs …                         → sin motion blur (para revisar la composición)
  */
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderStill, selectComposition } from "@remotion/renderer";
@@ -20,6 +21,8 @@ if (!fichero || !tiempos.length) {
   process.exit(1);
 }
 const ep = JSON.parse(fs.readFileSync(path.resolve(ROOT, fichero), "utf8"));
+// SIN_BLUR=1: revisa la composición sin motion blur (mucho más rápido)
+if (process.env.SIN_BLUR) delete ep.motion_blur;
 const salida = path.join(ROOT, "out", "fotogramas", `ep-${String(ep.episodio).padStart(2, "0")}`);
 fs.mkdirSync(salida, { recursive: true });
 const serveUrl = await bundle({ entryPoint: path.join(ROOT, "src/index.ts"), rspack: true });

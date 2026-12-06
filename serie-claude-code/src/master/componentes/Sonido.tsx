@@ -17,7 +17,7 @@ export const Sonido: React.FC<{ ep: EpisodioMaster; calc: Calculo }> = ({ ep, ca
         const dur = ev.dur ?? 1.2;
         return (
           <Sequence key={i} from={Math.round(ev.t * FPS)} durationInFrames={Math.max(1, Math.round(Math.min(dur, calc.duracion - ev.t) * FPS))} layout="none">
-            <Audio src={staticFile(`audio/sfx/${ev.sfx}.wav`)} volume={ev.vol} loop={ev.sfx === "tecleo"} />
+            <Audio src={staticFile(ev.src ?? `audio/sfx/${ev.sfx}.wav`)} volume={ev.vol} loop={ev.sfx === "tecleo"} />
           </Sequence>
         );
       })}

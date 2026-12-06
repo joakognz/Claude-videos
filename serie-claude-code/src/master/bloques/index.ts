@@ -32,8 +32,16 @@ import { Gancho13, eventosGancho13 } from "./ep13/Gancho13";
 import { Auto13, Medida13, Web13, eventosAuto13, eventosMedida13, eventosWeb13 } from "./ep13/Opciones13";
 import { Repaso13, eventosRepaso13 } from "./ep13/Repaso13";
 import { Voto13, eventosVoto13 } from "./ep13/Voto13";
+import { Avance14, Cta14, Negocios14, Novedad14, eventosAvance14, eventosCta14, eventosNegocios14, eventosNovedad14 } from "./ep14/Final14";
+import { Cifras14, Eleccion14, Regla14, Votado14, eventosCifras14, eventosEleccion14, eventosRegla14, eventosVotado14, silencioVotado14 } from "./ep14/Inicio14";
+import { Ruta14, eventosRuta14 } from "./ep14/Ruta14";
 
-export type DefBloque = { Componente: React.FC<BloqueProps>; eventos: (L: Linea, ep: EpisodioMaster) => Evento[] };
+export type DefBloque = {
+  Componente: React.FC<BloqueProps>;
+  eventos: (L: Linea, ep: EpisodioMaster) => Evento[];
+  /** tramos (s) en los que la música baja casi a cero */
+  silencioMusica?: (L: Linea) => [number, number][];
+};
 
 /** Tipos de bloque disponibles para "bloques[].tipo" en el JSON del episodio. */
 export const BLOQUES: Record<string, DefBloque> = {
@@ -73,4 +81,14 @@ export const BLOQUES: Record<string, DefBloque> = {
   ep13_medida: { Componente: Medida13, eventos: eventosMedida13 },
   ep13_voto: { Componente: Voto13, eventos: eventosVoto13 },
   ep13_avance: { Componente: Avance13, eventos: eventosAvance13 },
+  // EP.14 · ganó Seguridad: así será el módulo 2 (sonidos de la librería, motion blur, iconos nuevos)
+  ep14_votado: { Componente: Votado14, eventos: eventosVotado14, silencioMusica: silencioVotado14 },
+  ep14_cifras: { Componente: Cifras14, eventos: eventosCifras14 },
+  ep14_eleccion: { Componente: Eleccion14, eventos: eventosEleccion14 },
+  ep14_regla: { Componente: Regla14, eventos: eventosRegla14 },
+  ep14_ruta: { Componente: Ruta14, eventos: eventosRuta14 },
+  ep14_negocios: { Componente: Negocios14, eventos: eventosNegocios14 },
+  ep14_novedad: { Componente: Novedad14, eventos: eventosNovedad14 },
+  ep14_cta: { Componente: Cta14, eventos: eventosCta14 },
+  ep14_avance: { Componente: Avance14, eventos: eventosAvance14 },
 };

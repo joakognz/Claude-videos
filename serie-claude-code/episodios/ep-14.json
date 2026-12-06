@@ -1,0 +1,164 @@
+{
+ "composicion": "Master",
+ "serie": "Máster de Claude Code",
+ "episodio": 14,
+ "total": 50,
+ "titulo": "Ganó Seguridad: así será el módulo 2",
+ "handle": "@aigencyx.labs",
+ "voz": {
+  "audio": "episodios/ep-14/voz.wav",
+  "timestamps": "episodios/ep-14/palabras.json"
+ },
+ "musica": {
+  "audio": "audio/musica.wav",
+  "db": -20,
+  "duckingDb": -8
+ },
+ "cta": {
+  "tipo": "auditoria",
+  "pregunta": "¿Los quieres?",
+  "palabra_clave": "AUDITORIA",
+  "texto": "¿Los quieres? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.",
+  "sello": {
+   "texto": "AUDITORÍA PARA TU NEGOCIO",
+   "en": "negocio,"
+  },
+  "remate": {
+   "texto": "Optimiza tus procesos",
+   "en": "optimizar"
+  },
+  "seguir": "Sígueme"
+ },
+ "siguiente_episodio": 15,
+ "avance": {
+  "titulo": "QUÉ SON LAS SKILLS",
+  "subtitulo": "Y por qué todo el mundo habla de ellas"
+ },
+ "sonidos": "libreria",
+ "logos": {
+  "claude": "logos/claude.png",
+  "claude_code": "logos/claude-code-mascota.png",
+  "claude_code_texto": "logos/claude-code-pixel.png",
+  "github": "logos/github_texto.png",
+  "github_circulo": "logos/github_circulo.png",
+  "drive": "logos/drive.png",
+  "aigencyx": "logos/aigencyx.png"
+ },
+ "imagenes": {
+  "resultado": "imagenes/resultado_votacion_ep13.png"
+ },
+ "escenas": [
+  {
+   "id": "votado",
+   "voz": "Habéis votado. 199 votos. Y el módulo 2 del Máster de Claude Code va a ser…"
+  },
+  {
+   "id": "seguridad",
+   "voz": "Seguridad."
+  },
+  {
+   "id": "cifras",
+   "voz": "59 votos. Apps a medida se ha quedado a solo 6. Automatizaciones, 42. Web, 23. Y escalar, 22."
+  },
+  {
+   "id": "eleccion",
+   "voz": "Y me parece la mejor elección. Es lo que casi todo el mundo se salta cuando empieza a crear con inteligencia artificial. Y es justo lo que más caro sale cuando falla."
+  },
+  {
+   "id": "regla",
+   "voz": "Antes de empezar, una regla: nada es 100% seguro. Esto va de reducir riesgos, no de prometer milagros."
+  },
+  {
+   "id": "mapa",
+   "voz": "Así va a ser el módulo 2. 12 episodios, en 3 tramos."
+  },
+  {
+   "id": "skills",
+   "voz": "Empezamos fuerte: 3 episodios sobre las skills. Qué son y por qué todo el mundo habla de ellas. Cómo se crean. Y cómo alguien puede esconder un ataque dentro de una sin que te des cuenta. Este último te va a dejar con la boca abierta."
+  },
+  {
+   "id": "basico",
+   "voz": "Después, lo básico cuando trabajas con Claude Code. Tus claves, y por qué nunca se suben a GitHub. Los permisos: qué le dejas tocar y cuándo tiene que preguntarte. Los datos de tus clientes. Y las copias de seguridad."
+  },
+  {
+   "id": "prompts",
+   "voz": "Y para cerrar, lo más práctico: lo que tienes que decirle exactamente a Claude para que tus webs, tus apps, tus programas para clientes y tus automatizaciones nazcan seguros."
+  },
+  {
+   "id": "negocios",
+   "voz": "Todo con ejemplos de negocios como el tuyo y sin tecnicismos."
+  },
+  {
+   "id": "novedad",
+   "voz": "Y una novedad: he mejorado los recursos del máster y hemos actualizado su estructura. Esquemas, guías de texto y guías visuales de cada episodio, todo ordenado por módulos."
+  },
+  {
+   "id": "auditoria",
+   "voz": "¿Los quieres? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+  },
+  {
+   "id": "avance",
+   "voz": "En el siguiente episodio, qué son las skills y por qué todo el mundo habla de ellas. Sígueme para no perdértelo."
+  }
+ ],
+ "bloques": [
+  {
+   "tipo": "ep14_votado",
+   "desde": "votado"
+  },
+  {
+   "tipo": "ep14_cifras",
+   "desde": "cifras",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep14_eleccion",
+   "desde": "eleccion",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep14_regla",
+   "desde": "regla",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep14_ruta",
+   "desde": "mapa",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep14_negocios",
+   "desde": "negocios",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep14_novedad",
+   "desde": "novedad",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep14_cta",
+   "desde": "auditoria",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep14_avance",
+   "desde": "avance",
+   "transicion": "izq"
+  }
+ ],
+ "motion_blur": {
+  "samples": 10,
+  "shutterAngle": 280
+ },
+ "sfx_cortes": [
+  "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
+  "01 Woosh - transiciones/Woosh rapido 24.wav",
+  "01 Woosh - transiciones/SWHOOSH.wav",
+  "01 Woosh - transiciones/Woosh rapido 33.wav",
+  "01 Woosh - transiciones/Woosh Effect 6.wav",
+  "01 Woosh - transiciones/Woosh rapido 40.wav",
+  "01 Woosh - transiciones/VS_Short Whoosh 1.wav",
+  "01 Woosh - transiciones/Woosh rapido 30.wav"
+ ]
+}

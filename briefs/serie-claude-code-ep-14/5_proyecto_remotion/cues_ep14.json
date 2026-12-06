@@ -1,0 +1,828 @@
+[
+ {
+  "inicio_s": 0.06,
+  "fotograma": 2,
+  "archivo": "02 Clicks - textos/Pop up SFX.wav",
+  "volumen": 0.3,
+  "momento": "HABÉIS entra"
+ },
+ {
+  "inicio_s": 0.48,
+  "fotograma": 14,
+  "archivo": "02 Clicks - textos/Click 01.wav",
+  "volumen": 0.35,
+  "momento": "VOTADO entra"
+ },
+ {
+  "inicio_s": 1.02,
+  "fotograma": 31,
+  "archivo": "06 Varios/106 Counter_9.wav",
+  "volumen": 0.22,
+  "momento": "contador de votos rueda"
+ },
+ {
+  "inicio_s": 2.17,
+  "fotograma": 65,
+  "archivo": "04 Destellos y notificaciones/Destello 05.wav",
+  "volumen": 0.35,
+  "momento": "contador frena en 199"
+ },
+ {
+  "inicio_s": 2.47,
+  "fotograma": 74,
+  "archivo": "06 Varios/02 Riser.wav",
+  "volumen": 0.16,
+  "momento": "tensión antes de Seguridad"
+ },
+ {
+  "inicio_s": 3.17,
+  "fotograma": 95,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 03.wav",
+  "volumen": 0.3,
+  "momento": "cámara baja al módulo 2"
+ },
+ {
+  "inicio_s": 3.2,
+  "fotograma": 96,
+  "archivo": "02 Clicks - textos/Tick 03.wav",
+  "volumen": 0.3,
+  "momento": "MÓDULO 2 entra"
+ },
+ {
+  "inicio_s": 3.69,
+  "fotograma": 111,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 13.wav",
+  "volumen": 0.3,
+  "momento": "rótulo del máster"
+ },
+ {
+  "inicio_s": 5.74,
+  "fotograma": 172,
+  "archivo": "06 Varios/Golpe 13.wav",
+  "volumen": 0.4,
+  "momento": "el sobre cae"
+ },
+ {
+  "inicio_s": 6.12,
+  "fotograma": 184,
+  "archivo": "06 Varios/04 Grand Hit B.wav",
+  "volumen": 0.42,
+  "momento": "el sobre se abre: SEGURIDAD"
+ },
+ {
+  "inicio_s": 6.95,
+  "fotograma": 209,
+  "archivo": "04 Destellos y notificaciones/Destello 09.wav",
+  "volumen": 0.3,
+  "momento": "aparece el escudo"
+ },
+ {
+  "inicio_s": 7.235,
+  "fotograma": 217,
+  "archivo": "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
+  "volumen": 0.26,
+  "momento": "transición al bloque ep14_cifras"
+ },
+ {
+  "inicio_s": 7.25,
+  "fotograma": 218,
+  "archivo": "05 Fotos - flash y shutter/Camera Shutter.wav",
+  "volumen": 0.35,
+  "momento": "aparece la historia con el resultado"
+ },
+ {
+  "inicio_s": 7.77,
+  "fotograma": 233,
+  "archivo": "04 Destellos y notificaciones/Destello 03.wav",
+  "volumen": 0.3,
+  "momento": "corona"
+ },
+ {
+  "inicio_s": 7.81,
+  "fotograma": 234,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 01.wav",
+  "volumen": 0.28,
+  "momento": "zoom a la fila de Seguridad"
+ },
+ {
+  "inicio_s": 8.48,
+  "fotograma": 254,
+  "archivo": "06 Varios/Golpe 15.wav",
+  "volumen": 0.35,
+  "momento": "sello ¡GANADORA!"
+ },
+ {
+  "inicio_s": 9.06,
+  "fotograma": 272,
+  "archivo": "02 Clicks - textos/Tick 01.wav",
+  "volumen": 0.35,
+  "momento": "marco salta a Apps"
+ },
+ {
+  "inicio_s": 10.67,
+  "fotograma": 320,
+  "archivo": "06 Varios/Error y pregunta 09.wav",
+  "volumen": 0.3,
+  "momento": "A SOLO 6 VOTOS"
+ },
+ {
+  "inicio_s": 11.81,
+  "fotograma": 354,
+  "archivo": "02 Clicks - textos/Tick 07.wav",
+  "volumen": 0.35,
+  "momento": "marco salta a Auto"
+ },
+ {
+  "inicio_s": 13.94,
+  "fotograma": 418,
+  "archivo": "02 Clicks - textos/Tick 09.wav",
+  "volumen": 0.35,
+  "momento": "marco salta a Web"
+ },
+ {
+  "inicio_s": 15.5,
+  "fotograma": 465,
+  "archivo": "02 Clicks - textos/Tick 11.wav",
+  "volumen": 0.35,
+  "momento": "marco salta a Escalar"
+ },
+ {
+  "inicio_s": 16.87,
+  "fotograma": 506,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 24.wav",
+  "volumen": 0.26,
+  "momento": "transición al bloque ep14_eleccion"
+ },
+ {
+  "inicio_s": 18.06,
+  "fotograma": 542,
+  "archivo": "02 Clicks - textos/Click suave 03.wav",
+  "volumen": 0.35,
+  "momento": "LA MEJOR ELECCIÓN"
+ },
+ {
+  "inicio_s": 18.89,
+  "fotograma": 567,
+  "archivo": "04 Destellos y notificaciones/Notificacion digital 03.wav",
+  "volumen": 0.35,
+  "momento": "pegatina ✓"
+ },
+ {
+  "inicio_s": 19.27,
+  "fotograma": 578,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 13.wav",
+  "volumen": 0.26,
+  "momento": "entra el camino (slide left)"
+ },
+ {
+  "inicio_s": 19.96,
+  "fotograma": 599,
+  "archivo": "06 Varios/Interfaz y ventanas/Hover 01.wav",
+  "volumen": 0.35,
+  "momento": "la bolita salta a CREAR"
+ },
+ {
+  "inicio_s": 20.56,
+  "fotograma": 617,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 29.wav",
+  "volumen": 0.28,
+  "momento": "salto por encima de SEGURIDAD"
+ },
+ {
+  "inicio_s": 21.24,
+  "fotograma": 637,
+  "archivo": "06 Varios/Golpe 17.wav",
+  "volumen": 0.4,
+  "momento": "aterriza en PUBLICAR"
+ },
+ {
+  "inicio_s": 21.76,
+  "fotograma": 653,
+  "archivo": "04 Destellos y notificaciones/Destello 02.wav",
+  "volumen": 0.3,
+  "momento": "chispa de IA"
+ },
+ {
+  "inicio_s": 22.16,
+  "fotograma": 665,
+  "archivo": "04 Destellos y notificaciones/Destello 06.wav",
+  "volumen": 0.25,
+  "momento": "segunda chispa"
+ },
+ {
+  "inicio_s": 23.87,
+  "fotograma": 716,
+  "archivo": "06 Varios/Cash register A1.mp3",
+  "volumen": 0.2,
+  "momento": "etiqueta de precio"
+ },
+ {
+  "inicio_s": 25.38,
+  "fotograma": 761,
+  "archivo": "06 Varios/Efecto de Sonido - Foco Luz Rota.wav",
+  "volumen": 0.25,
+  "momento": "PUBLICAR se agrieta"
+ },
+ {
+  "inicio_s": 25.84,
+  "fotograma": 775,
+  "archivo": "01 Woosh - transiciones/SWHOOSH.wav",
+  "volumen": 0.26,
+  "momento": "transición al bloque ep14_regla"
+ },
+ {
+  "inicio_s": 26.4,
+  "fotograma": 792,
+  "archivo": "02 Clicks - textos/Click suave 01.wav",
+  "volumen": 0.3,
+  "momento": "ANTES DE EMPEZAR"
+ },
+ {
+  "inicio_s": 27.55,
+  "fotograma": 827,
+  "archivo": "06 Varios/Golpe 11.wav",
+  "volumen": 0.4,
+  "momento": "sello UNA REGLA"
+ },
+ {
+  "inicio_s": 28.2,
+  "fotograma": 846,
+  "archivo": "02 Clicks - textos/Tick 04.wav",
+  "volumen": 0.3,
+  "momento": "NADA ES"
+ },
+ {
+  "inicio_s": 29.07,
+  "fotograma": 872,
+  "archivo": "06 Varios/Sub Bass Hit.wav",
+  "volumen": 0.3,
+  "momento": "100% entra"
+ },
+ {
+  "inicio_s": 30.14,
+  "fotograma": 904,
+  "archivo": "06 Varios/Error y pregunta 03.wav",
+  "volumen": 0.3,
+  "momento": "100% tachado"
+ },
+ {
+  "inicio_s": 30.36,
+  "fotograma": 911,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 06.wav",
+  "volumen": 0.28,
+  "momento": "cámara baja al medidor"
+ },
+ {
+  "inicio_s": 30.99,
+  "fotograma": 930,
+  "archivo": "06 Varios/Sci-fi 08.wav",
+  "volumen": 0.25,
+  "momento": "la aguja baja: reducir riesgos"
+ },
+ {
+  "inicio_s": 32.59,
+  "fotograma": 978,
+  "archivo": "04 Destellos y notificaciones/Destello 13.wav",
+  "volumen": 0.3,
+  "momento": "varita de los milagros"
+ },
+ {
+  "inicio_s": 33.01,
+  "fotograma": 990,
+  "archivo": "06 Varios/Error y pregunta 06.wav",
+  "volumen": 0.32,
+  "momento": "cruz sobre los milagros"
+ },
+ {
+  "inicio_s": 33.21,
+  "fotograma": 996,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 33.wav",
+  "volumen": 0.26,
+  "momento": "transición al bloque ep14_ruta"
+ },
+ {
+  "inicio_s": 33.85,
+  "fotograma": 1015,
+  "archivo": "02 Clicks - textos/Efecto type de letras.wav",
+  "volumen": 0.25,
+  "momento": "MÓDULO 2 (mapa)"
+ },
+ {
+  "inicio_s": 35.41,
+  "fotograma": 1062,
+  "archivo": "04 Destellos y notificaciones/Notificacion digital 01.wav",
+  "volumen": 0.3,
+  "momento": "aparecen las 12 paradas"
+ },
+ {
+  "inicio_s": 36.73,
+  "fotograma": 1102,
+  "archivo": "02 Clicks - textos/Tick 02.wav",
+  "volumen": 0.35,
+  "momento": "tramo 1"
+ },
+ {
+  "inicio_s": 37.08,
+  "fotograma": 1112,
+  "archivo": "02 Clicks - textos/Tick 08.wav",
+  "volumen": 0.35,
+  "momento": "tramos 2 y 3"
+ },
+ {
+  "inicio_s": 38.02,
+  "fotograma": 1141,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 04.wav",
+  "volumen": 0.3,
+  "momento": "zoom al tramo 1 · SKILLS"
+ },
+ {
+  "inicio_s": 39.12,
+  "fotograma": 1174,
+  "archivo": "06 Varios/Golpe 12.wav",
+  "volumen": 0.35,
+  "momento": "sello 3 EPISODIOS"
+ },
+ {
+  "inicio_s": 40.97,
+  "fotograma": 1229,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 30.wav",
+  "volumen": 0.3,
+  "momento": "tarjeta EP.15"
+ },
+ {
+  "inicio_s": 43.05,
+  "fotograma": 1292,
+  "archivo": "06 Varios/Interfaz y ventanas/Hover 04.wav",
+  "volumen": 0.35,
+  "momento": "bocadillos: todo el mundo habla"
+ },
+ {
+  "inicio_s": 43.79,
+  "fotograma": 1314,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 31.wav",
+  "volumen": 0.3,
+  "momento": "tarjeta EP.16"
+ },
+ {
+  "inicio_s": 43.95,
+  "fotograma": 1319,
+  "archivo": "02 Clicks - textos/Bolígrafo.wav",
+  "volumen": 0.18,
+  "momento": "el lápiz escribe la skill"
+ },
+ {
+  "inicio_s": 44.85,
+  "fotograma": 1346,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 28.wav",
+  "volumen": 0.3,
+  "momento": "tarjeta EP.17"
+ },
+ {
+  "inicio_s": 46.21,
+  "fotograma": 1386,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 05.wav",
+  "volumen": 0.22,
+  "momento": "el bicho se esconde"
+ },
+ {
+  "inicio_s": 46.59,
+  "fotograma": 1398,
+  "archivo": "03 Glitches/Glitch digital 06.wav",
+  "volumen": 0.3,
+  "momento": "aparece la línea maliciosa"
+ },
+ {
+  "inicio_s": 49.25,
+  "fotograma": 1478,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 07.wav",
+  "volumen": 0.28,
+  "momento": "zoom a la tarjeta EP.17"
+ },
+ {
+  "inicio_s": 50.65,
+  "fotograma": 1520,
+  "archivo": "04 Destellos y notificaciones/Notificacion digital 05.wav",
+  "volumen": 0.3,
+  "momento": "cara de sorpresa"
+ },
+ {
+  "inicio_s": 52.03,
+  "fotograma": 1561,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 02.wav",
+  "volumen": 0.3,
+  "momento": "viaje al tramo 2 · LO BÁSICO"
+ },
+ {
+  "inicio_s": 53.748,
+  "fotograma": 1612,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 20.wav",
+  "volumen": 0.3,
+  "momento": "Claude Code"
+ },
+ {
+  "inicio_s": 54.97,
+  "fotograma": 1649,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 14.wav",
+  "volumen": 0.3,
+  "momento": "baldosa TUS CLAVES"
+ },
+ {
+  "inicio_s": 56.54,
+  "fotograma": 1696,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 16.wav",
+  "volumen": 0.2,
+  "momento": "la llave va hacia GitHub"
+ },
+ {
+  "inicio_s": 57.37,
+  "fotograma": 1721,
+  "archivo": "06 Varios/Error y pregunta 10.wav",
+  "volumen": 0.32,
+  "momento": "GitHub bloqueado"
+ },
+ {
+  "inicio_s": 58.05,
+  "fotograma": 1742,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 15.wav",
+  "volumen": 0.3,
+  "momento": "baldosa PERMISOS"
+ },
+ {
+  "inicio_s": 59.6,
+  "fotograma": 1788,
+  "archivo": "06 Varios/Interfaz y ventanas/Switch 01.wav",
+  "volumen": 0.35,
+  "momento": "interruptor se enciende"
+ },
+ {
+  "inicio_s": 60,
+  "fotograma": 1800,
+  "archivo": "06 Varios/Interfaz y ventanas/Switch 04.wav",
+  "volumen": 0.35,
+  "momento": "interruptor se apaga"
+ },
+ {
+  "inicio_s": 61.13,
+  "fotograma": 1834,
+  "archivo": "02 Clicks - textos/Pop up SFX.wav",
+  "volumen": 0.3,
+  "momento": "¿PUEDO?"
+ },
+ {
+  "inicio_s": 61.97,
+  "fotograma": 1859,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 27.wav",
+  "volumen": 0.3,
+  "momento": "baldosa DATOS"
+ },
+ {
+  "inicio_s": 63.29,
+  "fotograma": 1899,
+  "archivo": "04 Destellos y notificaciones/Destello 10.wav",
+  "volumen": 0.35,
+  "momento": "candado se cierra"
+ },
+ {
+  "inicio_s": 63.69,
+  "fotograma": 1911,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 16.wav",
+  "volumen": 0.3,
+  "momento": "baldosa COPIAS"
+ },
+ {
+  "inicio_s": 63.79,
+  "fotograma": 1914,
+  "archivo": "06 Varios/Interfaz y ventanas/Scroll 02.wav",
+  "volumen": 0.25,
+  "momento": "la flecha de la copia gira"
+ },
+ {
+  "inicio_s": 65.64,
+  "fotograma": 1969,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 05.wav",
+  "volumen": 0.3,
+  "momento": "viaje al tramo 3 · NACER SEGUROS"
+ },
+ {
+  "inicio_s": 66.88,
+  "fotograma": 2006,
+  "archivo": "06 Varios/Golpe 14.wav",
+  "volumen": 0.35,
+  "momento": "sello LO MÁS PRÁCTICO"
+ },
+ {
+  "inicio_s": 68.13,
+  "fotograma": 2044,
+  "archivo": "02 Clicks - textos/8-bit Game digital typing.wav",
+  "volumen": 0.12,
+  "momento": "se escribe el mensaje a Claude"
+ },
+ {
+  "inicio_s": 70.49,
+  "fotograma": 2115,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 21.wav",
+  "volumen": 0.3,
+  "momento": "WEBS"
+ },
+ {
+  "inicio_s": 71.23,
+  "fotograma": 2137,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 24.wav",
+  "volumen": 0.3,
+  "momento": "APPS"
+ },
+ {
+  "inicio_s": 71.87,
+  "fotograma": 2156,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 22.wav",
+  "volumen": 0.3,
+  "momento": "PROGRAMAS"
+ },
+ {
+  "inicio_s": 73.47,
+  "fotograma": 2204,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 19.wav",
+  "volumen": 0.3,
+  "momento": "AUTOMATIZACIONES"
+ },
+ {
+  "inicio_s": 74.42,
+  "fotograma": 2233,
+  "archivo": "04 Destellos y notificaciones/Notificacion digital 06.wav",
+  "volumen": 0.3,
+  "momento": "escudos: nacen seguros"
+ },
+ {
+  "inicio_s": 74.92,
+  "fotograma": 2248,
+  "archivo": "04 Destellos y notificaciones/Destello 05.wav",
+  "volumen": 0.3,
+  "momento": "sello QUE NAZCAN SEGUROS"
+ },
+ {
+  "inicio_s": 75.535,
+  "fotograma": 2266,
+  "archivo": "01 Woosh - transiciones/Woosh Effect 6.wav",
+  "volumen": 0.26,
+  "momento": "transición al bloque ep14_negocios"
+ },
+ {
+  "inicio_s": 76.75,
+  "fotograma": 2303,
+  "archivo": "02 Clicks - textos/Tick 05.wav",
+  "volumen": 0.3,
+  "momento": "NEGOCIOS COMO EL TUYO"
+ },
+ {
+  "inicio_s": 77.55,
+  "fotograma": 2327,
+  "archivo": "04 Destellos y notificaciones/Destello 07.wav",
+  "volumen": 0.3,
+  "momento": "EL TUYO"
+ },
+ {
+  "inicio_s": 78.07,
+  "fotograma": 2342,
+  "archivo": "03 Glitches/Glitch digital 02.wav",
+  "volumen": 0.25,
+  "momento": "aparece la jerga técnica"
+ },
+ {
+  "inicio_s": 78.65,
+  "fotograma": 2359,
+  "archivo": "02 Clicks - textos/Chasquido épico.wav",
+  "volumen": 0.3,
+  "momento": "la jerga se tacha y cae"
+ },
+ {
+  "inicio_s": 79.14,
+  "fotograma": 2374,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 40.wav",
+  "volumen": 0.26,
+  "momento": "transición al bloque ep14_novedad"
+ },
+ {
+  "inicio_s": 79.97,
+  "fotograma": 2399,
+  "archivo": "06 Varios/Golpe 13.wav",
+  "volumen": 0.4,
+  "momento": "sello NOVEDAD"
+ },
+ {
+  "inicio_s": 80.31,
+  "fotograma": 2409,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 26.wav",
+  "volumen": 0.3,
+  "momento": "carpeta del máster"
+ },
+ {
+  "inicio_s": 80.55,
+  "fotograma": 2417,
+  "archivo": "04 Destellos y notificaciones/Destello 08.wav",
+  "volumen": 0.3,
+  "momento": "chispas: recursos mejorados"
+ },
+ {
+  "inicio_s": 81.11,
+  "fotograma": 2433,
+  "archivo": "04 Destellos y notificaciones/Notificacion digital 04.wav",
+  "volumen": 0.25,
+  "momento": "logo de Drive"
+ },
+ {
+  "inicio_s": 82.42,
+  "fotograma": 2473,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 17.wav",
+  "volumen": 0.3,
+  "momento": "la carpeta se abre en módulos"
+ },
+ {
+  "inicio_s": 83.04,
+  "fotograma": 2491,
+  "archivo": "02 Clicks - textos/Tick 06.wav",
+  "volumen": 0.25,
+  "momento": "módulos 0, 1 y 2 en fila"
+ },
+ {
+  "inicio_s": 83.76,
+  "fotograma": 2513,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 10.wav",
+  "volumen": 0.28,
+  "momento": "la cámara baja a los recursos"
+ },
+ {
+  "inicio_s": 83.86,
+  "fotograma": 2516,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 32.wav",
+  "volumen": 0.3,
+  "momento": "ESQUEMA"
+ },
+ {
+  "inicio_s": 84.53,
+  "fotograma": 2536,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 33.wav",
+  "volumen": 0.3,
+  "momento": "GUÍA DE TEXTO"
+ },
+ {
+  "inicio_s": 85.65,
+  "fotograma": 2570,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 34.wav",
+  "volumen": 0.3,
+  "momento": "GUÍA VISUAL"
+ },
+ {
+  "inicio_s": 87.05,
+  "fotograma": 2612,
+  "archivo": "02 Clicks - textos/Pop up SFX.wav",
+  "volumen": 0.25,
+  "momento": "EN CADA EPISODIO"
+ },
+ {
+  "inicio_s": 87.91,
+  "fotograma": 2637,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 09.wav",
+  "volumen": 0.25,
+  "momento": "zoom out: todo ordenado"
+ },
+ {
+  "inicio_s": 88.44,
+  "fotograma": 2653,
+  "archivo": "06 Varios/Correct Answer sound effect.mp3",
+  "volumen": 0.22,
+  "momento": "pegatina ✓"
+ },
+ {
+  "inicio_s": 89.27,
+  "fotograma": 2678,
+  "archivo": "01 Woosh - transiciones/VS_Short Whoosh 1.wav",
+  "volumen": 0.26,
+  "momento": "transición al bloque ep14_cta"
+ },
+ {
+  "inicio_s": 89.87,
+  "fotograma": 2696,
+  "archivo": "02 Clicks - textos/Click suave 05.wav",
+  "volumen": 0.3,
+  "momento": "¿LOS QUIERES?"
+ },
+ {
+  "inicio_s": 90.63,
+  "fotograma": 2719,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 20.wav",
+  "volumen": 0.22,
+  "momento": "entra la caja de comentario"
+ },
+ {
+  "inicio_s": 90.98,
+  "fotograma": 2729,
+  "archivo": "02 Clicks - textos/Efecto type de letras.wav",
+  "volumen": 0.3,
+  "momento": "se escribe AUDITORIA"
+ },
+ {
+  "inicio_s": 91.89,
+  "fotograma": 2757,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 25.wav",
+  "volumen": 0.35,
+  "momento": "se envía el comentario"
+ },
+ {
+  "inicio_s": 92.19,
+  "fotograma": 2766,
+  "archivo": "04 Destellos y notificaciones/Notificacion digital 09.wav",
+  "volumen": 0.3,
+  "momento": "llega la respuesta"
+ },
+ {
+  "inicio_s": 92.95,
+  "fotograma": 2789,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 08.wav",
+  "volumen": 0.25,
+  "momento": "la cámara baja al perfil"
+ },
+ {
+  "inicio_s": 95,
+  "fotograma": 2850,
+  "archivo": "06 Varios/Interfaz y ventanas/Hover 06.wav",
+  "volumen": 0.4,
+  "momento": "el dedo toca el link de la bio"
+ },
+ {
+  "inicio_s": 95.62,
+  "fotograma": 2869,
+  "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 01.wav",
+  "volumen": 0.25,
+  "momento": "la cámara baja a la auditoría"
+ },
+ {
+  "inicio_s": 96.37,
+  "fotograma": 2891,
+  "archivo": "06 Varios/Golpe 12.wav",
+  "volumen": 0.4,
+  "momento": "sello AUDITORÍA PARA TU NEGOCIO"
+ },
+ {
+  "inicio_s": 98.22,
+  "fotograma": 2947,
+  "archivo": "06 Varios/Sci-fi 10.wav",
+  "volumen": 0.25,
+  "momento": "los engranajes aceleran"
+ },
+ {
+  "inicio_s": 99.15,
+  "fotograma": 2975,
+  "archivo": "02 Clicks - textos/Tick 10.wav",
+  "volumen": 0.35,
+  "momento": "PROCESOS"
+ },
+ {
+  "inicio_s": 99.47,
+  "fotograma": 2984,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 30.wav",
+  "volumen": 0.26,
+  "momento": "transición al bloque ep14_avance"
+ },
+ {
+  "inicio_s": 99.65,
+  "fotograma": 2989,
+  "archivo": "06 Varios/Interfaz y ventanas/Scroll 03.wav",
+  "volumen": 0.25,
+  "momento": "la carretera avanza a la parada 15"
+ },
+ {
+  "inicio_s": 100.59,
+  "fotograma": 3018,
+  "archivo": "02 Clicks - textos/Tick 03.wav",
+  "volumen": 0.3,
+  "momento": "EP.15"
+ },
+ {
+  "inicio_s": 100.79,
+  "fotograma": 3024,
+  "archivo": "04 Destellos y notificaciones/Destello 04.wav",
+  "volumen": 0.35,
+  "momento": "se enciende la parada 15"
+ },
+ {
+  "inicio_s": 101.19,
+  "fotograma": 3036,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 29.wav",
+  "volumen": 0.3,
+  "momento": "QUÉ SON LAS SKILLS"
+ },
+ {
+  "inicio_s": 104.65,
+  "fotograma": 3140,
+  "archivo": "06 Varios/Interfaz y ventanas/Ventana 12.wav",
+  "volumen": 0.3,
+  "momento": "aparece el perfil"
+ },
+ {
+  "inicio_s": 105.2,
+  "fotograma": 3156,
+  "archivo": "06 Varios/Interfaz y ventanas/Switch 07.wav",
+  "volumen": 0.4,
+  "momento": "pulsa Seguir"
+ }
+]

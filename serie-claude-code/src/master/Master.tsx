@@ -1,5 +1,7 @@
 /** Reel de la serie «Máster de Claude Code»: bloques temáticos con transición, subtítulos, insignia, marca de agua y sonido. */
+import { CameraMotionBlur } from "@remotion/motion-blur";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
+import type { TransitionPresentation } from "@remotion/transitions";
 import React, { useMemo } from "react";
 import { AbsoluteFill, Easing, useCurrentFrame } from "remotion";
 import { BLOQUES } from "./bloques";
@@ -7,8 +9,12 @@ import { Insignia, MarcaAgua } from "./componentes/Insignia";
 import { Sonido } from "./componentes/Sonido";
 import { Subtitulos, VeloSuperior, trocear } from "./componentes/Subtitulos";
 import { C, FPS, crearLinea } from "./nucleo";
+import { slide } from "@remotion/transitions/slide";
 import { avance } from "./transicion";
 import type { EpisodioMaster } from "./tipos";
+
+/** slide left = el bloque nuevo llega desde la derecha; slide up = llega desde abajo */
+const DIRECCION = { izq: "from-right", der: "from-left", arriba: "from-bottom", abajo: "from-top" } as const;
 
 export const TRANS = 20; // fotogramas de cada transición entre bloques (0,67 s)
 
@@ -27,8 +33,7 @@ export const Master: React.FC<EpisodioMaster> = (ep) => {
   };
   const finIntro = (cortesF[1] ?? Math.round(3.7 * FPS)) / FPS;
   const ultimo = calc.frames;
-  return (
-    <AbsoluteFill style={{ background: C.fondo }}>
+  const escenas = (
       <TransitionSeries>
         {ep.bloques.flatMap((b, i) => {
           const B = BLOQUES[b.tipo];
@@ -44,11 +49,27 @@ export const Master: React.FC<EpisodioMaster> = (ep) => {
           ];
           if (i < n - 1)
             items.push(
-              <TransitionSeries.Transition key={`t${i}`} presentation={avance()} timing={linearTiming({ durationInFrames: TRANS, easing: Easing.bezier(0.45, 0, 0.55, 1) })} />,
+              <TransitionSeries.Transition
+                key={`t${i}`}
+                presentation={(ep.bloques[i + 1].transicion ? slide({ direction: DIRECCION[ep.bloques[i + 1].transicion!] }) : avance()) as TransitionPresentation<Record<string, unknown>>}
+                timing={linearTiming({ durationInFrames: TRANS, easing: ep.bloques[i + 1].transicion ? Easing.bezier(0.83, 0, 0.17, 1) : Easing.bezier(0.45, 0, 0.55, 1) })}
+              />,
             );
           return items;
         })}
       </TransitionSeries>
+  );
+  const mb = ep.motion_blur;
+  return (
+    <AbsoluteFill style={{ background: C.fondo }}>
+      {mb && mb.samples > 1 ? (
+        // motion blur de cámara: cada fotograma mezcla `samples` instantes dentro del obturador (shutterAngle grados)
+        <CameraMotionBlur samples={mb.samples} shutterAngle={mb.shutterAngle ?? 300}>
+          {escenas}
+        </CameraMotionBlur>
+      ) : (
+        escenas
+      )}
       <VeloSuperior />
       <Subtitulos bloques={subs} t={t} />
       <Insignia t={t} at={finIntro - 0.5} episodio={ep.episodio} total={ep.total} />

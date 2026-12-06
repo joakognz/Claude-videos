@@ -40,8 +40,15 @@ export type EpisodioMaster = {
   avance?: { titulo: string; subtitulo?: string };
   clips?: Record<string, { src: string; ancho: number; alto: number; recorteArriba?: number }>;
   escenas: { id: string; voz: string }[];
-  bloques: { tipo: string; desde: string }[];
+  /** transicion (EP.14 en adelante): slide del bloque que entra (izq = slide left, arriba = slide up…) */
+  bloques: { tipo: string; desde: string; transicion?: "izq" | "der" | "arriba" | "abajo" }[];
   estilo?: Record<string, string>;
+  /** "libreria": efectos solo de la librería del usuario (public/sfx/, ver sfx.ts); si falta, los sintetizados */
+  sonidos?: "libreria";
+  /** motion blur de cámara para todo el reel menos subtítulos e insignias (EP.14 en adelante) */
+  motion_blur?: { samples: number; shutterAngle?: number };
+  /** woosh de la librería para los cortes entre bloques (se rotan) */
+  sfx_cortes?: string[];
   /** lo calcula calculateMetadata */
   calc?: Calculo;
 };

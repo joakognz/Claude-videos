@@ -10,6 +10,7 @@ Todas tienen el mismo estilo (trazo negro grueso, colores planos, fondo crema), 
 | `ilustracion_web.png` | la web de la floristería en el navegador, con el cursor | 1080x1920 | EP.13 (opción WEB) |
 | `ilustracion_automatizacion.png` | móvil con un chat, engranajes y el flujo flor → engranaje → ✓ | 1080x1920 | EP.13 (opción AUTOMATIZAR) |
 | `ilustracion_a_medida.png` | panel de pedidos de la floristería con gráfico de barras y una llave inglesa | 1080x1920 | EP.13 (opción A MEDIDA) |
+| `resultado_votacion_ep13.png` | historia con el resultado real de la votación del EP.13 (no se cambia ningún número) | 1080x1920 | EP.14 |
 
 Las tres del EP.13 llegaron también en SVG y JPG; se guarda solo el PNG.
 

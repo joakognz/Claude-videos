@@ -1,0 +1,541 @@
+/**
+ * Iconos del módulo 2 (EP.14 en adelante), dibujados a mano en SVG y con personalidad: estilo pegatina (trazo de tinta
+ * grueso, colores planos crema y coral, sombra dura desplazada) y, cuando tiene sentido, ojos que parpadean y miran.
+ * Sustituyen a los iconos de línea de public/iconos/ (que se quedan solo para los episodios anteriores).
+ * Todos reciben s (tamaño en px) y, si se animan, t (segundos) y sus parámetros de 0 a 1.
+ */
+import React from "react";
+import { C, MONO, UI, clamp01 } from "../../nucleo";
+import { FT, tildes } from "./Mov14";
+
+export const INK = "#17130F";
+export const CREMA = "#F6EEDC";
+export const CORAL = "#D97757";
+export const CORAL2 = "#F0A989";
+export const OSCURO = "#2A2420";
+export const ROJO = "#E5484D";
+export const VERDE = "#5BB98C";
+const TR = 4; // grosor del trazo (en unidades de un viewBox de 100)
+
+const Lienzo: React.FC<{ s: number; children: React.ReactNode; vb?: string; sombra?: boolean; style?: React.CSSProperties }> = ({ s, children, vb = "0 0 100 100", sombra = true, style }) => {
+  const [, , w, h] = vb.split(" ").map(Number);
+  return (
+    <svg width={s} height={(s * h) / w} viewBox={vb} style={{ display: "block", overflow: "visible", filter: sombra ? `drop-shadow(${s * 0.03}px ${s * 0.05}px 0 rgba(0,0,0,0.45))` : undefined, ...style }}>
+      {children}
+    </svg>
+  );
+};
+
+/** Parpadeo determinista: devuelve la apertura de los ojos (0 cerrado, 1 abierto). */
+export const parpadeo = (t: number, fase = 0) => {
+  const ciclo = 3.1 + (fase % 1) * 1.3;
+  const k = (t + fase * 2.7) % ciclo;
+  return k < 0.14 ? Math.abs(k - 0.07) / 0.07 : 1;
+};
+
+/** Par de ojos (centro cx, cy). mira: desplazamiento de las pupilas (-1..1). */
+export const Ojos: React.FC<{ cx: number; cy: number; sep?: number; r?: number; t: number; fase?: number; mira?: { x: number; y: number }; susto?: number }> = ({
+  cx, cy, sep = 16, r = 7.5, t, fase = 0, mira = { x: 0, y: 0 }, susto = 0,
+}) => {
+  const a = parpadeo(t, fase);
+  const rr = r * (1 + 0.25 * susto);
+  return (
+    <g>
+      {[-1, 1].map((k) => (
+        <g key={k}>
+          <ellipse cx={cx + k * sep} cy={cy} rx={rr} ry={rr * 1.15 * Math.max(0.08, a)} fill="#FFFFFF" stroke={INK} strokeWidth={2.6} />
+          {a > 0.4 && <circle cx={cx + k * sep + mira.x * rr * 0.45} cy={cy + mira.y * rr * 0.45} r={rr * (0.5 - 0.15 * susto)} fill={INK} />}
+          {a > 0.4 && <circle cx={cx + k * sep + mira.x * rr * 0.45 + rr * 0.18} cy={cy + mira.y * rr * 0.45 - rr * 0.2} r={rr * 0.16} fill="#FFFFFF" />}
+        </g>
+      ))}
+    </g>
+  );
+};
+
+const Boca: React.FC<{ cx: number; cy: number; w?: number; tipo?: "sonrisa" | "o" | "recta" | "mueca" }> = ({ cx, cy, w = 12, tipo = "sonrisa" }) =>
+  tipo === "o" ? (
+    <ellipse cx={cx} cy={cy + 2} rx={w * 0.45} ry={w * 0.6} fill={INK} />
+  ) : tipo === "recta" ? (
+    <path d={`M${cx - w / 2} ${cy} H${cx + w / 2}`} stroke={INK} strokeWidth={3} strokeLinecap="round" />
+  ) : tipo === "mueca" ? (
+    <path d={`M${cx - w / 2} ${cy + 2} Q${cx - w / 4} ${cy - 3} ${cx} ${cy + 1} T${cx + w / 2} ${cy - 1}`} fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+  ) : (
+    <path d={`M${cx - w / 2} ${cy - 1} Q${cx} ${cy + w * 0.55} ${cx + w / 2} ${cy - 1}`} fill={INK} stroke={INK} strokeWidth={2.4} strokeLinejoin="round" />
+  );
+
+// ── seguridad ───────────────────────────────────────────────────────────────────────────────────────────────────
+/** Escudo con cara y candado en el pecho. `brillo` 0..1 (destello del borde). */
+export const Escudo: React.FC<{ s: number; t: number; brillo?: number; cara?: "sonrisa" | "o" | "recta" }> = ({ s, t, brillo = 0, cara = "sonrisa" }) => (
+  <Lienzo s={s}>
+    <path d="M50 4 L88 16 V46 C88 72 70 88 50 96 C30 88 12 72 12 46 V16 Z" fill={CORAL} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <path d="M50 13 L79 22 V46 C79 66 66 79 50 86 C34 79 21 66 21 46 V22 Z" fill={CREMA} stroke={INK} strokeWidth={2.4} strokeLinejoin="round" />
+    <path d="M27 26 L45 20" stroke="#FFFFFF" strokeWidth={4} strokeLinecap="round" opacity={0.8} />
+    <Ojos cx={50} cy={40} sep={12} r={6} t={t} fase={0.3} />
+    <Boca cx={50} cy={53} w={10} tipo={cara} />
+    <rect x={40} y={62} width={20} height={15} rx={3.5} fill={CORAL} stroke={INK} strokeWidth={2.6} />
+    <path d="M44 62 V58 A6 6 0 0 1 56 58 V62" fill="none" stroke={INK} strokeWidth={2.6} />
+    <circle cx={50} cy={69} r={2.2} fill={INK} />
+    {brillo > 0 && <path d="M50 4 L88 16 V46 C88 72 70 88 50 96 C30 88 12 72 12 46 V16 Z" fill="none" stroke="#FFFFFF" strokeWidth={3} opacity={brillo} />}
+  </Lienzo>
+);
+
+/** Sobre de gala con sello de lacre. `abre` 0..1 levanta la solapa. */
+export const SobreGala: React.FC<{ s: number; abre: number; children?: React.ReactNode }> = ({ s, abre, children }) => {
+  const k = clamp01(abre);
+  const flap = 1 - 2 * k; // 1 cerrada (hacia abajo), -1 abierta (hacia arriba)
+  return (
+    <div style={{ position: "relative", width: s, height: s * 0.68 }}>
+      <Lienzo s={s} vb="0 0 140 96" style={{ position: "absolute", left: 0, top: 0 }}>
+        <rect x={4} y={14} width={132} height={78} rx={8} fill="#EADFC6" stroke={INK} strokeWidth={TR} />
+        {k > 0.5 && (
+          <g transform={`translate(0 14) scale(1 ${flap}) translate(0 -14)`}>
+            <path d="M4 14 L70 58 L136 14 Z" fill="#E2D5B9" stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+          </g>
+        )}
+      </Lienzo>
+      {/* lo que sale del sobre va entre el fondo y el frente */}
+      <div style={{ position: "absolute", left: 0, top: 0, width: s, height: s * 0.68 }}>{children}</div>
+      <Lienzo s={s} vb="0 0 140 96" sombra={false} style={{ position: "absolute", left: 0, top: 0 }}>
+        <path d="M4 40 L70 70 L136 40 V84 A8 8 0 0 1 128 92 H12 A8 8 0 0 1 4 84 Z" fill={CREMA} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+        <path d="M4 92 L58 60 M136 92 L82 60" stroke={INK} strokeWidth={2.2} opacity={0.5} />
+        {k <= 0.5 && (
+          <g transform={`translate(0 14) scale(1 ${flap}) translate(0 -14)`}>
+            <path d="M4 14 L70 58 L136 14 Z" fill={CREMA} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+          </g>
+        )}
+        {k < 0.5 && (
+          <g transform={`translate(70 ${14 + 44 * flap})`}>
+            <circle r={13} fill={CORAL} stroke={INK} strokeWidth={3} />
+            <path d="M0 -7 L2.2 -2.2 L7 -2 L3.2 1.4 L4.4 6.4 L0 3.6 L-4.4 6.4 L-3.2 1.4 L-7 -2 L-2.2 -2.2 Z" fill={CREMA} />
+          </g>
+        )}
+      </Lienzo>
+    </div>
+  );
+};
+
+/** Corona (la ganadora). */
+export const Corona: React.FC<{ s: number }> = ({ s }) => (
+  <Lienzo s={s} vb="0 0 100 70">
+    <path d="M8 60 L4 16 L28 36 L50 6 L72 36 L96 16 L92 60 Z" fill="#F4C152" stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <rect x={8} y={56} width={84} height={10} rx={3} fill={CORAL} stroke={INK} strokeWidth={3} />
+    {[28, 50, 72].map((x) => <circle key={x} cx={x} cy={44} r={4.5} fill={CREMA} stroke={INK} strokeWidth={2} />)}
+  </Lienzo>
+);
+
+// ── la elección ─────────────────────────────────────────────────────────────────────────────────────────────────
+/** Personaje bola (el que crea con IA y se salta la seguridad). `salto` 0..1 aplasta/estira. */
+export const Bolita: React.FC<{ s: number; t: number; estira?: number; cara?: "sonrisa" | "o" | "mueca"; mira?: { x: number; y: number } }> = ({ s, t, estira = 0, cara = "sonrisa", mira }) => (
+  <Lienzo s={s}>
+    <g transform={`translate(50 92) scale(${1 - 0.18 * estira} ${1 + 0.22 * estira}) translate(-50 -92)`}>
+      <ellipse cx={50} cy={56} rx={36} ry={36} fill={CORAL2} stroke={INK} strokeWidth={TR} />
+      <path d="M26 40 Q34 28 46 28" stroke="#FFFFFF" strokeWidth={4} strokeLinecap="round" fill="none" opacity={0.75} />
+      <Ojos cx={52} cy={52} sep={11} r={6.5} t={t} fase={0.7} mira={mira ?? { x: 0.6, y: 0 }} susto={cara === "o" ? 1 : 0} />
+      <Boca cx={54} cy={68} w={11} tipo={cara} />
+    </g>
+  </Lienzo>
+);
+
+/** Chispa de IA (estrella de cuatro puntas). */
+export const Chispa: React.FC<{ s: number; color?: string }> = ({ s, color = "#F4C152" }) => (
+  <Lienzo s={s}>
+    <path d="M50 4 C54 34 66 46 96 50 C66 54 54 66 50 96 C46 66 34 54 4 50 C34 46 46 34 50 4 Z" fill={color} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+  </Lienzo>
+);
+
+/** Triángulo de aviso con cara de susto. */
+export const Aviso: React.FC<{ s: number; t: number }> = ({ s, t }) => (
+  <Lienzo s={s}>
+    <path d="M50 6 L96 88 H4 Z" fill="#F4C152" stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <Ojos cx={50} cy={52} sep={10} r={6} t={t} fase={0.1} susto={1} />
+    <Boca cx={50} cy={70} w={9} tipo="o" />
+  </Lienzo>
+);
+
+/** Etiqueta de precio que se balancea (lo caro). */
+export const Precio: React.FC<{ s: number; texto?: string }> = ({ s, texto = "€€€" }) => (
+  <div style={{ position: "relative", width: s, height: s * 0.62 }}>
+    <Lienzo s={s} vb="0 0 120 74" style={{ position: "absolute" }}>
+      <path d="M4 37 L28 6 H112 A4 4 0 0 1 116 10 V64 A4 4 0 0 1 112 68 H28 Z" fill={CREMA} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+      <circle cx={26} cy={37} r={6} fill={C.fondo} stroke={INK} strokeWidth={3} />
+    </Lienzo>
+    <div style={{ position: "absolute", left: s * 0.3, right: s * 0.06, top: 0, bottom: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FT, fontWeight: 800, fontSize: s * 0.26, color: ROJO }}>{tildes(texto)}</div>
+  </div>
+);
+
+/** Peldaño / bloque del camino con texto. `roto` 0..1 lo agrieta. */
+export const Bloque: React.FC<{ w: number; h: number; texto: string; color?: string; tinta?: string; roto?: number; fantasma?: number }> = ({ w, h, texto, color = CREMA, tinta = INK, roto = 0, fantasma = 0 }) => (
+  <div style={{ position: "relative", width: w, height: h }}>
+    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} style={{ position: "absolute", overflow: "visible", filter: fantasma ? undefined : "drop-shadow(5px 8px 0 rgba(0,0,0,0.45))" }}>
+      <rect x={3} y={3} width={w - 6} height={h - 6} rx={18} fill={fantasma ? "transparent" : color} stroke={fantasma ? C.acento : INK} strokeWidth={fantasma ? 5 : 6} strokeDasharray={fantasma ? "18 14" : undefined} />
+      {roto > 0 && (
+        <path d={`M${w * 0.52} 3 L${w * 0.44} ${h * 0.35} L${w * 0.58} ${h * 0.55} L${w * 0.47} ${h - 3}`} fill="none" stroke={INK} strokeWidth={7} strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - roto} />
+      )}
+    </svg>
+    <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FT, fontWeight: 800, fontSize: Math.min(h * 0.3, w * 0.1), color: fantasma ? C.acento : tinta, letterSpacing: 0.5, whiteSpace: "nowrap" }}>{tildes(texto)}</div>
+  </div>
+);
+
+// ── la regla ────────────────────────────────────────────────────────────────────────────────────────────────────
+/** Medidor de riesgo: `aguja` 0 (bajo, verde) .. 1 (alto, rojo). */
+export const Medidor: React.FC<{ s: number; aguja: number; t: number }> = ({ s, aguja, t }) => {
+  const ang = -80 + 160 * aguja;
+  const arco = (a0: number, a1: number) => {
+    const p = (a: number) => [50 + 38 * Math.sin((a * Math.PI) / 180), 62 - 38 * Math.cos((a * Math.PI) / 180)];
+    const [x0, y0] = p(a0);
+    const [x1, y1] = p(a1);
+    return `M${x0} ${y0} A38 38 0 0 1 ${x1} ${y1}`;
+  };
+  return (
+    <Lienzo s={s} vb="0 0 100 80">
+      <path d="M6 66 A44 44 0 0 1 94 66 Z" fill={CREMA} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+      <path d={arco(-80, -28)} stroke={VERDE} strokeWidth={9} fill="none" />
+      <path d={arco(-26, 26)} stroke="#F4C152" strokeWidth={9} fill="none" />
+      <path d={arco(28, 80)} stroke={ROJO} strokeWidth={9} fill="none" />
+      <g transform={`rotate(${ang + Math.sin(t * 9) * 1.5} 50 62)`}>
+        <path d="M47 62 L50 26 L53 62 Z" fill={INK} stroke={INK} strokeWidth={2} strokeLinejoin="round" />
+      </g>
+      <circle cx={50} cy={62} r={6} fill={CORAL} stroke={INK} strokeWidth={3} />
+    </Lienzo>
+  );
+};
+
+/** Varita mágica con estrellitas (los milagros). */
+export const Varita: React.FC<{ s: number; t: number }> = ({ s, t }) => (
+  <Lienzo s={s}>
+    <path d="M14 90 L58 46" stroke={INK} strokeWidth={13} strokeLinecap="round" />
+    <path d="M14 90 L58 46" stroke={OSCURO} strokeWidth={7} strokeLinecap="round" />
+    <path d="M50 54 L58 46" stroke={CREMA} strokeWidth={7} strokeLinecap="round" />
+    <path d="M70 12 L75 26 L90 27 L78 36 L82 50 L70 42 L58 50 L62 36 L50 27 L65 26 Z" fill="#F4C152" stroke={INK} strokeWidth={3.4} strokeLinejoin="round" transform={`rotate(${Math.sin(t * 3) * 8} 70 32)`} />
+    {[[30, 30], [88, 64], [40, 14]].map(([x, y], i) => (
+      <circle key={i} cx={x} cy={y} r={3 + 1.5 * Math.sin(t * 5 + i * 2)} fill="#F4C152" stroke={INK} strokeWidth={1.6} />
+    ))}
+  </Lienzo>
+);
+
+// ── skills ──────────────────────────────────────────────────────────────────────────────────────────────────────
+/** Documento SKILL.md con esquina doblada. `lineas` 0..1 escritas; `oculta` 0..1 enseña la línea maliciosa. */
+export const DocSkill: React.FC<{ s: number; t: number; lineas?: number; oculta?: number; cara?: boolean; titulo?: string }> = ({ s, t, lineas = 1, oculta = 0, cara = true, titulo = "SKILL.md" }) => {
+  const anchos = [62, 48, 56, 40, 52];
+  return (
+    <div style={{ position: "relative", width: s * 0.8, height: s }}>
+      <Lienzo s={s * 0.8} vb="0 0 80 100" style={{ position: "absolute" }}>
+        <path d="M6 4 H56 L76 24 V94 A3 3 0 0 1 73 97 H6 A3 3 0 0 1 3 94 V7 A3 3 0 0 1 6 4 Z" fill={CREMA} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+        <path d="M56 4 V24 H76" fill={CORAL2} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+        {anchos.map((w, i) => {
+          const k = clamp01(lineas * anchos.length - i);
+          return k > 0 ? <rect key={i} x={11} y={38 + i * 10.5} width={w * k} height={5} rx={2.5} fill={i === 3 && oculta > 0 ? ROJO : "#C9BBA0"} opacity={i === 3 && oculta > 0 ? 0.35 + 0.65 * oculta : 1} /> : null;
+        })}
+        {oculta > 0 && <rect x={7} y={66.5} width={66} height={12} rx={3} fill="none" stroke={ROJO} strokeWidth={2.4} strokeDasharray="4 3" opacity={oculta} />}
+        {cara && <Ojos cx={40} cy={27} sep={9} r={4.6} t={t} fase={0.5} mira={{ x: oculta > 0.5 ? -0.8 : 0, y: 0 }} susto={oculta} />}
+      </Lienzo>
+      <div style={{ position: "absolute", left: s * 0.09, top: s * 0.045, fontFamily: MONO, fontWeight: 700, fontSize: s * 0.075, color: INK }}>{titulo}</div>
+    </div>
+  );
+};
+
+/** Lápiz gordito. */
+export const Lapiz: React.FC<{ s: number }> = ({ s }) => (
+  <Lienzo s={s}>
+    <g transform="rotate(40 50 50)">
+      <rect x={38} y={6} width={24} height={60} rx={3} fill="#F4C152" stroke={INK} strokeWidth={TR} />
+      <rect x={38} y={6} width={24} height={12} rx={3} fill={CORAL2} stroke={INK} strokeWidth={TR} />
+      <path d="M38 66 L50 92 L62 66 Z" fill={CREMA} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+      <path d="M45.5 82 L50 92 L54.5 82 Z" fill={INK} />
+      <path d="M50 18 V66" stroke={INK} strokeWidth={2} opacity={0.35} />
+    </g>
+  </Lienzo>
+);
+
+/** Bichito con cuernos que se esconde (el ataque escondido). */
+export const Bicho: React.FC<{ s: number; t: number; mira?: { x: number; y: number } }> = ({ s, t, mira = { x: 0.7, y: -0.2 } }) => (
+  <Lienzo s={s}>
+    <path d="M30 34 L22 10 L40 26 M70 34 L78 10 L60 26" fill={ROJO} stroke={INK} strokeWidth={3.4} strokeLinejoin="round" />
+    <ellipse cx={50} cy={58} rx={34} ry={32} fill="#3B2A4A" stroke={INK} strokeWidth={TR} />
+    <Ojos cx={50} cy={52} sep={12} r={7} t={t} fase={0.9} mira={mira} />
+    <path d="M38 72 L42 67 L46 72 L50 67 L54 72 L58 67 L62 72" fill="none" stroke="#FFFFFF" strokeWidth={2.6} strokeLinejoin="round" />
+    {[[22, 86], [78, 86]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={9} ry={5} fill="#3B2A4A" stroke={INK} strokeWidth={3} />)}
+  </Lienzo>
+);
+
+/** Cara de sorpresa (boca abierta). `abre` 0..1. */
+export const Sorpresa: React.FC<{ s: number; t: number; abre: number }> = ({ s, t, abre }) => (
+  <Lienzo s={s}>
+    <circle cx={50} cy={52} r={44} fill="#F4C152" stroke={INK} strokeWidth={TR} />
+    <path d="M24 26 Q32 18 40 24 M60 24 Q68 18 76 26" stroke={INK} strokeWidth={3.4} fill="none" strokeLinecap="round" transform={`translate(0 ${-6 * abre})`} />
+    <Ojos cx={50} cy={40} sep={15} r={7.5} t={t} fase={0.2} susto={abre} />
+    <ellipse cx={50} cy={70} rx={8 + 3 * abre} ry={4 + 12 * abre} fill={INK} />
+    <ellipse cx={50} cy={74 + 4 * abre} rx={5 * abre} ry={4 * abre} fill={ROJO} />
+    <circle cx={22} cy={60} r={6} fill={CORAL2} opacity={0.7} />
+    <circle cx={78} cy={60} r={6} fill={CORAL2} opacity={0.7} />
+  </Lienzo>
+);
+
+/** Bocadillos de gente que habla (todo el mundo habla de ellas). */
+export const Charla: React.FC<{ s: number; t: number; color?: string }> = ({ s, t, color = CREMA }) => (
+  <Lienzo s={s} vb="0 0 100 80">
+    <path d="M8 8 H72 A6 6 0 0 1 78 14 V44 A6 6 0 0 1 72 50 H34 L20 62 L22 50 H8 A6 6 0 0 1 2 44 V14 A6 6 0 0 1 8 8 Z" fill={color} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    {[0, 1, 2].map((i) => <circle key={i} cx={24 + i * 16} cy={29 - Math.max(0, Math.sin(t * 7 - i * 0.9)) * 4} r={4.5} fill={INK} />)}
+  </Lienzo>
+);
+
+// ── lo básico ───────────────────────────────────────────────────────────────────────────────────────────────────
+/** Llave con cara en el ojo de la llave. */
+export const Llave: React.FC<{ s: number; t: number; cara?: "sonrisa" | "o" | "mueca" }> = ({ s, t, cara = "sonrisa" }) => (
+  <Lienzo s={s} vb="0 0 120 70">
+    <path d="M58 30 H112 V40 H104 V52 H94 V40 H86 V48 H76 V40 H58 Z" fill="#F4C152" stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <circle cx={34} cy={35} r={28} fill="#F4C152" stroke={INK} strokeWidth={TR} />
+    <Ojos cx={34} cy={31} sep={9} r={5.5} t={t} fase={0.4} susto={cara === "o" ? 1 : 0} />
+    <Boca cx={34} cy={45} w={9} tipo={cara} />
+  </Lienzo>
+);
+
+/** Archivo .env con la clave (ficticia). */
+export const ArchivoEnv: React.FC<{ s: number; candado?: number }> = ({ s, candado = 0 }) => (
+  <div style={{ position: "relative", width: s, height: s * 0.62 }}>
+    <Lienzo s={s} vb="0 0 120 74" style={{ position: "absolute" }}>
+      <rect x={3} y={3} width={114} height={68} rx={8} fill={OSCURO} stroke={INK} strokeWidth={TR} />
+      <rect x={3} y={3} width={114} height={16} rx={8} fill="#3A322C" stroke={INK} strokeWidth={TR} />
+      {[0, 1, 2].map((i) => <circle key={i} cx={13 + i * 8} cy={11} r={2.6} fill={[ROJO, "#F4C152", VERDE][i]} />)}
+    </Lienzo>
+    <div style={{ position: "absolute", left: s * 0.08, top: s * 0.2, fontFamily: MONO, fontWeight: 700, fontSize: s * 0.075, color: CORAL2, lineHeight: 1.6 }}>
+      <div style={{ color: "#8C93A3" }}>.env</div>
+      <div>CLAVE=FICTICIA_••••</div>
+    </div>
+    {candado > 0 && (
+      <div style={{ position: "absolute", right: -s * 0.1, bottom: -s * 0.12, transform: `scale(${candado})` }}>
+        <Candado s={s * 0.34} cierra={candado} />
+      </div>
+    )}
+  </div>
+);
+
+/** Candado redondito. `cierra` 0..1 baja el arco. */
+export const Candado: React.FC<{ s: number; cierra?: number }> = ({ s, cierra = 1 }) => (
+  <Lienzo s={s}>
+    <path d={`M30 ${48 - 16 * (1 - cierra)} V30 A20 20 0 0 1 70 30 V${48 - 0 * cierra}`} fill="none" stroke={INK} strokeWidth={12} strokeLinecap="round" />
+    <path d={`M30 ${48 - 16 * (1 - cierra)} V30 A20 20 0 0 1 70 30 V48`} fill="none" stroke="#B9AE98" strokeWidth={6} strokeLinecap="round" />
+    <rect x={14} y={44} width={72} height={52} rx={12} fill={CORAL} stroke={INK} strokeWidth={TR} />
+    <circle cx={50} cy={66} r={7} fill={INK} />
+    <path d="M50 70 V82" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+  </Lienzo>
+);
+
+/** Panel de interruptores (permisos). `estados` 0..1 por interruptor. */
+export const Interruptores: React.FC<{ s: number; estados: number[]; etiquetas?: string[] }> = ({ s, estados, etiquetas = [] }) => (
+  <div style={{ position: "relative", width: s, height: s * 0.2 * estados.length + s * 0.08, borderRadius: s * 0.08, background: CREMA, border: `${s * 0.025}px solid ${INK}`, boxShadow: `${s * 0.03}px ${s * 0.05}px 0 rgba(0,0,0,0.45)`, padding: `${s * 0.04}px ${s * 0.07}px`, boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-around" }}>
+    {estados.map((e, i) => (
+      <div key={i} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: s * 0.05 }}>
+        <div style={{ fontFamily: UI, fontWeight: 700, fontSize: s * 0.075, color: INK, whiteSpace: "nowrap" }}>{etiquetas[i] ?? ""}</div>
+        <div style={{ position: "relative", width: s * 0.26, height: s * 0.13, borderRadius: 999, background: e > 0.5 ? VERDE : "#C9BBA0", border: `${s * 0.018}px solid ${INK}`, flexShrink: 0 }}>
+          <div style={{ position: "absolute", top: s * 0.008, left: s * 0.01 + e * s * 0.12, width: s * 0.1, height: s * 0.1, borderRadius: "50%", background: "#FFFFFF", border: `${s * 0.015}px solid ${INK}` }} />
+        </div>
+      </div>
+    ))}
+  </div>
+);
+
+/** Ficha de cliente (datos) con candado. */
+export const FichaCliente: React.FC<{ s: number; t: number; candado?: number }> = ({ s, t, candado = 0 }) => (
+  <div style={{ position: "relative", width: s, height: s * 0.64 }}>
+    <Lienzo s={s} vb="0 0 120 76" style={{ position: "absolute" }}>
+      <rect x={3} y={3} width={114} height={70} rx={9} fill={CREMA} stroke={INK} strokeWidth={TR} />
+      <circle cx={30} cy={33} r={15} fill={CORAL2} stroke={INK} strokeWidth={3} />
+      <Ojos cx={30} cy={31} sep={5.5} r={3.2} t={t} fase={0.6} />
+      <path d="M14 66 A16 14 0 0 1 46 66" fill={CORAL} stroke={INK} strokeWidth={3} />
+      {[22, 34, 46].map((y, i) => <rect key={y} x={56} y={y} width={[48, 38, 44][i]} height={6} rx={3} fill="#C9BBA0" />)}
+    </Lienzo>
+    {candado > 0 && (
+      <div style={{ position: "absolute", right: -s * 0.08, bottom: -s * 0.1, transform: `scale(${Math.min(1, candado * 1.2)})` }}>
+        <Candado s={s * 0.34} cierra={candado} />
+      </div>
+    )}
+  </div>
+);
+
+/** Nube con flecha circular (copias de seguridad). `gira` en vueltas. */
+export const NubeCopia: React.FC<{ s: number; t: number; gira: number }> = ({ s, t, gira }) => (
+  <Lienzo s={s} vb="0 0 120 84">
+    <path d="M30 76 A22 22 0 0 1 26 32 A26 26 0 0 1 76 22 A22 22 0 0 1 98 76 Z" fill={CREMA} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <g transform={`rotate(${gira * 360} 62 52)`}>
+      <path d="M48 52 A14 14 0 1 1 62 66" fill="none" stroke={CORAL} strokeWidth={6} strokeLinecap="round" />
+      <path d="M56 66 L64 66 L62 58" fill="none" stroke={CORAL} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" transform="rotate(10 62 66)" />
+    </g>
+    <Ojos cx={40} cy={50} sep={7} r={4} t={t} fase={0.15} />
+  </Lienzo>
+);
+
+// ── nacer seguros ───────────────────────────────────────────────────────────────────────────────────────────────
+export const Web: React.FC<{ s: number }> = ({ s }) => (
+  <Lienzo s={s} vb="0 0 100 80">
+    <rect x={3} y={3} width={94} height={74} rx={8} fill={CREMA} stroke={INK} strokeWidth={TR} />
+    <path d="M3 18 H97" stroke={INK} strokeWidth={3} />
+    {[0, 1, 2].map((i) => <circle key={i} cx={12 + i * 8} cy={10.5} r={2.6} fill={[ROJO, "#F4C152", VERDE][i]} />)}
+    <rect x={12} y={27} width={44} height={8} rx={4} fill={CORAL} />
+    <rect x={12} y={41} width={34} height={5} rx={2.5} fill="#C9BBA0" />
+    <rect x={12} y={51} width={28} height={5} rx={2.5} fill="#C9BBA0" />
+    <rect x={62} y={27} width={26} height={38} rx={5} fill={CORAL2} stroke={INK} strokeWidth={2.4} />
+  </Lienzo>
+);
+
+export const Movil: React.FC<{ s: number }> = ({ s }) => (
+  <Lienzo s={s} vb="0 0 60 100">
+    <rect x={4} y={3} width={52} height={94} rx={10} fill={OSCURO} stroke={INK} strokeWidth={TR} />
+    <rect x={9} y={12} width={42} height={74} rx={4} fill={CREMA} />
+    {[0, 1, 2, 3].map((i) => <rect key={i} x={13 + (i % 2) * 19} y={18 + Math.floor(i / 2) * 19} width={15} height={15} rx={4} fill={[CORAL, "#F4C152", VERDE, CORAL2][i]} stroke={INK} strokeWidth={1.8} />)}
+    <rect x={13} y={60} width={34} height={5} rx={2.5} fill="#C9BBA0" />
+    <rect x={22} y={90} width={16} height={3} rx={1.5} fill="#8C93A3" />
+  </Lienzo>
+);
+
+/** Programa para clientes: panel con gráfica y usuarios. */
+export const Programa: React.FC<{ s: number }> = ({ s }) => (
+  <Lienzo s={s} vb="0 0 100 80">
+    <rect x={3} y={3} width={94} height={74} rx={8} fill={CREMA} stroke={INK} strokeWidth={TR} />
+    <rect x={3} y={3} width={22} height={74} rx={8} fill={CORAL} stroke={INK} strokeWidth={TR} />
+    {[0, 1, 2].map((i) => <circle key={i} cx={14} cy={20 + i * 16} r={5} fill={CREMA} stroke={INK} strokeWidth={2} />)}
+    {[0, 1, 2, 3].map((i) => <rect key={i} x={36 + i * 14} y={64 - [18, 30, 24, 40][i]} width={9} height={[18, 30, 24, 40][i]} rx={2} fill={i === 3 ? CORAL : CORAL2} stroke={INK} strokeWidth={2} />)}
+    <path d="M32 66 H92" stroke={INK} strokeWidth={2.4} />
+  </Lienzo>
+);
+
+/** Engranajes que giran (automatizaciones). */
+export const Engranajes: React.FC<{ s: number; t: number }> = ({ s, t }) => {
+  const rueda = (cx: number, cy: number, R: number, n: number, rot: number, fill: string) => {
+    const pts: string[] = [];
+    for (let i = 0; i < n * 2; i++) {
+      const a = (i / (n * 2)) * Math.PI * 2;
+      const rr = i % 2 ? R : R + R * 0.24;
+      const a2 = a + Math.PI / (n * 2);
+      pts.push(`${cx + rr * Math.cos(a)},${cy + rr * Math.sin(a)}`, `${cx + rr * Math.cos(a2)},${cy + rr * Math.sin(a2)}`);
+    }
+    return (
+      <g transform={`rotate(${rot} ${cx} ${cy})`}>
+        <polygon points={pts.join(" ")} fill={fill} stroke={INK} strokeWidth={3.4} strokeLinejoin="round" />
+        <circle cx={cx} cy={cy} r={R * 0.35} fill={CREMA} stroke={INK} strokeWidth={3} />
+      </g>
+    );
+  };
+  return (
+    <Lienzo s={s}>
+      {rueda(38, 58, 26, 8, t * 60, CORAL)}
+      {rueda(74, 30, 17, 6, -t * 92 + 15, "#F4C152")}
+    </Lienzo>
+  );
+};
+
+/** Cuadro de mensaje (lo que le dices a Claude). */
+export const Mensaje: React.FC<{ w: number; texto: string; caret?: boolean; logo?: React.ReactNode }> = ({ w, texto, caret, logo }) => (
+  <div style={{ width: w, borderRadius: w * 0.05, background: CREMA, border: `${w * 0.008}px solid ${INK}`, boxShadow: `${w * 0.012}px ${w * 0.02}px 0 rgba(0,0,0,0.45)`, padding: `${w * 0.04}px ${w * 0.05}px`, boxSizing: "border-box", display: "flex", gap: w * 0.035, alignItems: "flex-start" }}>
+    {logo}
+    <div style={{ flex: 1, fontFamily: MONO, fontWeight: 500, fontSize: w * 0.04, color: INK, lineHeight: 1.45, whiteSpace: "pre-wrap", minHeight: w * 0.12 }}>
+      {texto}
+      {caret && <span style={{ display: "inline-block", width: w * 0.012, height: w * 0.045, background: CORAL, verticalAlign: "middle", marginLeft: 3 }} />}
+    </div>
+  </div>
+);
+
+// ── negocios ────────────────────────────────────────────────────────────────────────────────────────────────────
+/** Fachada de tienda con toldo de rayas y letrero. */
+export const Fachada: React.FC<{ w: number; nombre: string; toldo: string; t: number; fase?: number }> = ({ w, nombre, toldo, t, fase = 0 }) => {
+  const h = w * 1.05;
+  const rayas = 6;
+  return (
+    <div style={{ position: "relative", width: w, height: h }}>
+      <Lienzo s={w} vb="0 0 100 105" style={{ position: "absolute" }}>
+        <rect x={6} y={18} width={88} height={84} rx={4} fill={CREMA} stroke={INK} strokeWidth={TR} />
+        <rect x={10} y={4} width={80} height={18} rx={4} fill={OSCURO} stroke={INK} strokeWidth={TR} />
+        {Array.from({ length: rayas }).map((_, i) => (
+          <path key={i} d={`M${4 + (i * 92) / rayas} 26 H${4 + ((i + 1) * 92) / rayas} V36 Q${4 + ((i + 0.5) * 92) / rayas} 44 ${4 + (i * 92) / rayas} 36 Z`} fill={i % 2 ? CREMA : toldo} stroke={INK} strokeWidth={2.6} strokeLinejoin="round" />
+        ))}
+        <rect x={16} y={52} width={30} height={26} rx={3} fill="#BFD7EA" stroke={INK} strokeWidth={3} />
+        <rect x={56} y={52} width={28} height={50} rx={3} fill={toldo} stroke={INK} strokeWidth={3} />
+        <circle cx={78} cy={78} r={2.4} fill={INK} />
+        <Ojos cx={31} cy={64} sep={6.5} r={3.6} t={t} fase={fase} />
+      </Lienzo>
+      <div style={{ position: "absolute", left: w * 0.1, right: w * 0.1, top: w * 0.045, height: w * 0.17, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FT, fontWeight: 800, fontSize: w * 0.085, color: CREMA, whiteSpace: "nowrap", letterSpacing: 0.5 }}>{tildes(nombre)}</div>
+    </div>
+  );
+};
+
+// ── recursos ────────────────────────────────────────────────────────────────────────────────────────────────────
+/** Carpeta con pestaña y etiqueta. `abre` 0..1 inclina la tapa. */
+export const Carpeta: React.FC<{ s: number; abre?: number; etiqueta?: string; color?: string; children?: React.ReactNode }> = ({ s, abre = 0, etiqueta, color = CORAL, children }) => (
+  <div style={{ position: "relative", width: s, height: s * 0.78 }}>
+    <Lienzo s={s} vb="0 0 100 78" style={{ position: "absolute" }}>
+      <path d="M4 12 A4 4 0 0 1 8 8 H36 L44 16 H92 A4 4 0 0 1 96 20 V72 A4 4 0 0 1 92 76 H8 A4 4 0 0 1 4 72 Z" fill={color} stroke={INK} strokeWidth={TR} strokeLinejoin="round" style={{ filter: "brightness(0.82)" }} />
+    </Lienzo>
+    <div style={{ position: "absolute", left: 0, top: 0, width: s, height: s * 0.78 }}>{children}</div>
+    <Lienzo s={s} vb="0 0 100 78" sombra={false} style={{ position: "absolute", transformOrigin: "50% 98%", transform: `perspective(${s * 3}px) rotateX(${abre * 48}deg)` }}>
+      <path d="M4 26 A4 4 0 0 1 8 22 H92 A4 4 0 0 1 96 26 V72 A4 4 0 0 1 92 76 H8 A4 4 0 0 1 4 72 Z" fill={color} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+      <path d="M12 32 H40" stroke="#FFFFFF" strokeWidth={4} strokeLinecap="round" opacity={0.55} />
+    </Lienzo>
+    {etiqueta && (
+      <div style={{ position: "absolute", left: 0, right: 0, top: s * 0.38, textAlign: "center", fontFamily: FT, fontWeight: 800, fontSize: s * 0.11, color: INK, whiteSpace: "nowrap", transformOrigin: "50% 160%", transform: `perspective(${s * 3}px) rotateX(${abre * 48}deg)` }}>{tildes(etiqueta)}</div>
+    )}
+  </div>
+);
+
+/** Miniatura de recurso: esquema, guía de texto o guía visual. */
+export const Recurso: React.FC<{ s: number; tipo: "esquema" | "texto" | "visual" }> = ({ s, tipo }) => (
+  <Lienzo s={s} vb="0 0 80 100">
+    <rect x={3} y={3} width={74} height={94} rx={7} fill={CREMA} stroke={INK} strokeWidth={TR} />
+    {tipo === "esquema" && (
+      <g stroke={INK} strokeWidth={2.6} strokeLinejoin="round">
+        <rect x={26} y={12} width={28} height={16} rx={4} fill={CORAL} />
+        <rect x={10} y={46} width={26} height={16} rx={4} fill={CORAL2} />
+        <rect x={44} y={46} width={26} height={16} rx={4} fill="#F4C152" />
+        <rect x={27} y={76} width={26} height={14} rx={4} fill={VERDE} />
+        <path d="M40 28 V36 H23 V46 M40 36 H57 V46 M23 62 V69 H40 V76 M57 62 V69 H40" fill="none" />
+      </g>
+    )}
+    {tipo === "texto" && (
+      <g>
+        <rect x={12} y={14} width={42} height={8} rx={4} fill={CORAL} />
+        {[30, 40, 50, 60, 70, 80].map((y, i) => <rect key={y} x={12} y={y} width={[56, 50, 54, 40, 52, 30][i]} height={5} rx={2.5} fill="#C9BBA0" />)}
+      </g>
+    )}
+    {tipo === "visual" && (
+      <g stroke={INK} strokeWidth={2.6} strokeLinejoin="round">
+        <rect x={10} y={12} width={60} height={46} rx={5} fill="#BFD7EA" />
+        <circle cx={54} cy={26} r={7} fill="#F4C152" />
+        <path d="M10 52 L30 32 L44 46 L52 38 L70 54 V58 H10 Z" fill={VERDE} />
+        <rect x={10} y={68} width={44} height={6} rx={3} fill={CORAL} stroke="none" />
+        <rect x={10} y={80} width={32} height={5} rx={2.5} fill="#C9BBA0" stroke="none" />
+      </g>
+    )}
+  </Lienzo>
+);
+
+// ── comunes ─────────────────────────────────────────────────────────────────────────────────────────────────────
+/** Pegatina redonda de ✓ o ✗. `p` 0..1 dibuja el trazo. */
+export const Pegatina: React.FC<{ s: number; tipo: "check" | "cruz"; p?: number }> = ({ s, tipo, p = 1 }) => (
+  <Lienzo s={s}>
+    <circle cx={50} cy={50} r={44} fill={tipo === "check" ? VERDE : ROJO} stroke={INK} strokeWidth={TR} />
+    {tipo === "check" ? (
+      <path d="M28 52 L44 67 L73 35" fill="none" stroke="#FFFFFF" strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - clamp01(p)} />
+    ) : (
+      <path d="M32 32 L68 68 M68 32 L32 68" fill="none" stroke="#FFFFFF" strokeWidth={10} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - clamp01(p)} />
+    )}
+  </Lienzo>
+);
+
+/** Eslabón de enlace. */
+export const Enlace: React.FC<{ s: number }> = ({ s }) => (
+  <Lienzo s={s}>
+    <g transform="rotate(-40 50 50)" fill="none" strokeLinecap="round">
+      <rect x={8} y={36} width={46} height={28} rx={14} stroke={INK} strokeWidth={12} />
+      <rect x={46} y={36} width={46} height={28} rx={14} stroke={INK} strokeWidth={12} />
+      <rect x={8} y={36} width={46} height={28} rx={14} stroke={CORAL} strokeWidth={6} />
+      <rect x={46} y={36} width={46} height={28} rx={14} stroke="#F4C152" strokeWidth={6} />
+    </g>
+  </Lienzo>
+);
+
+/** Dedo que toca (mano con personalidad). */
+export const Dedo: React.FC<{ s: number }> = ({ s }) => (
+  <Lienzo s={s} vb="0 0 80 100">
+    <path d="M30 50 V14 A8 8 0 0 1 46 14 V44 L64 47 A10 10 0 0 1 72 58 L68 82 A14 14 0 0 1 54 94 H38 A14 14 0 0 1 26 87 L10 64 A7 7 0 0 1 20 54 L30 62 Z" fill={CREMA} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <path d="M46 44 V58 M58 47 V60" stroke={INK} strokeWidth={2.4} strokeLinecap="round" opacity={0.5} />
+  </Lienzo>
+);
