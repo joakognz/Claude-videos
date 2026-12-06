@@ -42,9 +42,9 @@ export const Elemento3D: React.FC<{
 };
 
 // ── piezas sueltas ────────────────────────────────────────────────────────────────────────────────────────────────
-/** Icono SVG de public/iconos/ (p. ej. "linea-coral/llave" o "dibujos/candado"). */
+/** Icono SVG antiguo de public/iconos/_antiguos/ (p. ej. "linea-coral/llave" o "dibujos/candado"). */
 export const Ico: React.FC<{ ruta: string; s: number; style?: React.CSSProperties }> = ({ ruta, s, style }) => (
-  <Img src={staticFile(`iconos/${ruta}.svg`)} style={{ width: s, height: s, display: "block", ...style }} />
+  <Img src={staticFile(`iconos/_antiguos/${ruta}.svg`)} style={{ width: s, height: s, display: "block", ...style }} />
 );
 
 /** Caja centrada en (x, y) del lienzo, con entrada spring y salida. */

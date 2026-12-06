@@ -1,26 +1,38 @@
-# Iconos y dibujos de la serie (no son logos)
+# Iconos de la serie (no son logos)
 
-Iconos planos propios de la serie, que se pueden usar en cualquier episodio. **No son marcas:** los logos solo salen de
-`public/logos/`. Se ven todos en `_muestrario.png` (o abriendo `_muestrario.html`).
+**Desde el EP.14 estos son los iconos de la serie.** Los dibujé con personalidad: estilo pegatina (trazo de tinta
+grueso, colores planos crema y coral, sombra dura) y, cuando tiene sentido, con cara y ojos que parpadean y miran.
+Sustituyen a los iconos planos de antes, que el usuario no quería: están retirados en `_antiguos/` (solo para volver a
+renderizar episodios viejos). **No son marcas:** los logos solo salen de `public/logos/`.
 
-- `linea/`: iconos de trazo blanco, 24x24 escalables (conexion, cuenta, lupa, repite, ramas, atasca, reintentar,
-  enlace, alerta, check, cruz, candado, llave, tarjeta, datafono, turnos, servidor, reloj-arena, carpeta,
-  llave-inglesa, tecla, tienda, cartel, comentario, enviar, persona).
-- `linea-coral/`: los mismos en el acento #D97757.
-- `dibujos/`: ilustraciones planas con relleno (candado, llave, tarjeta, datafono, maquina-turnos, ticket, servidor,
-  reloj-arena, carpeta, llave-inglesa, tecla-esc, persona, cartel, aviso-error, insignia-check, insignia-cruz).
+Se ven todos en `_muestrario.png`.
 
-- `usuario/`: iconos dibujados que aportó el usuario (estilo trazo grueso con relleno de color): `cronometro`,
-  `mano`, `marcador`, `matraz` y `tecla-esc`. Cada uno tiene dos versiones: la normal, con contorno oscuro (mejor sobre
-  claro o sobre tarjeta), y `_pegatina`, con borde crema, pensada para el fondo oscuro de la serie. La hoja original
-  está en `usuario/_hoja_original.png` y el muestrario, en `usuario/_muestrario.png`.
+## En Remotion (animados)
+Componentes en `src/master/componentes/Iconos.tsx`. Todos reciben `s` (tamaño en px) y, si se mueven, `t` (segundos)
+y parámetros de 0 a 1:
+- Seguridad: `Escudo` (cara sonrisa / o / recta), `Candado` (`cierra`), `Llave` (con cara), `ArchivoEnv` (`candado`),
+  `FichaCliente` (`candado`), `NubeCopia` (`gira`), `Interruptores` (`estados`, `etiquetas`), `Bicho`, `Aviso`.
+- Proyectos: `Web`, `Movil`, `Programa`, `Engranajes` (giran), `Fachada` (tienda con nombre y toldo), `Mensaje`
+  (mensaje que se escribe, con el logo que le pases).
+- Recursos y carpetas: `Carpeta` (`abre`, `etiqueta`), `Recurso` (esquema / texto / visual), `DocSkill` (SKILL.md),
+  `Lapiz`, `Charla`, `Enlace`.
+- Reacciones y efectos: `Pegatina` (check / cruz), `Sorpresa` (`abre`), `Bolita`, `Chispa`, `Corona`, `Varita`,
+  `Medidor` (`aguja`), `Precio`, `SobreGala` (`abre`), `Dedo`, `Bloque`.
+- Piezas para dibujar más: `Ojos` (parpadean y miran), `Boca`, `parpadeo` y los colores `INK`, `CREMA`, `CORAL`,
+  `CORAL2`, `ROJO`, `VERDE`.
 
-En Remotion: `<Img src={staticFile("iconos/linea-coral/lupa.svg")} style={{ width: 80 }} />`.
+Su texto va en Owners Wide con tildes compuestas (`tildes()` de `src/master/componentes/Mov.tsx`, donde también está
+el lenguaje de movimiento de la serie: `E`, `Titular`, `Trazo`, `Flash` y las curvas `IO`, `OUT`, `IN` y `BACK`).
 
-**Versiones animadas** (para mover piezas con la voz): `src/master/componentes/ep08/Dibujos.tsx` (cerradura con la
-llave que no gira, datáfono que deniega, máquina de turnos, servidor con aforo y chispas, reloj de arena que gira, cola de
-personas, tecla Esc que se hunde, aviso de error con dígitos que ruedan) y `Cartel.tsx` (el cartel colgante que cae, se
-balancea y gira para cambiar de cara).
+## En PNG (para esquemas, portadas, historias…)
+`public/iconos/<nombre>.png`, con fondo transparente: archivo-env, aviso, bicho, bolita, candado, candado-abierto,
+carpeta, carpeta-abierta, charla, check, chispa, corona, cruz, dedo, engranajes, enlace, escudo, escudo-susto,
+esquema, ficha-cliente, guia-texto, guia-visual, interruptores, lapiz, llave, medidor, movil, nube-copia, precio,
+programa, skill, sobre, sorpresa, tienda, varita y web.
 
-Para añadir un icono: escribe su entrada en `scripts/iconos.py` (en `LINEA` o en `DIBUJOS`) y ejecuta
-`python scripts/iconos.py`. Después, captura el muestrario de nuevo.
+Para añadir uno: dibújalo en `Iconos.tsx`, añádelo a la lista `ICONOS` de `src/master/IconoSuelto.tsx` y ejecuta
+`node scripts/iconos_png.mjs <nombre>` (rehace también el muestrario).
+
+## Del usuario
+`usuario/`: iconos dibujados que aportó el usuario (cronómetro, mano, marcador, matraz y tecla Esc), normales y en
+versión `_pegatina` para fondo oscuro. Siguen disponibles.

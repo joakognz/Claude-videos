@@ -9,8 +9,8 @@ import { Escena } from "../../componentes/Escena";
 import {
   Bicho, Charla, CREMA, DocSkill, Engranajes, Escudo, FichaCliente, INK, Interruptores, Lapiz, Llave, Mensaje, Movil, NubeCopia, Pegatina,
   Programa, Sorpresa, Web,
-} from "../../componentes/ep14/Iconos14";
-import { BACK, E, FT, IO, OUT, Titular, r, respira, tiembla, tildes } from "../../componentes/ep14/Mov14";
+} from "../../componentes/Iconos";
+import { BACK, E, FT, IO, OUT, Titular, r, respira, tiembla, tildes } from "../../componentes/Mov";
 import { C, MONO, UI } from "../../nucleo";
 import type { Evento, Linea, Toma } from "../../nucleo";
 import { lib } from "../../sfx";

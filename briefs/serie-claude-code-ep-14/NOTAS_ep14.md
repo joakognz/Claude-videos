@@ -14,7 +14,7 @@ v4, stability 50 y similarity 75 (`audio/raw/serie-claude-code/ep-14.mp3`, 1:46)
 
 ## Estilo nuevo (desde el módulo 2)
 Lo pidió el usuario y vale para los siguientes episodios:
-- **Movimiento:** slide left, slide up, fade y zoom con curvas que arrancan y frenan suave (`componentes/ep14/Mov14.tsx`:
+- **Movimiento:** slide left, slide up, fade y zoom con curvas que arrancan y frenan suave (`componentes/Mov.tsx`:
   curvas IO, OUT, IN y BACK, `E`, `Titular`, `Trazo`, `Flash`). Entre bloques, transición `slide` con la dirección
   en `bloques[].transicion` del JSON.
 - **Motion blur siempre, bastante fuerte:** `"fps": 50` y `"motion_blur": {"samples": 10, "shutterAngle": 360}` en el JSON (la plantilla acepta cualquier fps; por defecto 30)
@@ -22,7 +22,7 @@ Lo pidió el usuario y vale para los siguientes episodios:
   Para revisar fotogramas rápido: `SIN_BLUR=1 node scripts/fotogramas.mjs …`.
 - **Fuente de títulos: Owners Wide** (versión de prueba, en `public/fonts/owners-trial/`; el usuario confirmó que se
   puede publicar). No trae tildes, eñe ni ¿¡: `tildes()` las dibuja encima de la letra base sin tocar la fuente.
-- **Iconos nuevos con personalidad** (`componentes/ep14/Iconos14.tsx`), estilo pegatina con cara: escudo, sobre de
+- **Iconos nuevos con personalidad** (`componentes/Iconos.tsx`, también en PNG en `public/iconos/`), estilo pegatina con cara: escudo, sobre de
   gala, llave, candado, documento de skill, bicho, fachadas de negocios, carpetas, engranajes, dedo… Sustituyen a
   los iconos y dibujos antiguos de la serie.
 - **Sonidos de la librería del usuario** (repo `joakognz/sonidos-videos`): JSON `"sonidos": "libreria"`, función

@@ -101,13 +101,15 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
   automatizaciones recreado, con nodos, conexiones y un pedido que viaja) y `Comentario` (caja de comentario de Instagram).
 
 ### Estilo del módulo 2 (desde el EP.14, lo pidió el usuario)
-- Movimiento con slide left / slide up / fade / zoom y curvas que arrancan y frenan suave (`componentes/ep14/Mov14.tsx`),
+- Movimiento con slide left / slide up / fade / zoom y curvas que arrancan y frenan suave (`src/master/componentes/Mov.tsx`),
   y transición `slide` entre bloques (`bloques[].transicion` en el JSON).
 - **Motion blur siempre, bastante fuerte:** `"fps": 50` y `"motion_blur": {"samples": 10, "shutterAngle": 360}` en el JSON (la plantilla acepta cualquier fps; por defecto 30). Para
   fotogramas rápidos, `SIN_BLUR=1`.
 - Títulos en **Owners Wide** (prueba, `public/fonts/owners-trial/`, se puede publicar). No trae tildes ni eñe: usa
-  `tildes()` / `E` / `Titular` de `Mov14.tsx`, que las dibujan. Es muy ancha: comprueba que nada se corte.
-- Iconos propios con cara y personalidad en `componentes/ep14/Iconos14.tsx`: al usuario no le gustan los antiguos.
+  `tildes()` / `E` / `Titular` de `Mov.tsx`, que las dibujan. Es muy ancha: comprueba que nada se corte.
+- **Iconos de la serie: los nuevos, con cara y personalidad** (`src/master/componentes/Iconos.tsx`, y en PNG en
+  `public/iconos/`, ver `_LEEME_ICONOS.md` y `_muestrario.png`). Los antiguos están retirados en `public/iconos/_antiguos/`:
+  al usuario no le gustaban. No los uses en episodios nuevos.
 - Sonidos de su librería (repo privado `joakognz/sonidos-videos`, clonar en `/home/user/sonidos-videos`): JSON
   `"sonidos": "libreria"`, `lib()` en `src/master/sfx.ts`, y `node scripts/cues.mjs episodios/ep-NN.json` antes del render.
 
@@ -128,11 +130,12 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
   Nunca se redibujan ni se inventan. Si falta uno, se pide con su nombre `logo_xxx` y se espera. Los nuevos se
   guardan en `_originales/` y se les quita el fondo con `scripts/logo_sin_fondo.py`. Los logos oscuros van sobre
   tarjeta clara (`ficha="tarjeta"`).
-- **Iconos e imágenes:** los iconos propios en SVG están en `public/iconos/` (ver `_LEEME_ICONOS.md`); los iconos
-  dibujados del usuario (cronómetro, mano, marcador, matraz, tecla Esc, normales y en pegatina), en
-  `public/iconos/usuario/`; y sus ilustraciones (floristería, panadería y las tres opciones del EP.13: web,
-  automatización y a medida), en `public/imagenes/` (ver `_LEEME_IMAGENES.md`). Las capturas de
-  `public/imagenes/referencias/` son solo modelo para recrear pantallas.
+- **Iconos e imágenes:** los iconos de la serie son los nuevos (`src/master/componentes/Iconos.tsx`, animados, y sus
+  PNG en `public/iconos/`, ver `_LEEME_ICONOS.md`); los antiguos (SVG planos y `componentes/ep08/Dibujos.tsx`) están
+  retirados, en `public/iconos/_antiguos/`. Los iconos dibujados del usuario (cronómetro, mano, marcador, matraz,
+  tecla Esc, normales y en pegatina) siguen en `public/iconos/usuario/`; y sus ilustraciones (floristería, panadería y
+  las tres opciones del EP.13: web, automatización y a medida), en `public/imagenes/` (ver `_LEEME_IMAGENES.md`). Las
+  capturas de `public/imagenes/referencias/` son solo modelo para recrear pantallas.
 - **Nunca copiar el vídeo del curso:** otra estructura, otras metáforas, otros ejemplos (otro tipo de negocio) y otras
   frases. Las pantallas se recrean con datos ficticios.
 - **Voz** (texto para el generador): números en letras, «CLAUDE punto M D», «Visual Studio Code» completo, frases

@@ -6,8 +6,8 @@
 import React from "react";
 import { Img, staticFile } from "remotion";
 import { Escena } from "../../componentes/Escena";
-import { Carpeta, Chispa, CREMA, Dedo, DocSkill, Enlace, Engranajes, Fachada, INK, Pegatina, Recurso } from "../../componentes/ep14/Iconos14";
-import { BACK, E, FT, IN, IO, OUT, Titular, Trazo, r, respira } from "../../componentes/ep14/Mov14";
+import { Carpeta, Chispa, CREMA, Dedo, DocSkill, Enlace, Engranajes, Fachada, INK, Pegatina, Recurso } from "../../componentes/Iconos";
+import { BACK, E, FT, IN, IO, OUT, Titular, Trazo, r, respira } from "../../componentes/Mov";
 import { C, MONO, UI, clamp01 } from "../../nucleo";
 import type { Evento, Linea, Toma } from "../../nucleo";
 import { lib } from "../../sfx";

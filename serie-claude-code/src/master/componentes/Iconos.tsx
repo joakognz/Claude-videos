@@ -1,12 +1,13 @@
 /**
- * Iconos del módulo 2 (EP.14 en adelante), dibujados a mano en SVG y con personalidad: estilo pegatina (trazo de tinta
- * grueso, colores planos crema y coral, sombra dura desplazada) y, cuando tiene sentido, ojos que parpadean y miran.
- * Sustituyen a los iconos de línea de public/iconos/ (que se quedan solo para los episodios anteriores).
+ * Iconos de la serie (desde el EP.14), dibujados en SVG y con personalidad: estilo pegatina (trazo de tinta grueso,
+ * colores planos crema y coral, sombra dura desplazada) y, cuando tiene sentido, ojos que parpadean y miran.
+ * Sustituyen a los antiguos (public/iconos/_antiguos/, solo para los episodios anteriores). Hay versión en PNG de cada
+ * uno en public/iconos/ (scripts/iconos_png.mjs) para usarlos fuera de Remotion.
  * Todos reciben s (tamaño en px) y, si se animan, t (segundos) y sus parámetros de 0 a 1.
  */
 import React from "react";
-import { C, MONO, UI, clamp01 } from "../../nucleo";
-import { FT, tildes } from "./Mov14";
+import { C, MONO, UI, clamp01 } from "../nucleo";
+import { FT, tildes } from "./Mov";
 
 export const INK = "#17130F";
 export const CREMA = "#F6EEDC";
@@ -313,8 +314,11 @@ export const ArchivoEnv: React.FC<{ s: number; candado?: number }> = ({ s, canda
 /** Candado redondito. `cierra` 0..1 baja el arco. */
 export const Candado: React.FC<{ s: number; cierra?: number }> = ({ s, cierra = 1 }) => (
   <Lienzo s={s}>
-    <path d={`M30 ${48 - 16 * (1 - cierra)} V30 A20 20 0 0 1 70 30 V${48 - 0 * cierra}`} fill="none" stroke={INK} strokeWidth={12} strokeLinecap="round" />
-    <path d={`M30 ${48 - 16 * (1 - cierra)} V30 A20 20 0 0 1 70 30 V48`} fill="none" stroke="#B9AE98" strokeWidth={6} strokeLinecap="round" />
+    {/* abierto: el arco sube y su pata izquierda sale del cuerpo */}
+    <g transform={`translate(0 ${-14 * (1 - cierra)})`}>
+      <path d={`M30 ${48 - 14 * (1 - cierra)} V30 A20 20 0 0 1 70 30 V${48 + 14 * (1 - cierra)}`} fill="none" stroke={INK} strokeWidth={12} strokeLinecap="round" />
+      <path d={`M30 ${48 - 14 * (1 - cierra)} V30 A20 20 0 0 1 70 30 V${48 + 14 * (1 - cierra)}`} fill="none" stroke="#B9AE98" strokeWidth={6} strokeLinecap="round" />
+    </g>
     <rect x={14} y={44} width={72} height={52} rx={12} fill={CORAL} stroke={INK} strokeWidth={TR} />
     <circle cx={50} cy={66} r={7} fill={INK} />
     <path d="M50 70 V82" stroke={INK} strokeWidth={6} strokeLinecap="round" />

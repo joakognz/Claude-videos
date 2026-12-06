@@ -9,6 +9,7 @@ import {
 import ep01 from "../episodios/ep-01.json";
 import ep02 from "../episodios/ep-02.json";
 import { Master } from "./master/Master";
+import { IconoSuelto } from "./master/IconoSuelto";
 import { calcularMaster } from "./master/calcular";
 import type { EpisodioMaster } from "./master/tipos";
 import { Episodio } from "./Episodio";
@@ -85,5 +86,7 @@ export const RemotionRoot: React.FC = () => (
       height={1920}
       defaultProps={clipPrueba as ClipProps}
     />
+    {/* Un icono de la serie solo, para exportarlo a PNG (scripts/iconos_png.mjs) */}
+    <Composition id="Icono" component={IconoSuelto} durationInFrames={1} fps={30} width={700} height={700} defaultProps={{ nombre: "escudo" }} />
   </>
 );

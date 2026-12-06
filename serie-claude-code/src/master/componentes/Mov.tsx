@@ -1,12 +1,12 @@
 /**
- * EP.14 · Lenguaje de movimiento (desde el módulo 2): slide left / right / up / down, fade y zoom con curvas de
+ * Lenguaje de movimiento de la serie (desde el EP.14): slide left / right / up / down, fade y zoom con curvas de
  * velocidad (arrancan y frenan suave). Todo es función de t: solo interpolate y Easing. El motion blur lo pone
  * <CameraMotionBlur> en Master.tsx (JSON: "motion_blur"), así que cuanto más rápido es el tramo central de una curva,
  * más estela deja.
  */
 import React from "react";
 import { Easing, interpolate } from "remotion";
-import { C, UI, clamp01 } from "../../nucleo";
+import { C, UI, clamp01 } from "../nucleo";
 
 /** Fuente de títulos del módulo 2. Si public/fonts/ no tiene Owners Wide, el navegador usa Sora. */
 export const FT = '"Owners Wide", "Sora", sans-serif';

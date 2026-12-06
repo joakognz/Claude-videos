@@ -6,8 +6,8 @@
 import React from "react";
 import { Img, staticFile } from "remotion";
 import { Escena } from "../../componentes/Escena";
-import { Aviso, Bloque, Bolita, Chispa, Corona, Escudo, INK, Medidor, Pegatina, Precio, SobreGala, Varita } from "../../componentes/ep14/Iconos14";
-import { BACK, E, FT, Flash, IN, IO, OUT, Titular, Trazo, r, respira, tiembla, tildes } from "../../componentes/ep14/Mov14";
+import { Aviso, Bloque, Bolita, Chispa, Corona, Escudo, INK, Medidor, Pegatina, Precio, SobreGala, Varita } from "../../componentes/Iconos";
+import { BACK, E, FT, Flash, IN, IO, OUT, Titular, Trazo, r, respira, tiembla, tildes } from "../../componentes/Mov";
 import { C, MONO, UI } from "../../nucleo";
 import type { Evento, Linea, Toma } from "../../nucleo";
 import { lib } from "../../sfx";

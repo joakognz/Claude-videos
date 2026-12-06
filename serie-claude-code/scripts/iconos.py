@@ -1,4 +1,4 @@
-"""Genera los iconos y dibujos planos de la serie como SVG sueltos en public/iconos/ (y su muestrario en HTML).
+"""ANTIGUO (retirado desde el EP.14: los iconos nuevos están en src/master/componentes/Iconos.tsx). Genera los iconos planos antiguos como SVG en public/iconos/_antiguos/.
 
 Son los mismos que dibuja Remotion en src/master/componentes/ep08/Dibujos.tsx y Cartel.tsx, pero estáticos, para usarlos
 en cualquier episodio (con <Img src={staticFile("iconos/…")} />), en otra herramienta o en los esquemas.
@@ -10,7 +10,7 @@ Para añadir uno: añade su entrada a LINEA (trazo 24x24) o a DIBUJOS (ilustraci
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "public", "iconos")
+OUT = os.path.join(ROOT, "public", "iconos", "_antiguos")
 ACENTO, OSC, BLANCO, CREMA, TINTA = "#D97757", "#0B0D12", "#FFFFFF", "#F6EEDC", "#1C1A1A"
 PANEL, BORDE, GRIS = "#2A3140", "#4A5263", "#8C93A3"
 
