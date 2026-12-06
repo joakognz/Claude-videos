@@ -11,6 +11,10 @@ loadFont({ family: UI, url: staticFile("fonts/inter-latin-700-normal.woff2"), we
 loadFont({ family: MONO, url: staticFile("fonts/jetbrains-mono-latin-500-normal.woff2"), weight: "500" });
 loadFont({ family: MONO, url: staticFile("fonts/jetbrains-mono-latin-700-normal.woff2"), weight: "700" });
 loadFont({ family: TITULO, url: staticFile("fonts/Sora-latin.woff2"), weight: "700 800" });
+// Owners Wide (MCKL), títulos del módulo 2. Versión TRIAL: sin tildes ni ñ (ver public/fonts/owners-trial/_LEEME_OWNERS.md)
+loadFont({ family: "Owners Wide", url: staticFile("fonts/owners-trial/OwnersTRIALWide-Bold.otf"), weight: "700" });
+loadFont({ family: "Owners Wide", url: staticFile("fonts/owners-trial/OwnersTRIALWide-Black.otf"), weight: "800" });
+loadFont({ family: "Owners Wide", url: staticFile("fonts/owners-trial/OwnersTRIALWide-XBlack.otf"), weight: "900" });
 
 /** Estilo base de la marca (AIgencyx Labs). Cada episodio puede cambiar cualquier color con "estilo" en su JSON. */
 export const ESTILO_BASE: Estilo = {
