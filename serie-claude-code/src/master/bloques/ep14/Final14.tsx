@@ -108,13 +108,13 @@ export const Novedad14: React.FC<BloqueProps> = ({ t, ep, L, desde }) => {
   const tomas: Toma[] = [
     { t: desde - 1, x: 540, y: 1080, z: 1.0 },
     { t: T.esquemas - 0.25, x: 540, y: 1960, z: 1.0, d: 0.75 },
-    { t: T.ordenado - 0.1, x: 540, y: 1500, z: 0.6, d: 0.8 },
+    { t: T.ordenado - 0.1, x: 540, y: 1580, z: 0.55, d: 0.8 },
   ];
   const orden = r(t, T.actualizado - 0.05, T.actualizado + 0.6, IO);
   const abre = r(t, T.actualizado, T.actualizado + 0.4, OUT);
   return (
     <Escena t={t} tomas={tomas}>
-      <E x={540} y={720} t={t} at={T.novedad - 0.05} entra="abajo" dist={220} dur={0.4}>
+      <E x={540} y={720} t={t} at={T.novedad - 0.05} out={T.ordenado + 0.25} entra="abajo" sale="arriba" dist={220} dur={0.4}>
         <Sello14 texto="NOVEDAD" size={66} rot={-4} relleno />
       </E>
       {/* la carpeta del máster: del centro pasa a la izquierda y se abre en módulos */}
@@ -153,27 +153,29 @@ export const Novedad14: React.FC<BloqueProps> = ({ t, ep, L, desde }) => {
       <E x={540} y={1450} t={t} at={T.estructura} entra="arriba" dist={80}>
         <div style={{ fontFamily: FT, fontWeight: 800, fontSize: 46, color: C.gris }}>NUEVA ESTRUCTURA</div>
       </E>
-      {/* los tres recursos de cada episodio */}
+      {/* los cinco recursos de cada episodio (carpetas del Drive: esquemas, guía de texto, guía visual, práctica y paso a paso) */}
       <Trazo d="M540 1500 V1640" p={r(t, T.esquemas - 0.3, T.esquemas + 0.1, IO)} w={1080} h={1920} ancho={8} color="#3A4253" style={{ left: 0, top: 0 }} />
       <E x={540} y={1680} t={t} at={T.cada - 0.1} entra="abajo" dist={120}>
         <div style={{ padding: "10px 28px", borderRadius: 999, background: C.acento, fontFamily: FT, fontWeight: 800, fontSize: 40, color: INK }}>EN CADA EPISODIO</div>
       </E>
       {[
-        { x: 220, at: T.esquemas, tipo: "esquema" as const, n: "ESQUEMA" },
-        { x: 540, at: T.guias, tipo: "texto" as const, n: "GUÍA DE TEXTO" },
-        { x: 860, at: T.visuales, tipo: "visual" as const, n: "GUÍA VISUAL" },
+        { x: 220, y: 1850, at: T.esquemas, tipo: "esquema" as const, n: "ESQUEMA" },
+        { x: 540, y: 1850, at: T.guias, tipo: "texto" as const, n: "GUÍA DE TEXTO" },
+        { x: 860, y: 1850, at: T.visuales, tipo: "visual" as const, n: "GUÍA VISUAL" },
+        { x: 370, y: 2160, at: T.visuales + 0.42, tipo: "practica" as const, n: "PRÁCTICA" },
+        { x: 710, y: 2160, at: T.cada + 0.32, tipo: "paso" as const, n: "PASO A PASO" },
       ].map((k, i) => (
-        <E key={k.n} x={k.x} y={1960} t={t} at={k.at - 0.08} entra={i === 1 ? "arriba" : i === 0 ? "der" : "izq"} dist={260}>
-          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 18, transform: `rotate(${[-4, 2, 5][i]}deg) translateY(${Math.sin(t * 2 + i) * 6}px)` }}>
-            <Recurso s={230} tipo={k.tipo} />
-            <div style={{ fontFamily: FT, fontWeight: 800, fontSize: 30, color: C.texto }}>{k.n}</div>
+        <E key={k.n} x={k.x} y={k.y} t={t} at={k.at - 0.08} entra={["der", "arriba", "izq", "arriba", "izq"][i] as "der" | "arriba" | "izq"} dist={260}>
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 12, transform: `rotate(${[-4, 2, 5, -3, 4][i]}deg) translateY(${Math.sin(t * 2 + i) * 6}px)` }}>
+            <Recurso s={190} tipo={k.tipo} />
+            <div style={{ fontFamily: FT, fontWeight: 800, fontSize: 28, color: C.texto }}>{k.n}</div>
           </div>
         </E>
       ))}
-      <E x={880} y={1100} t={t} at={T.modulos} entra="zoom" dist={0} dur={0.35}>
-        <Pegatina s={170} tipo="check" p={r(t, T.modulos + 0.05, T.modulos + 0.4)} />
+      <E x={1070} y={1250} t={t} at={T.modulos} entra="zoom" dist={0} dur={0.35}>
+        <Pegatina s={140} tipo="check" p={r(t, T.modulos + 0.05, T.modulos + 0.4)} />
       </E>
-      <E x={540} y={2290} t={t} at={T.ordenado} entra="arriba" dist={100}>
+      <E x={540} y={2440} t={t} at={T.ordenado} entra="arriba" dist={100}>
         <Sello14 texto="TODO ORDENADO POR MÓDULOS" size={46} rot={-2} relleno />
       </E>
     </Escena>
@@ -193,6 +195,8 @@ export const eventosNovedad14 = (L: Linea): Evento[] => {
     lib(UIx + "Ventana 32.wav", T.esquemas, 0.3, "ESQUEMA"),
     lib(UIx + "Ventana 33.wav", T.guias, 0.3, "GUÍA DE TEXTO"),
     lib(UIx + "Ventana 34.wav", T.visuales, 0.3, "GUÍA VISUAL"),
+    lib(UIx + "Ventana 22.wav", T.visuales + 0.42, 0.3, "PRÁCTICA"),
+    lib(UIx + "Ventana 23.wav", T.cada + 0.32, 0.3, "PASO A PASO"),
     lib(CL + "Pop up SFX.wav", T.cada, 0.25, "EN CADA EPISODIO"),
     lib(ZO + "Woosh largo 09.wav", T.ordenado + 0.3, 0.25, "zoom out: todo ordenado"),
     lib(VA + "Correct Answer sound effect.mp3", T.modulos + 0.1, 0.22, "pegatina ✓"),

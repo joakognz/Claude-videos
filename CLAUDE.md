@@ -153,6 +153,9 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
 - **Bio de Instagram (@aigencyx.labs):** «IA y automatización para negocios locales y pymes. / Esquemas del Máster de
   Claude Code 👇 / Mini auditoría gratis en el link». El enlace de la bio es una página (carrd) con los botones
   «Mini auditoría gratis» y «Esquemas del Máster». No hay que prometer mensajes privados en ningún sitio.
+- **Recursos del máster** (los que promete el CTA): en el Drive del usuario, carpeta «Master Claude Code - Recursos»,
+  ordenada por módulos. Cada episodio tiene cinco: esquemas, guía de texto, guía visual, práctica (ficha de ejercicios
+  en PDF) y paso a paso (vídeo). Si un episodio los enseña, que salgan los cinco.
 - **Datos:** no inventes cifras. Comprueba los datos técnicos (p. ej. los códigos de error con la skill `claude-api`).
 - **Voz de ElevenLabs:** EP.1 y EP.2 con «Manu Gordillo» v4. La del EP.8 es v4 con stability 50 y similarity 75,
   según el nombre del archivo.

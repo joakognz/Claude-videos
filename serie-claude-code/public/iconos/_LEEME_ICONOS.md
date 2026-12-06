@@ -14,7 +14,7 @@ y parámetros de 0 a 1:
   `FichaCliente` (`candado`), `NubeCopia` (`gira`), `Interruptores` (`estados`, `etiquetas`), `Bicho`, `Aviso`.
 - Proyectos: `Web`, `Movil`, `Programa`, `Engranajes` (giran), `Fachada` (tienda con nombre y toldo), `Mensaje`
   (mensaje que se escribe, con el logo que le pases).
-- Recursos y carpetas: `Carpeta` (`abre`, `etiqueta`), `Recurso` (esquema / texto / visual), `DocSkill` (SKILL.md),
+- Recursos y carpetas: `Carpeta` (`abre`, `etiqueta`), `Recurso` (esquema / texto / visual / practica / paso), `DocSkill` (SKILL.md),
   `Lapiz`, `Charla`, `Enlace`.
 - Reacciones y efectos: `Pegatina` (check / cruz), `Sorpresa` (`abre`), `Bolita`, `Chispa`, `Corona`, `Varita`,
   `Medidor` (`aguja`), `Precio`, `SobreGala` (`abre`), `Dedo`, `Bloque`.
@@ -27,7 +27,8 @@ el lenguaje de movimiento de la serie: `E`, `Titular`, `Trazo`, `Flash` y las cu
 ## En PNG (para esquemas, portadas, historias…)
 `public/iconos/<nombre>.png`, con fondo transparente: archivo-env, aviso, bicho, bolita, candado, candado-abierto,
 carpeta, carpeta-abierta, charla, check, chispa, corona, cruz, dedo, engranajes, enlace, escudo, escudo-susto,
-esquema, ficha-cliente, guia-texto, guia-visual, interruptores, lapiz, llave, medidor, movil, nube-copia, precio,
+esquema, ficha-cliente, guia-texto, guia-visual, interruptores, lapiz, llave, medidor, movil, nube-copia, paso-a-paso,
+practica, precio,
 programa, skill, sobre, sorpresa, tienda, varita y web.
 
 Para añadir uno: dibújalo en `Iconos.tsx`, añádelo a la lista `ICONOS` de `src/master/IconoSuelto.tsx` y ejecuta

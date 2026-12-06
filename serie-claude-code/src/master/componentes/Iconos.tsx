@@ -480,8 +480,9 @@ export const Carpeta: React.FC<{ s: number; abre?: number; etiqueta?: string; co
   </div>
 );
 
-/** Miniatura de recurso: esquema, guía de texto o guía visual. */
-export const Recurso: React.FC<{ s: number; tipo: "esquema" | "texto" | "visual" }> = ({ s, tipo }) => (
+/** Miniatura de recurso de cada episodio: esquema, guía de texto, guía visual, práctica (ficha de ejercicios) o paso a
+ *  paso (vídeo). */
+export const Recurso: React.FC<{ s: number; tipo: "esquema" | "texto" | "visual" | "practica" | "paso" }> = ({ s, tipo }) => (
   <Lienzo s={s} vb="0 0 80 100">
     <rect x={3} y={3} width={74} height={94} rx={7} fill={CREMA} stroke={INK} strokeWidth={TR} />
     {tipo === "esquema" && (
@@ -506,6 +507,38 @@ export const Recurso: React.FC<{ s: number; tipo: "esquema" | "texto" | "visual"
         <path d="M10 52 L30 32 L44 46 L52 38 L70 54 V58 H10 Z" fill={VERDE} />
         <rect x={10} y={68} width={44} height={6} rx={3} fill={CORAL} stroke="none" />
         <rect x={10} y={80} width={32} height={5} rx={2.5} fill="#C9BBA0" stroke="none" />
+      </g>
+    )}
+    {tipo === "practica" && (
+      <g strokeLinejoin="round">
+        <rect x={12} y={12} width={38} height={8} rx={4} fill={CORAL} />
+        {[30, 50, 70].map((y, i) => (
+          <g key={y}>
+            <rect x={12} y={y} width={13} height={13} rx={3} fill={i < 2 ? VERDE : CREMA} stroke={INK} strokeWidth={2.6} />
+            {i < 2 && <path d={`M15 ${y + 6.5} L18 ${y + 9.5} L23 ${y + 3.5}`} fill="none" stroke={CREMA} strokeWidth={2.6} strokeLinecap="round" />}
+            <rect x={31} y={y + 4} width={[34, 28, 24][i]} height={5} rx={2.5} fill="#C9BBA0" />
+          </g>
+        ))}
+        <g transform="translate(56 66) rotate(35)">
+          <rect x={-4} y={-22} width={8} height={26} rx={2} fill="#F4C152" stroke={INK} strokeWidth={2.4} />
+          <path d="M-4 4 L0 12 L4 4 Z" fill={CREMA} stroke={INK} strokeWidth={2.2} />
+        </g>
+      </g>
+    )}
+    {tipo === "paso" && (
+      <g strokeLinejoin="round">
+        <rect x={10} y={12} width={60} height={42} rx={6} fill={OSCURO} stroke={INK} strokeWidth={2.6} />
+        <circle cx={40} cy={33} r={12} fill={CORAL} stroke={INK} strokeWidth={2.6} />
+        <path d="M36 26.5 L46 33 L36 39.5 Z" fill={CREMA} />
+        <rect x={10} y={58} width={60} height={4} rx={2} fill="#C9BBA0" />
+        <rect x={10} y={58} width={26} height={4} rx={2} fill={CORAL} />
+        {[0, 1, 2].map((i) => (
+          <g key={i}>
+            <circle cx={18 + i * 22} cy={80} r={8} fill={i === 0 ? CORAL : CREMA} stroke={INK} strokeWidth={2.4} />
+            <text x={18 + i * 22} y={83.5} textAnchor="middle" fontFamily={MONO} fontWeight={700} fontSize={10} fill={INK}>{i + 1}</text>
+          </g>
+        ))}
+        <path d="M26 80 H32 M48 80 H54" stroke={INK} strokeWidth={2.2} strokeLinecap="round" />
       </g>
     )}
   </Lienzo>

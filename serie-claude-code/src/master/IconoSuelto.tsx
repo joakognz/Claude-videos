@@ -47,6 +47,8 @@ export const ICONOS: Record<string, React.ReactNode> = {
   esquema: <Recurso s={S} tipo="esquema" />,
   "guia-texto": <Recurso s={S} tipo="texto" />,
   "guia-visual": <Recurso s={S} tipo="visual" />,
+  practica: <Recurso s={S} tipo="practica" />,
+  "paso-a-paso": <Recurso s={S} tipo="paso" />,
   check: <Pegatina s={S * 0.7} tipo="check" />,
   cruz: <Pegatina s={S * 0.7} tipo="cruz" />,
   enlace: <Enlace s={S * 0.7} />,

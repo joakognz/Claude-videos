@@ -10,7 +10,9 @@ v4, stability 50 y similarity 75 (`audio/raw/serie-claude-code/ep-14.mp3`, 1:46)
   webs, tus apps, tus programas para clientes y tus automatizaciones nazcan seguros».
 - **Confesión quitada:** ya no dice «lo que menos domino». En su lugar, por qué es la mejor elección (lo que todos se
   saltan y lo que más caro sale) y la regla «nada es cien por cien seguro».
-- **Novedad:** recursos mejorados y estructura nueva (esquemas, guías de texto y guías visuales, ordenado por módulos).
+- **Novedad:** recursos mejorados y estructura nueva, ordenada por módulos. Cada episodio tiene cinco recursos (son las
+  carpetas de su Drive «Master Claude Code - Recursos»): esquemas, guía de texto, guía visual, práctica (ficha de
+  ejercicios en PDF) y paso a paso (vídeo). La voz nombra los tres primeros; los otros dos salen en pantalla.
 
 ## Estilo nuevo (desde el módulo 2)
 Lo pidió el usuario y vale para los siguientes episodios:
@@ -39,7 +41,7 @@ Lo pidió el usuario y vale para los siguientes episodios:
 | `ep14_regla` | UNA REGLA: NADA ES 100% (tachado) SEGURO; medidor de riesgo que baja y varita tachada: SIN MILAGROS |
 | `ep14_ruta` | Mapa del módulo (12 paradas, 3 tramos). Tramo 1: tres tarjetas de skills (la del ataque con bicho escondido). Tramo 2: carrusel de tarjetas con slide left (claves, permisos, datos, copias). Tramo 3: mensaje a Claude que se escribe y cuatro tipos de proyecto que reciben su escudo |
 | `ep14_negocios` | Fila de fachadas de negocios; jerga tachada (API, TOKEN…): SIN TECNICISMOS |
-| `ep14_novedad` | Carpeta del máster que se abre en módulos; esquema, guía de texto y guía visual en cada episodio |
+| `ep14_novedad` | Carpeta del máster que se abre en módulos; los cinco recursos de cada episodio: esquema, guía de texto, guía visual, práctica y paso a paso |
 | `ep14_cta` | Caja de comentario escribe AUDITORIA, respuesta pública «¡Hecho! Lo tienes en el link de mi bio», perfil recreado con el link; AUDITORÍA PARA TU NEGOCIO |
 | `ep14_avance` | Carretera de paradas hasta EP.15 «QUÉ SON LAS SKILLS»; botón Seguir → Siguiendo |
 
