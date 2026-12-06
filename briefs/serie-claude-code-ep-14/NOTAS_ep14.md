@@ -51,7 +51,8 @@ Lo pidió el usuario y vale para los siguientes episodios:
   largos van en dos líneas).
 
 ## Render y QA
-- 1080x1920 a 50 fps, 107,5 s, motion blur 10 muestras · 360°. Render de unos 36 min con 4 núcleos.
+- 1080x1920 a 50 fps, 107,5 s, motion blur 10 muestras · 360°. Render de unos 35 min con 4 núcleos.
+- v2 (la entregada): añade práctica y paso a paso a los recursos de la novedad. Lo demás, igual que la v1.
 - `qa_master.py`: todo en verde. -13,9 LUFS, pico real -1,8 dBTP, hueco máximo sin cambio visible 0,83 s y
   subtítulos de 2 líneas como mucho.
 - Revisado un fotograma cada 2,5 s.
