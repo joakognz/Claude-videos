@@ -33,7 +33,9 @@
   "anthropic": "logos/anthropic.png",
   "github_copilot": "logos/github_copilot.png",
   "drive": "logos/drive.png",
-  "aigencyx": "logos/aigencyx.png"
+  "aigencyx": "logos/aigencyx.png",
+  "chatgpt": "logos/chatgpt.png",
+  "cursor": "logos/cursor.png"
  },
  "glow": [
   {

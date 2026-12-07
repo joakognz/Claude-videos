@@ -135,9 +135,9 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
 - **Movimiento:** como mucho 3 s sin un cambio visible. Solo `spring`, `interpolate` y `Easing`: nada de CSS
   transitions ni `setTimeout`.
 - **Logos:** solo los archivos del usuario (`serie-claude-code/public/logos/`, ver `_LEEME_LOGOS.md` y
-  `_muestrario.png`). Hay 49: AIgencyx (oscuro, naranja, naranja grande y claro), Claude, Claude Code (mascota y
+  `_muestrario.png`). Hay 52: AIgencyx (oscuro, naranja, naranja grande y claro), Claude, Claude Code (mascota y
   rótulo), Anthropic, Visual Studio Code, Word, Microsoft, Drive, Gmail, Google Sheets, Google Cloud, Chrome, GitHub
-  (gato, círculo y rótulo), Copilot, git, npm, WhatsApp, Gemini, Codex, Next.js, Vite, Tailwind, Vercel, Netlify,
+  (gato, círculo y rótulo), Copilot, git, npm, WhatsApp, Gemini, Codex, ChatGPT (símbolo y rótulo), Cursor, Next.js, Vite, Tailwind, Vercel, Netlify,
   Cloudflare Pages, Hostinger, n8n, Make, Airtable, MCP, PHP, Astro, AWS, Node.js, Live Server, YouTube y WordPress.
   Nunca se redibujan ni se inventan. Si falta uno, se pide con su nombre `logo_xxx` y se espera. Los nuevos se
   guardan en `_originales/` y se les quita el fondo con `scripts/logo_sin_fondo.py`. Los logos oscuros van sobre

@@ -59,6 +59,9 @@ En el JSON del episodio van en `"logos"` (`id` → ruta en `public/`) y en Remot
 | logo_npm | `npm.png` | tal cual | rojo con letras blancas |
 | logo_openai_codex | `openai_codex.png` | tal cual | la nube azul con `>_` |
 | logo_openai_codex_app | `openai_codex_app.png` | tal cual | tarjeta «Codex App · OpenAI» con su fondo (cuadrada) |
+| logo_chatgpt | `chatgpt.png` | oscuro, sobre tarjeta clara | el nudo de OpenAI (solo el símbolo) |
+| logo_chatgpt_texto | `chatgpt_texto.png` | oscuro, sobre tarjeta clara | símbolo + rótulo «ChatGPT» (apaisado) |
+| logo_cursor | `cursor.png` | tal cual (grises, va bien sobre tarjeta clara u oscura) | el cubo de Cursor, sin su fondo negro |
 | logo_php | `php.png` | tal cual | óvalo morado |
 | logo_tailwind | `tailwind.png` | tal cual | ficha clara 3D con las ondas y «tailwindcss» |
 | logo_vercel | `vercel.png` | tarjeta clara | triángulo y texto negros |

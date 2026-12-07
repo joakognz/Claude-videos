@@ -44,13 +44,12 @@ activa).
 | logo_github_copilot (estándar abierto) | TIENES |
 | logo_aigencyx (las mías, CTA, Seguir) | TIENES |
 | logo_drive | TIENES (declarado; no sale) |
-| logo_chatgpt (estándar abierto) | FALTA · sale el nombre en una tarjeta blanca |
-| logo_cursor (estándar abierto) | FALTA · sale el nombre en una tarjeta blanca |
+| logo_chatgpt (estándar abierto) | TIENES (lo pasó el 7 dic; `logos/chatgpt.png`, y el rótulo en `chatgpt_texto.png`) |
+| logo_cursor (estándar abierto) | TIENES (lo pasó el 7 dic; `logos/cursor.png`) |
 | Cocina, cocinero, recetarios, cajón, gafas, chorizo, platos, pase VIP, portátil, comanda | LOS DIBUJÉ YO (iconos de la serie) |
 
-Si el usuario pasa `logo_chatgpt` y `logo_cursor`: se guardan en `public/logos/` (originales en `_originales/`, sin
-fondo con `scripts/logo_sin_fondo.py`), se añaden a `logos` del JSON con las claves `chatgpt` y `cursor` y salen solos
-(lo hace `Plataforma`). Hay que volver a renderizar.
+`logo_chatgpt` y `logo_cursor` ya están en `public/logos/` (originales en `_originales/`) y en `logos` del JSON;
+`Plataforma` los enseña en sus tarjetas blancas (comprobado en el fotograma de 133,5 s).
 
 ## Cambios frente al bonus
 Metáfora propia (cocina) con tres niveles; enfoque de seguridad (descripción amplia, programas que se ejecutan,
@@ -102,7 +101,7 @@ Cierre: la receta vale en otras cocinas. Es un estándar abierto (agentskills.io
 | logo_mcp | TIENES |
 | logo_word (skill de fábrica) | TIENES |
 | logo_openai_codex, logo_gemini, logo_github_copilot (estándar abierto) | TIENES (si se verifica que lo soportan) |
-| logo_cursor (estándar abierto) | FALTA · opcional |
+| logo_cursor (estándar abierto) | TIENES (desde el 7 dic) |
 | Iconos de Excel, PowerPoint y PDF | FALTA · o se nombran sin logo |
 | Ilustración de cocina | No hace falta: se dibuja en el estilo de la serie |
 
