@@ -56,6 +56,15 @@ Metáfora propia (cocina) con tres niveles; enfoque de seguridad (descripción a
 `allowed-tools`); ejemplo propio (la skill de los guiones de la serie); fuera la comparación con RAG; el negocio pasa
 de una agencia a un restaurante.
 
+## Render y QA (7 dic 2026)
+- Render: 1080x1920 a 50 fps con motion blur (10 muestras, 360°), 178,20 s, 62 MB, 53 min con `CONCURRENCIA=4`.
+- `qa_master.py`: formato y duración ✓ · 94 bloques de subtítulos, máx. 2 líneas ✓ · hueco más largo sin cambio
+  1,17 s ✓ · -13,9 LUFS y pico -1,7 dBTP ✓.
+- Un punto en rojo, sin efecto visible: 3 palabras cortas («la estantería», «se lee», «que necesita») se resaltan
+  0,02 s tarde (1 fotograma), porque la palabra anterior dura solo 80 ms en la voz. No merece otro render.
+- Revisado un fotograma cada 2,5 s: nada cortado ni solapado; los logos de ChatGPT, Cursor y Copilot salen bien.
+- Pendiente: exportar los PNG de los iconos de cocina (`node scripts/iconos_png.mjs cocinero lomo recetario …`).
+
 ## Avance
 «En el siguiente episodio, creamos una skill desde cero para tu negocio. Y segura, claro.»
 
