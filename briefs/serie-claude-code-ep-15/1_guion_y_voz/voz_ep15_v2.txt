@@ -1,8 +1,8 @@
 Episodio quince de cincuenta. Máster de Claude Code. Primer episodio del módulo de ciberseguridad.
 
-Y arrancamos con un dato que da un poco de vértigo. Ya hay más de un millón de skills publicadas. Y casi doscientos ochenta millones de instalaciones. Yo las uso a diario, y tarde o temprano tú también vas a instalar una. Así que antes de meter nada en tu ordenador, vamos a ver qué es exactamente y qué puede hacer.
+Arrancamos con vértigo. Ya hay más de un millón de skills publicadas. Y casi doscientos ochenta millones de instalaciones. Yo las uso a diario, y tarde o temprano tú también vas a instalar una. Así que antes de meter nada en tu ordenador, vamos a ver qué es y qué puede hacer.
 
-Una skill es una carpeta que le enseña a Claude un oficio nuevo. Dentro hay un archivo, SKILL punto M D. Arriba, un nombre y una descripción: qué hace y cuándo usarla. Debajo, las instrucciones paso a paso. Y en la carpeta puede haber más: plantillas, ejemplos y pequeños programas que Claude puede ejecutar.
+Una skill es una carpeta que le enseña a Claude un oficio nuevo. Dentro hay un archivo, SKILL punto M D. Arriba, un nombre y una descripción: qué hace y cuándo usarla. Debajo, las instrucciones paso a paso. Y puede llevar más: plantillas, ejemplos y pequeños programas que Claude ejecuta.
 
 Te pongo un ejemplo real: los guiones de esta serie salen de una skill mía. Le digo «hazme el episodio quince» y ya sabe el estilo, las reglas y cómo termina cada vídeo. Sin repetírselo nunca.
 
@@ -18,15 +18,15 @@ Hasta aquí, todo muy bonito. Ahora ponte las gafas de seguridad. Tres cosas que
 
 Una. La descripción decide cuándo se abre el recetario. Si es demasiado amplia, la skill se mete en tareas que no le tocan. Como el cocinero que le echa chorizo a todo.
 
-Dos. Esos programas se ejecutan en tu ordenador. Y acuérdate del nivel tres: a Claude solo le llega el resultado. Lo que el programa hace por dentro, no lo ves si no abres el archivo.
+Dos. Esos programas se ejecutan en tu ordenador. Y recuerda: a Claude solo le llega el resultado. Lo que hace por dentro no lo ves si no abres el archivo.
 
 Tres. Normalmente, Claude Code te pide permiso antes de ejecutar algo. Pero una skill puede traer en su cabecera una lista de herramientas ya aprobadas mientras está activa. Vamos, un pase VIP.
 
-Y ojo, que las skills son un estándar abierto: ya funcionan en más de setenta plataformas, como ChatGPT, Cursor, GitHub Copilot o Visual Studio Code. Genial para compartirlas. Pero también te pueden llegar de cualquier sitio.
+Y ojo: son un estándar abierto. Funcionan en más de setenta plataformas, como ChatGPT, Cursor o GitHub Copilot. Genial para compartirlas. Pero también te pueden llegar de cualquier sitio.
 
 Mi regla, que es la misma que da Anthropic: solo skills de fuentes de confianza, las mías o las oficiales. Y si no, primero abro todos sus archivos. Instalar una skill es instalar un programa. Así de claro.
 
-En resumen: una skill es una receta en una carpeta. Claude lee el título, abre la que toca y ejecuta lo que hay dentro. Por eso tú tienes que saber qué hay dentro.
+En resumen: Claude lee el título, abre la receta que toca y ejecuta lo que hay dentro. Por eso tú tienes que saber qué hay dentro.
 
 ¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.
 
