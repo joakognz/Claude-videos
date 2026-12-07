@@ -105,8 +105,9 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
   y transición `slide` entre bloques (`bloques[].transicion` en el JSON).
 - **Motion blur siempre, bastante fuerte:** `"fps": 50` y `"motion_blur": {"samples": 10, "shutterAngle": 360}` en el JSON (la plantilla acepta cualquier fps; por defecto 30). Para
   fotogramas rápidos, `SIN_BLUR=1`.
-- Títulos en **Owners Wide** (prueba, `public/fonts/owners-trial/`, se puede publicar). No trae tildes ni eñe: usa
-  `tildes()` / `E` / `Titular` de `Mov.tsx`, que las dibujan. Es muy ancha: comprueba que nada se corte.
+- Títulos en **Owners Wide** (versión de prueba, `public/fonts/owners-trial/`). **Decisión del usuario (7 dic 2026):
+  se usa esta versión.** No trae tildes ni eñe: se añaden en la edición con `tildes()` / `E` / `Titular` de `Mov.tsx`,
+  que las dibujan. Comprueba en un fotograma cada palabra con tilde o eñe. Es muy ancha: comprueba que nada se corte.
 - **Iconos de la serie: los nuevos, con cara y personalidad** (`src/master/componentes/Iconos.tsx`, y en PNG en
   `public/iconos/`, ver `_LEEME_ICONOS.md` y `_muestrario.png`). Los antiguos están retirados en `public/iconos/_antiguos/`:
   al usuario no le gustaban. No los uses en episodios nuevos.
@@ -119,9 +120,11 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
   en `briefs/skills/` (SKILL.md, `.skill` y `.zip` para instalarla); si la cambias, actualiza también esa copia.
 
 ### Reglas fijas
-- **Estilo:** fondo #0B0D12, acento coral #D97757, texto blanco. Tipos: Sora (títulos), Inter (subtítulos) y
-  JetBrains Mono (código). 1080x1920 a 30 fps.
-- **Composición:** intro con la cuadrícula de 50 casillas (máx. 4 s). El EP.12 estrena otra: abre con el gancho (el
+- **Estilo:** fondo #0B0D12, acento coral #D97757, texto blanco. Tipos: Owners Wide (títulos), Inter (subtítulos) y
+  JetBrains Mono (código). 1080x1920 a 50 fps con motion blur (ver «Estilo del módulo 2»). Los EP.1 a EP.13 se
+  hicieron con Sora a 30 fps: no se tocan.
+- **Composición:** desde el EP.14, cada episodio abre con su propio gancho (máx. 4 s) y la cuadrícula de 50 casillas
+  es opcional (EP.1 a EP.11 abrían con ella). El EP.12 estrenó otra: abre con el gancho (el
   navegador trabaja solo) y el título sale como una página en ese navegador (`ep12_intro`). Subtítulos arriba, palabra a palabra, con la
   activa en caja coral (máx. 2 líneas). Insignia EP.N/50 arriba a la izquierda y @aigencyx.labs arriba a la derecha.
 - **Música:** -20 dB y -8 dB más bajo la voz. Sonoridad final de -14 LUFS, pico por debajo de -1 dBTP.

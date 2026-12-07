@@ -44,7 +44,7 @@ lenguaje (movimiento, letra, iconos, sonido, cámara), nunca las escenas: cada e
 ### D. /graphify para ahorrar tokens
 - `/graphify` es una skill/herramienta externa (se instala con `pip install graphifyy && graphify install`) que construye un mapa de conocimiento de una carpeta (`graphify-out/GRAPH_REPORT.md` y `graph.json`) para consultarla sin releer todos los archivos.
 - En cada conversación sobre esta serie, si `/graphify` está disponible, úsala sobre la carpeta del proyecto: si ya existe `graphify-out/`, lee antes `GRAPH_REPORT.md` y actualízala con `/graphify . --update` cuando hayan cambiado archivos; si no existe, créala.
-- Aplica solo a las carpetas de texto (`00_COMUN` y las `EPxx`). Nunca la ejecutes sobre `01_CURSO_ORIGINAL` (contenido del curso), renders, publicados ni vídeos/audios: graphify envía el contenido de documentos e imágenes a Claude para extraer conceptos, así que no incluyas nada privado.
+- Aplica solo a las carpetas de texto (`briefs/` del repositorio y las fichas del proyecto). Nunca la ejecutes sobre material del curso original, renders, entregas ni vídeos/audios: graphify envía el contenido de documentos e imágenes a Claude para extraer conceptos, así que no incluyas nada privado.
 - Si no está instalada, no bloquees el trabajo: continúa sin ella, avísalo una sola vez y pregunta al usuario antes de instalarla (instalar software siempre se consulta).
 - Para mirar un archivo concreto, léelo directamente: el ahorro solo es real con carpetas grandes.
 
@@ -64,7 +64,7 @@ Lee todo esto antes de empezar y no preguntes al usuario nada que ya esté resue
 - Pregunta SIEMPRE antes de: instalar software, gastar créditos o dinero, subir archivos a servicios externos, borrar/mover/sobrescribir archivos del usuario.
 
 ### 3. Guion y bloque de voz
-- Una sola parte de ~2:00-2:40 (máx. 3:00 por reel; ~150-160 palabras por minuto). Si no cabe, parte en Parte 1 y Parte 2 (como EP03 y EP04), con cierre "Sígueme para no perdértela" en la parte 1.
+- Una sola parte de ~2:00-2:40 (máx. 3:00 por reel). La voz de ElevenLabs va a unas 175 palabras por minuto (EP14: 312 palabras = 1:46), así que el guion ronda las 350-460 palabras; con más de 520 no cabe en 3:00. Si no cabe, parte en Parte 1 y Parte 2 (como EP03 y EP04), con cierre "Sígueme para no perdértela" en la parte 1.
 - Estructura: arranque "Episodio N de cincuenta. Máster de Claude Code." → gancho y por qué importa → pasos numerados ("Paso uno…") → resumen en una frase → CTA → teaser del siguiente episodio.
 - CTA fijo (desde el EP14): "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos." Nunca decir "te paso el enlace", "te lo mando por privado" ni "te escribo". Si el episodio no tiene esquema, lo que se ofrece cambia (el prompt, la plantilla…): mira la decisión vigente en el documento del módulo.
 - Cierre: "En el siguiente episodio, [tema]. Sígueme para no perdértelo."
@@ -224,8 +224,8 @@ pero con este vocabulario de movimiento, letra, iconos, sonido y cámara.
   detrás de los subtítulos.
 
 ### 5. Letra
-- Titulares en **Owners Wide** (versión de prueba, en `public/fonts/owners-trial/`; el usuario confirmó que se puede
-  publicar), peso 800. No trae Á É Í Ó Ú Ñ Ü ¿ ¡: `tildes()` (y `E` / `Titular`, que la usan) las dibujan encima.
+- Titulares en **Owners Wide** (versión de prueba, en `public/fonts/owners-trial/`; decisión del usuario:
+  se usa esta versión), peso 800. No trae Á É Í Ó Ú Ñ Ü ¿ ¡: `tildes()` (y `E` / `Titular`, que la usan) las dibujan encima.
 - Es muy ancha: los titulares largos van en **dos líneas** (p. ej. «NEGOCIOS COMO» / «EL TUYO») y hay que revisar
   cada uno en un fotograma.
 - **Sellos** inclinados (−4° a 3°) con relleno coral y texto oscuro para las ideas clave («UNA REGLA», «NOVEDAD»,
