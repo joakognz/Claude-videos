@@ -113,6 +113,9 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
 - Sonidos de su librería (repo privado `joakognz/sonidos-videos`, clonar en `/home/user/sonidos-videos`): JSON
   `"sonidos": "libreria"`, `lib()` en `src/master/sfx.ts`, y `node scripts/cues.mjs episodios/ep-NN.json` antes del render.
 
+- La skill de la serie (`episodio-master-reels`) recoge este estilo en `references/estilo-edicion.md`. Copia al día
+  en `briefs/skills/` (carpeta y `.skill` para instalarla); si la cambias, actualiza también esa copia.
+
 ### Reglas fijas
 - **Estilo:** fondo #0B0D12, acento coral #D97757, texto blanco. Tipos: Sora (títulos), Inter (subtítulos) y
   JetBrains Mono (código). 1080x1920 a 30 fps.
