@@ -7,7 +7,7 @@ import { AbsoluteFill } from "remotion";
 import {
   ArchivoEnv, Aviso, Bicho, Bolita, Candado, Carpeta, Charla, Chispa, Corona, CORAL, Dedo, DocSkill, Engranajes, Enlace, Escudo,
   Fachada, FichaCliente, Interruptores, Lapiz, Llave, Medidor, Movil, NubeCopia, Pegatina, Precio, Programa, Recurso, SobreGala,
-  Sorpresa, Varita, Web,
+  Sorpresa, Varita, Web, Cocinero, Lomo, Recetario, Cajon, Gafas, Chorizo, Plato, PaseVip, Portatil, Comanda,
 } from "./componentes/Iconos";
 
 const T = 0.4; // instante fijo (ojos abiertos)
@@ -53,6 +53,18 @@ export const ICONOS: Record<string, React.ReactNode> = {
   cruz: <Pegatina s={S * 0.7} tipo="cruz" />,
   enlace: <Enlace s={S * 0.7} />,
   dedo: <Dedo s={S * 0.8} />,
+  // EP.15 · la cocina de las skills
+  cocinero: <Cocinero s={S * 0.75} t={T} />,
+  lomo: <Lomo w={S * 0.3} h={S * 0.95} nombre="carta-del-dia" />,
+  recetario: <Recetario s={S * 0.8} t={T} titulo="RECETAS" />,
+  "recetario-abierto": <Recetario s={S * 0.48} t={T} abre={1} titulo="RECETAS" />,
+  cajon: <Cajon w={S * 0.9} abre={0.6} />,
+  gafas: <Gafas s={S} t={T} />,
+  chorizo: <Chorizo s={S} t={T} />,
+  plato: <Plato s={S * 0.85} />,
+  "pase-vip": <PaseVip s={S * 0.7} t={T} />,
+  portatil: <Portatil w={S} />,
+  comanda: <Comanda w={S * 0.7} lineas={["MESA 4", "2x MENU DEL DIA"]} />,
 };
 
 export const IconoSuelto: React.FC<{ nombre: string }> = ({ nombre }) => (

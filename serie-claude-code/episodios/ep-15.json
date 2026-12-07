@@ -1,0 +1,263 @@
+{
+ "composicion": "Master",
+ "serie": "Máster de Claude Code",
+ "episodio": 15,
+ "total": 50,
+ "titulo": "Qué es una skill (y qué puede hacer en tu ordenador)",
+ "handle": "@aigencyx.labs",
+ "voz": {
+  "audio": "episodios/ep-15/voz.wav",
+  "timestamps": "episodios/ep-15/palabras.json"
+ },
+ "musica": {
+  "audio": "audio/musica.wav",
+  "db": -20,
+  "duckingDb": -8
+ },
+ "cta": {
+  "tipo": "auditoria",
+  "pregunta": "¿Quieres los esquemas de este episodio?",
+  "palabra_clave": "AUDITORIA",
+  "texto": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+ },
+ "siguiente_episodio": 16,
+ "avance": {
+  "titulo": "CREAMOS UNA SKILL",
+  "subtitulo": "Desde cero, para tu negocio. Y segura."
+ },
+ "sonidos": "libreria",
+ "logos": {
+  "claude": "logos/claude.png",
+  "claude_code": "logos/claude-code-mascota.png",
+  "claude_code_texto": "logos/claude-code-pixel.png",
+  "anthropic": "logos/anthropic.png",
+  "github_copilot": "logos/github_copilot.png",
+  "drive": "logos/drive.png",
+  "aigencyx": "logos/aigencyx.png"
+ },
+ "glow": [
+  {
+   "escena": "vertigo",
+   "palabra": "millón"
+  },
+  {
+   "escena": "vertigo",
+   "palabra": "ordenador,"
+  },
+  {
+   "escena": "que",
+   "palabra": "oficio"
+  },
+  {
+   "escena": "que",
+   "palabra": "programas"
+  },
+  {
+   "escena": "ejemplo",
+   "palabra": "nunca."
+  },
+  {
+   "escena": "cocina",
+   "palabra": "cocinero."
+  },
+  {
+   "escena": "nivel1",
+   "palabra": "lomos:"
+  },
+  {
+   "escena": "nivel2",
+   "palabra": "entera."
+  },
+  {
+   "escena": "nivel3",
+   "palabra": "resultado."
+  },
+  {
+   "escena": "gafas",
+   "palabra": "nadie"
+  },
+  {
+   "escena": "una",
+   "palabra": "chorizo"
+  },
+  {
+   "escena": "dos",
+   "palabra": "archivo."
+  },
+  {
+   "escena": "tres",
+   "palabra": "VIP."
+  },
+  {
+   "escena": "estandar",
+   "palabra": "cualquier"
+  },
+  {
+   "escena": "regla",
+   "palabra": "confianza,"
+  },
+  {
+   "escena": "regla",
+   "palabra": "programa."
+  },
+  {
+   "escena": "resumen",
+   "palabra": "dentro."
+  },
+  {
+   "escena": "auditoria",
+   "palabra": "AUDITORIA"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "arranque",
+   "voz": "Episodio 15 de 50. Máster de Claude Code. Primer episodio del módulo de ciberseguridad."
+  },
+  {
+   "id": "vertigo",
+   "voz": "Arrancamos con vértigo. Ya hay más de 1 millón de skills publicadas. Y casi 280 millones de instalaciones. Yo las uso a diario, y tarde o temprano tú también vas a instalar una. Así que antes de meter nada en tu ordenador, vamos a ver qué es y qué puede hacer."
+  },
+  {
+   "id": "que",
+   "voz": "Una skill es una carpeta que le enseña a Claude un oficio nuevo. Dentro hay un archivo, SKILL.md. Arriba, un nombre y una descripción: qué hace y cuándo usarla. Debajo, las instrucciones paso a paso. Y puede llevar más: plantillas, ejemplos y pequeños programas que Claude ejecuta."
+  },
+  {
+   "id": "ejemplo",
+   "voz": "Te pongo un ejemplo real: los guiones de esta serie salen de una skill mía. Le digo «hazme el episodio 15» y ya sabe el estilo, las reglas y cómo termina cada vídeo. Sin repetírselo nunca."
+  },
+  {
+   "id": "cocina",
+   "voz": "¿Y cómo la usa Claude? Vámonos a la cocina de un restaurante. Claude es el cocinero. Las skills, los recetarios de la estantería."
+  },
+  {
+   "id": "nivel1",
+   "voz": "Nivel 1. Al empezar el turno, el cocinero solo lee los lomos: el nombre y la descripción de cada recetario. Por eso puede tener muchos a mano sin agobiarse."
+  },
+  {
+   "id": "nivel2",
+   "voz": "Nivel 2. Entra una comanda. Si encaja con un recetario, lo abre y se lee la receta entera."
+  },
+  {
+   "id": "nivel3",
+   "voz": "Nivel 3. Si la receta lo pide, abre el cajón y saca lo que necesita. Y si en el cajón hay un programa, lo pone en marcha y solo le llega el resultado."
+  },
+  {
+   "id": "gafas",
+   "voz": "Hasta aquí, todo muy bonito. Ahora ponte las gafas de seguridad. 3 cosas que casi nadie mira."
+  },
+  {
+   "id": "una",
+   "voz": "Una. La descripción decide cuándo se abre el recetario. Si es demasiado amplia, la skill se mete en tareas que no le tocan. Como el cocinero que le echa chorizo a todo."
+  },
+  {
+   "id": "dos",
+   "voz": "Dos. Esos programas se ejecutan en tu ordenador. Y recuerda: a Claude solo le llega el resultado. Lo que hace por dentro no lo ves si no abres el archivo."
+  },
+  {
+   "id": "tres",
+   "voz": "Tres. Normalmente, Claude Code te pide permiso antes de ejecutar algo. Pero una skill puede traer en su cabecera una lista de herramientas ya aprobadas mientras está activa. Vamos, un pase VIP."
+  },
+  {
+   "id": "estandar",
+   "voz": "Y ojo: son un estándar abierto. Funcionan en más de 70 plataformas, como ChatGPT, Cursor o GitHub Copilot. Genial para compartirlas. Pero también te pueden llegar de cualquier sitio."
+  },
+  {
+   "id": "regla",
+   "voz": "Mi regla, que es la misma que da Anthropic: solo skills de fuentes de confianza, las mías o las oficiales. Y si no, primero abro todos sus archivos. Instalar una skill es instalar un programa. Así de claro."
+  },
+  {
+   "id": "resumen",
+   "voz": "En resumen: Claude lee el título, abre la receta que toca y ejecuta lo que hay dentro. Por eso tú tienes que saber qué hay dentro."
+  },
+  {
+   "id": "auditoria",
+   "voz": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+  },
+  {
+   "id": "avance",
+   "voz": "En el siguiente episodio, creamos una skill desde cero para tu negocio. Y segura, claro. Sígueme para no perdértelo."
+  }
+ ],
+ "bloques": [
+  {
+   "tipo": "ep15_gancho",
+   "desde": "arranque"
+  },
+  {
+   "tipo": "ep15_que",
+   "desde": "que",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep15_ejemplo",
+   "desde": "ejemplo",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep15_cocina",
+   "desde": "cocina",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep15_gafas",
+   "desde": "gafas",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep15_una",
+   "desde": "una",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep15_dos",
+   "desde": "dos",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep15_tres",
+   "desde": "tres",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep15_estandar",
+   "desde": "estandar",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep15_regla",
+   "desde": "regla",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep15_resumen",
+   "desde": "resumen",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep15_cta",
+   "desde": "auditoria",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep15_avance",
+   "desde": "avance",
+   "transicion": "arriba"
+  }
+ ],
+ "motion_blur": {
+  "samples": 10,
+  "shutterAngle": 360
+ },
+ "sfx_cortes": [
+  "01 Woosh - transiciones/Woosh rapido 24.wav",
+  "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
+  "01 Woosh - transiciones/Woosh rapido 33.wav",
+  "01 Woosh - transiciones/SWHOOSH.wav",
+  "01 Woosh - transiciones/Woosh rapido 40.wav",
+  "01 Woosh - transiciones/Woosh Effect 6.wav",
+  "01 Woosh - transiciones/Woosh rapido 30.wav",
+  "01 Woosh - transiciones/VS_Short Whoosh 1.wav"
+ ],
+ "fps": 50
+}

@@ -35,6 +35,10 @@ import { Voto13, eventosVoto13 } from "./ep13/Voto13";
 import { Avance14, Cta14, Negocios14, Novedad14, eventosAvance14, eventosCta14, eventosNegocios14, eventosNovedad14 } from "./ep14/Final14";
 import { Cifras14, Eleccion14, Regla14, Votado14, eventosCifras14, eventosEleccion14, eventosRegla14, eventosVotado14, silencioVotado14 } from "./ep14/Inicio14";
 import { Ruta14, eventosRuta14 } from "./ep14/Ruta14";
+import { Cocina15, eventosCocina15 } from "./ep15/Cocina15";
+import { Avance15, Cta15, Estandar15, Regla15, Resumen15, eventosAvance15, eventosCta15, eventosEstandar15, eventosRegla15, eventosResumen15 } from "./ep15/Final15";
+import { Dos15, Gafas15, Tres15, Una15, eventosDos15, eventosGafas15, eventosTres15, eventosUna15 } from "./ep15/Riesgos15";
+import { Ejemplo15, Gancho15, Que15, eventosEjemplo15, eventosGancho15, eventosQue15 } from "./ep15/Inicio15";
 
 export type DefBloque = {
   Componente: React.FC<BloqueProps>;
@@ -91,4 +95,18 @@ export const BLOQUES: Record<string, DefBloque> = {
   ep14_novedad: { Componente: Novedad14, eventos: eventosNovedad14 },
   ep14_cta: { Componente: Cta14, eventos: eventosCta14 },
   ep14_avance: { Componente: Avance14, eventos: eventosAvance14 },
+  // EP.15 · qué es una skill (la cocina de un restaurante; palabras con glow en los subtítulos)
+  ep15_gancho: { Componente: Gancho15, eventos: eventosGancho15 },
+  ep15_que: { Componente: Que15, eventos: eventosQue15 },
+  ep15_ejemplo: { Componente: Ejemplo15, eventos: eventosEjemplo15 },
+  ep15_cocina: { Componente: Cocina15, eventos: eventosCocina15 },
+  ep15_gafas: { Componente: Gafas15, eventos: eventosGafas15 },
+  ep15_una: { Componente: Una15, eventos: eventosUna15 },
+  ep15_dos: { Componente: Dos15, eventos: eventosDos15 },
+  ep15_tres: { Componente: Tres15, eventos: eventosTres15 },
+  ep15_estandar: { Componente: Estandar15, eventos: eventosEstandar15 },
+  ep15_regla: { Componente: Regla15, eventos: eventosRegla15 },
+  ep15_resumen: { Componente: Resumen15, eventos: eventosResumen15 },
+  ep15_cta: { Componente: Cta15, eventos: eventosCta15 },
+  ep15_avance: { Componente: Avance15, eventos: eventosAvance15 },
 };

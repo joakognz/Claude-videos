@@ -49,6 +49,8 @@ export type EpisodioMaster = {
   motion_blur?: { samples: number; shutterAngle?: number };
   /** fotogramas por segundo (30 si no se dice) */
   fps?: number;
+  /** palabras del subtítulo con glow (desde el EP.15): 1 de cada 20–40, por significado; `n` = aparición en la escena */
+  glow?: { escena: string; palabra: string; n?: number }[];
   /** woosh de la librería para los cortes entre bloques (se rotan) */
   sfx_cortes?: string[];
   /** lo calcula calculateMetadata */

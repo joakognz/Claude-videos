@@ -37,7 +37,8 @@ Este archivo cuenta lo que vive en el repositorio.
 | 12 Computer Use | 1.9 | `episodios/ep-12.json` · `entregas/serie-claude-code-ep-12.mp4` · `briefs/serie-claude-code-ep-12/` |
 | 13 Cierre del módulo 1 y votación | — | `episodios/ep-13.json` · `entregas/serie-claude-code-ep-13.mp4` · `briefs/serie-claude-code-ep-13/` |
 | 14 Ganó Seguridad: así será el módulo 2 | — | `episodios/ep-14.json` · `entregas/serie-claude-code-ep-14.mp4` · `briefs/serie-claude-code-ep-14/` (50 fps) |
-| 15–25 Módulo 2 · Ciberseguridad | — | plan en `briefs/serie-claude-code-modulo-2.md` · una carpeta por episodio en `briefs/` |
+| 15 Skills 1/3 · Qué son | — | `episodios/ep-15.json` · `entregas/serie-claude-code-ep-15.mp4` · `briefs/serie-claude-code-ep-15/` (50 fps, glow) |
+| 16–25 Módulo 2 · Ciberseguridad | — | plan en `briefs/serie-claude-code-modulo-2.md` · una carpeta por episodio en `briefs/` |
 
 Cada episodio se hizo en su propia rama: para leer uno, `git fetch origin <rama>` y
 `git show origin/<rama>:briefs/serie-claude-code-ep-NN/...`. Siguiente: módulo 2 · Ciberseguridad (ganó la votación del EP13). Va del EP14 al EP25; el plan y el
@@ -98,7 +99,10 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
   pantallas de Google Cloud, la API de Gmail, la verificación de la cuenta y el panel de Claude Code. Del EP.13
   (`componentes/ep13/Piezas13.tsx`): `Carta` (carta 9:16 que se da la vuelta y enseña una ilustración),
   `CajaHerramientas` (se abre, recibe piezas que caen dentro y se cierra), `FilaModulo`, `EditorFlujo` (editor de
-  automatizaciones recreado, con nodos, conexiones y un pedido que viaja) y `Comentario` (caja de comentario de Instagram).
+  automatizaciones recreado, con nodos, conexiones y un pedido que viaja) y `Comentario` (caja de comentario de Instagram). Del EP.15: los iconos de cocina (`Cocinero`, `Lomo`, `Recetario`,
+  `Cajon`, `Gafas`, `Chorizo`, `Plato`, `PaseVip`, `Portatil`, `Comanda`) y, en `bloques/ep15/comun15.tsx`, `Hoja`
+  (código en papel con líneas resaltadas) y `Plataforma` (logo del usuario o su nombre si falta). Las palabras con
+  glow de los subtítulos van en la lista `glow` del JSON (`{escena, palabra, n}`).
 
 ### Estilo del módulo 2 (desde el EP.14, lo pidió el usuario)
 - Movimiento con slide left / slide up / fade / zoom y curvas que arrancan y frenan suave (`src/master/componentes/Mov.tsx`),

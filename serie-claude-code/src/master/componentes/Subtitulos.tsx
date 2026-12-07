@@ -59,7 +59,7 @@ export const trocear = (pal: Palabra[]): Bloque[] => {
   return res;
 };
 
-export const Subtitulos: React.FC<{ bloques: Bloque[]; t: number; ocultarAntesDe?: number }> = ({ bloques, t, ocultarAntesDe = 0 }) => {
+export const Subtitulos: React.FC<{ bloques: Bloque[]; t: number; ocultarAntesDe?: number; glow?: Set<number> }> = ({ bloques, t, ocultarAntesDe = 0, glow }) => {
   if (t < ocultarAntesDe) return null;
   const b = bloques.find((x) => t >= x.ini && t < x.fin);
   if (!b) return null;
@@ -76,15 +76,22 @@ export const Subtitulos: React.FC<{ bloques: Bloque[]; t: number; ocultarAntesDe
             const visible = t >= w.inicio - 0.04;
             const activa = visible && t < (sig ? sig.inicio - 0.02 : w.fin + 0.2);
             const p = sp(t, w.inicio - 0.04, { damping: 15, stiffness: 300 });
+            // glow (EP.15 en adelante): halo coral grande y difuso que entra con el golpe de la voz, crece y respira
+            const brilla = activa && glow?.has(w.inicio);
+            const g = brilla ? sp(t, w.inicio - 0.04, { damping: 11, stiffness: 180 }) : 0;
+            const respira = brilla ? 1 + 0.02 * Math.sin((t - w.inicio) * 9) : 1;
             return (
               <span
                 key={k}
                 style={{
                   display: "inline-block", padding: "0px 13px", margin: "0px 1px", borderRadius: 14,
                   background: activa ? C.acento : "rgba(0,0,0,0)", color: activa ? C.oscuro : C.texto,
-                  opacity: visible ? Math.min(1, p * 1.4) : 0, transform: `scale(${visible ? 0.84 + 0.16 * p : 1})`,
-                  textShadow: activa ? "none" : "0 4px 18px rgba(0,0,0,0.9)",
-                  boxShadow: activa ? `0 6px 26px ${C.acento}55` : "none",
+                  opacity: visible ? Math.min(1, p * 1.4) : 0, transform: `scale(${(visible ? 0.84 + 0.16 * p : 1) * (1 + 0.09 * g) * respira})`,
+                  textShadow: activa ? (brilla ? `0 0 ${10 * g}px rgba(255,236,220,0.9)` : "none") : "0 4px 18px rgba(0,0,0,0.9)",
+                  boxShadow: brilla
+                    ? `0 0 ${28 * g}px ${8 * g}px rgba(217,119,87,0.85), 0 0 ${90 * g}px ${28 * g}px rgba(217,119,87,0.5), 0 0 ${160 * g}px ${40 * g}px rgba(240,169,137,0.22)`
+                    : activa ? `0 6px 26px ${C.acento}55` : "none",
+                  position: "relative", zIndex: brilla ? 2 : 1,
                 }}
               >
                 {w.texto}

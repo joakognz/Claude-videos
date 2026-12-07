@@ -18,6 +18,9 @@ y parámetros de 0 a 1:
   `Lapiz`, `Charla`, `Enlace`.
 - Reacciones y efectos: `Pegatina` (check / cruz), `Sorpresa` (`abre`), `Bolita`, `Chispa`, `Corona`, `Varita`,
   `Medidor` (`aguja`), `Precio`, `SobreGala` (`abre`), `Dedo`, `Bloque`.
+- Cocina (EP.15): `Cocinero` (gorro, `children` en el delantal, `lee`), `Lomo` (recetario en la balda, `luz`),
+  `Recetario` (`abre`, `receta`, `lineas`), `Cajon` (`abre`), `Gafas` (de seguridad, con ojos), `Chorizo`, `Plato`,
+  `PaseVip`, `Portatil` (`children` en la pantalla) y `Comanda` (se teclea con `n`).
 - Piezas para dibujar más: `Ojos` (parpadean y miran), `Boca`, `parpadeo` y los colores `INK`, `CREMA`, `CORAL`,
   `CORAL2`, `ROJO`, `VERDE`.
 
@@ -29,7 +32,8 @@ el lenguaje de movimiento de la serie: `E`, `Titular`, `Trazo`, `Flash` y las cu
 carpeta, carpeta-abierta, charla, check, chispa, corona, cruz, dedo, engranajes, enlace, escudo, escudo-susto,
 esquema, ficha-cliente, guia-texto, guia-visual, interruptores, lapiz, llave, medidor, movil, nube-copia, paso-a-paso,
 practica, precio,
-programa, skill, sobre, sorpresa, tienda, varita y web.
+programa, skill, sobre, sorpresa, tienda, varita y web. Del EP.15: cocinero, lomo, recetario, recetario-abierto,
+cajon, gafas, chorizo, plato, pase-vip, portatil y comanda.
 
 Para añadir uno: dibújalo en `Iconos.tsx`, añádelo a la lista `ICONOS` de `src/master/IconoSuelto.tsx` y ejecuta
 `node scripts/iconos_png.mjs <nombre>` (rehace también el muestrario).

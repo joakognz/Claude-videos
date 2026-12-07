@@ -26,6 +26,8 @@ export const Master: React.FC<EpisodioMaster> = (ep) => {
   const calc = ep.calc!;
   const L = useMemo(() => crearLinea(calc.palabras, calc.duracion), [calc]);
   const subs = useMemo(() => trocear(calc.palabras), [calc]);
+  // palabras con glow: se identifican por su instante de inicio
+  const glow = useMemo(() => new Set((ep.glow ?? []).map((g) => L.en(g.escena, g.palabra, g.n))), [ep.glow, L]);
   const t = frame / FPS;
   const cortesF = calc.cortes.map((c) => Math.round(c * FPS));
   const n = ep.bloques.length;
@@ -74,7 +76,7 @@ export const Master: React.FC<EpisodioMaster> = (ep) => {
         escenas
       )}
       <VeloSuperior />
-      <Subtitulos bloques={subs} t={t} />
+      <Subtitulos bloques={subs} t={t} glow={glow} />
       <Insignia t={t} at={finIntro - 0.5} episodio={ep.episodio} total={ep.total} />
       <MarcaAgua handle={ep.handle} />
       <AbsoluteFill style={{ background: C.fondo, opacity: Math.max(0, (t - (calc.duracion - 0.5)) / 0.5) }} />

@@ -53,7 +53,7 @@ export const Ojos: React.FC<{ cx: number; cy: number; sep?: number; r?: number; 
   );
 };
 
-const Boca: React.FC<{ cx: number; cy: number; w?: number; tipo?: "sonrisa" | "o" | "recta" | "mueca" }> = ({ cx, cy, w = 12, tipo = "sonrisa" }) =>
+export const Boca: React.FC<{ cx: number; cy: number; w?: number; tipo?: "sonrisa" | "o" | "recta" | "mueca" }> = ({ cx, cy, w = 12, tipo = "sonrisa" }) =>
   tipo === "o" ? (
     <ellipse cx={cx} cy={cy + 2} rx={w * 0.45} ry={w * 0.6} fill={INK} />
   ) : tipo === "recta" ? (
@@ -576,3 +576,191 @@ export const Dedo: React.FC<{ s: number }> = ({ s }) => (
     <path d="M46 44 V58 M58 47 V60" stroke={INK} strokeWidth={2.4} strokeLinecap="round" opacity={0.5} />
   </Lienzo>
 );
+
+// ── EP.15 · la cocina de las skills ─────────────────────────────────────────────────────────────────────────────
+/** Cocinero con gorro alto y pañuelo coral. `children` va en el pecho del delantal (p. ej. el logo de Claude).
+ *  `cara`: sonrisa / o (susto) / mueca. `lee` 0..1 inclina la cabeza para leer. */
+export const Cocinero: React.FC<{ s: number; t: number; mira?: { x: number; y: number }; cara?: "sonrisa" | "o" | "mueca"; lee?: number; children?: React.ReactNode }> = ({ s, t, mira = { x: 0, y: 0 }, cara = "sonrisa", lee = 0, children }) => (
+  <div style={{ position: "relative", width: s, height: s * 1.3 }}>
+    <Lienzo s={s} vb="0 0 100 130" style={{ position: "absolute" }}>
+      {/* cuerpo y delantal */}
+      <path d="M14 128 V104 A26 26 0 0 1 40 78 H60 A26 26 0 0 1 86 104 V128 Z" fill="#FFFFFF" stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+      <path d="M32 128 V96 H68 V128" fill={CREMA} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+      <path d="M38 80 L50 92 L62 80 L58 76 H42 Z" fill={CORAL} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+      <g transform={`rotate(${-8 * lee} 50 74)`}>
+        {/* cabeza */}
+        <circle cx={50} cy={56} r={22} fill="#F3C9A6" stroke={INK} strokeWidth={TR} />
+        <circle cx={34} cy={62} r={3.6} fill={CORAL2} opacity={0.8} />
+        <circle cx={66} cy={62} r={3.6} fill={CORAL2} opacity={0.8} />
+        <Ojos cx={50} cy={54} sep={9} r={5} t={t} fase={0.3} mira={mira} susto={cara === "o" ? 1 : 0} />
+        <path d="M41 66 Q45 63 50 65 Q55 63 59 66" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+        <Boca cx={50} cy={71} w={9} tipo={cara} />
+        {/* gorro */}
+        <path d="M30 38 C18 34 18 14 32 14 C34 2 50 0 54 10 C62 2 80 6 76 20 C86 22 84 38 70 38 Z" fill="#FFFFFF" stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+        <rect x={30} y={34} width={40} height={9} rx={2} fill="#FFFFFF" stroke={INK} strokeWidth={3} />
+        <path d="M40 18 Q42 26 40 32 M56 16 Q58 24 56 32" fill="none" stroke={INK} strokeWidth={2} opacity={0.35} />
+      </g>
+    </Lienzo>
+    {children && <div style={{ position: "absolute", left: s * 0.5, top: s * 1.12, transform: "translate(-50%, -50%)", display: "flex", alignItems: "center", justifyContent: "center" }}>{children}</div>}
+  </div>
+);
+
+/** Lomo de recetario de pie en la estantería, con su nombre en vertical. `luz` 0..1 lo enciende en coral. */
+export const Lomo: React.FC<{ w: number; h: number; nombre: string; color?: string; luz?: number }> = ({ w, h, nombre, color = CREMA, luz = 0 }) => (
+  <div style={{ position: "relative", width: w, height: h, borderRadius: w * 0.12, background: luz > 0.5 ? CORAL : color, border: `${Math.max(3, w * 0.06)}px solid ${INK}`, boxSizing: "border-box", boxShadow: `${w * 0.06}px ${w * 0.08}px 0 rgba(0,0,0,0.45)${luz > 0 ? `, 0 0 ${50 * luz}px rgba(217,119,87,${0.8 * luz})` : ""}`, overflow: "hidden" }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top: h * 0.08, height: Math.max(4, w * 0.08), background: INK, opacity: 0.8 }} />
+    <div style={{ position: "absolute", left: 0, right: 0, bottom: h * 0.08, height: Math.max(4, w * 0.08), background: INK, opacity: 0.8 }} />
+    <div style={{ position: "absolute", left: "50%", top: "50%", transform: "translate(-50%, -50%) rotate(-90deg)", fontFamily: MONO, fontWeight: 700, fontSize: Math.min(w * 0.36, (h * 0.78) / Math.max(6, nombre.length) * 1.55), color: INK, whiteSpace: "nowrap" }}>{nombre}</div>
+  </div>
+);
+
+/** Recetario: libro con cara que se abre (`abre` 0..1). Abierto enseña la receta: `lineas` (0..1) la va escribiendo. */
+export const Recetario: React.FC<{ s: number; t: number; abre?: number; titulo?: string; lineas?: number; receta?: string[]; color?: string; cara?: boolean }> = ({ s, t, abre = 0, titulo = "RECETAS", lineas = 1, receta, color = CORAL, cara = true }) => {
+  const w = s;
+  const h = s * 0.72;
+  const rot = -178 * abre;
+  const filas = receta ?? ["", "", "", "", ""];
+  return (
+    <div style={{ position: "relative", width: w * 2, height: h, perspective: w * 4 }}>
+      {/* página derecha (la receta) */}
+      <div style={{ position: "absolute", left: w, top: 0, width: w, height: h, background: "#FFFDF6", border: `${w * 0.018}px solid ${INK}`, borderRadius: `0 ${w * 0.04}px ${w * 0.04}px 0`, boxSizing: "border-box", boxShadow: `${w * 0.03}px ${w * 0.045}px 0 rgba(0,0,0,0.45)`, padding: `${h * 0.1}px ${w * 0.08}px`, opacity: abre > 0.02 ? 1 : 0 }}>
+        {filas.map((f, i) => {
+          const k = clamp01(lineas * filas.length - i);
+          return f ? (
+            <div key={i} style={{ fontFamily: MONO, fontWeight: 700, fontSize: w * 0.065, color: i === 0 ? CORAL : INK, lineHeight: 1.55, whiteSpace: "nowrap", opacity: k, clipPath: `inset(0 ${100 - k * 100}% 0 0)` }}>{f}</div>
+          ) : (
+            <div key={i} style={{ height: h * 0.07, width: `${[70, 88, 60, 80, 52][i % 5] * k}%`, background: "#D9CCB2", borderRadius: 6, marginBottom: h * 0.075 }} />
+          );
+        })}
+      </div>
+      {/* página izquierda (se ve al abrir) */}
+      <div style={{ position: "absolute", left: 0, top: 0, width: w, height: h, background: "#F6EEDC", border: `${w * 0.018}px solid ${INK}`, borderRadius: `${w * 0.04}px 0 0 ${w * 0.04}px`, boxSizing: "border-box", opacity: abre > 0.5 ? 1 : 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <div style={{ fontFamily: FT, fontWeight: 800, fontSize: w * 0.1, color: CORAL, textAlign: "center", lineHeight: 1.1 }}>{tildes(titulo)}</div>
+      </div>
+      {/* tapa */}
+      <div style={{ position: "absolute", left: w, top: 0, width: w, height: h, transformOrigin: "0% 50%", transform: `rotateY(${rot}deg)`, backfaceVisibility: "hidden", background: color, border: `${w * 0.018}px solid ${INK}`, borderRadius: `${w * 0.02}px ${w * 0.05}px ${w * 0.05}px ${w * 0.02}px`, boxSizing: "border-box", boxShadow: abre < 0.05 ? `${w * 0.03}px ${w * 0.045}px 0 rgba(0,0,0,0.45)` : "none", opacity: abre < 0.5 ? 1 : 0 }}>
+        <div style={{ position: "absolute", left: w * 0.06, top: 0, bottom: 0, width: w * 0.05, background: INK, opacity: 0.25 }} />
+        <div style={{ position: "absolute", left: 0, right: 0, top: h * 0.14, textAlign: "center", fontFamily: FT, fontWeight: 800, fontSize: w * 0.1, color: INK }}>{tildes(titulo)}</div>
+        {cara && (
+          <svg viewBox="0 0 100 60" style={{ position: "absolute", left: w * 0.2, top: h * 0.42, width: w * 0.6, overflow: "visible" }}>
+            <Ojos cx={50} cy={22} sep={14} r={8} t={t} fase={0.6} />
+            <Boca cx={50} cy={44} w={14} tipo="sonrisa" />
+          </svg>
+        )}
+      </div>
+    </div>
+  );
+};
+
+/** Cajón de la encimera: el frontal baja y asoma lo de dentro (`abre` 0..1). `children` = lo que sale del cajón. */
+export const Cajon: React.FC<{ w: number; abre: number; etiqueta?: string; children?: React.ReactNode }> = ({ w, abre, etiqueta, children }) => {
+  const h = w * 0.36;
+  const sale = abre * h * 0.9;
+  return (
+    <div style={{ position: "relative", width: w, height: h + sale }}>
+      {/* caja interior */}
+      <div style={{ position: "absolute", left: w * 0.04, top: 0, width: w * 0.92, height: sale + h * 0.2, background: "#3A2C22", border: `${w * 0.012}px solid ${INK}`, boxSizing: "border-box", borderRadius: w * 0.02 }} />
+      <div style={{ position: "absolute", left: w * 0.5, top: sale * 0.5, width: 0, height: 0 }}>{children}</div>
+      {/* frontal */}
+      <div style={{ position: "absolute", left: 0, top: sale, width: w, height: h, background: CORAL2, border: `${w * 0.014}px solid ${INK}`, borderRadius: w * 0.03, boxSizing: "border-box", boxShadow: `${w * 0.015}px ${w * 0.025}px 0 rgba(0,0,0,0.45)`, display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column", gap: h * 0.08 }}>
+        <div style={{ width: w * 0.3, height: h * 0.16, borderRadius: 99, background: INK }} />
+        {etiqueta && <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: h * 0.16, color: INK }}>{etiqueta}</div>}
+      </div>
+    </div>
+  );
+};
+
+/** Gafas de seguridad con ojos detrás de los cristales (miran y parpadean). */
+export const Gafas: React.FC<{ s: number; t: number; mira?: { x: number; y: number }; susto?: number }> = ({ s, t, mira = { x: 0, y: 0 }, susto = 0 }) => (
+  <Lienzo s={s} vb="0 0 100 56">
+    <path d="M2 24 Q0 30 4 34 M98 24 Q100 30 96 34" stroke={INK} strokeWidth={6} strokeLinecap="round" fill="none" />
+    <path d="M8 14 Q50 2 92 14 Q98 30 90 44 Q72 54 56 44 Q50 40 44 44 Q28 54 10 44 Q2 30 8 14 Z" fill={CORAL} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <path d="M15 19 Q30 14 44 19 Q46 32 40 38 Q28 44 18 38 Q12 30 15 19 Z" fill="#CFE8F2" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+    <path d="M85 19 Q70 14 56 19 Q54 32 60 38 Q72 44 82 38 Q88 30 85 19 Z" fill="#CFE8F2" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+    <Ojos cx={50} cy={29} sep={20.5} r={6.2} t={t} fase={0.15} mira={mira} susto={susto} />
+    <path d="M19 22 L26 20 M60 22 L67 20" stroke="#FFFFFF" strokeWidth={3} strokeLinecap="round" opacity={0.9} />
+    {[20, 36, 64, 80].map((x) => <circle key={x} cx={x} cy={10.5} r={1.8} fill={INK} opacity={0.5} />)}
+  </Lienzo>
+);
+
+/** Chorizo con cara pícara (el que se mete en todos los platos). */
+export const Chorizo: React.FC<{ s: number; t: number; rot?: number }> = ({ s, t, rot = 0 }) => (
+  <Lienzo s={s} vb="0 0 100 60">
+    <g transform={`rotate(${rot} 50 30)`}>
+      <path d="M6 30 Q4 28 2 24 M94 30 Q96 28 98 24" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+      <rect x={6} y={10} width={88} height={40} rx={20} fill="#B8433A" stroke={INK} strokeWidth={TR} />
+      {[[24, 18], [70, 40], [82, 22], [18, 38], [56, 16]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={3.4} ry={2.4} fill="#F3D3C2" opacity={0.85} />)}
+      <path d="M16 18 Q30 13 44 15" stroke="#FFFFFF" strokeWidth={3} strokeLinecap="round" fill="none" opacity={0.5} />
+      <Ojos cx={50} cy={27} sep={10} r={5.2} t={t} fase={0.8} mira={{ x: 0.7, y: -0.3 }} />
+      <path d="M42 38 Q52 46 60 36" fill={INK} stroke={INK} strokeWidth={2.4} strokeLinejoin="round" />
+      <path d="M38 19 L46 21 M56 21 L63 18" stroke={INK} strokeWidth={2.6} strokeLinecap="round" />
+    </g>
+  </Lienzo>
+);
+
+/** Plato visto desde arriba con su comida (`color`) y su nombre debajo. */
+export const Plato: React.FC<{ s: number; comida?: string; nombre?: string; children?: React.ReactNode }> = ({ s, comida = "#F4C152", nombre, children }) => (
+  <div style={{ position: "relative", width: s, height: s * (nombre ? 1.22 : 1) }}>
+    <Lienzo s={s} style={{ position: "absolute" }}>
+      <circle cx={50} cy={50} r={46} fill="#FFFFFF" stroke={INK} strokeWidth={TR} />
+      <circle cx={50} cy={50} r={33} fill="none" stroke="#D9D2C4" strokeWidth={3} />
+      <path d="M32 54 C30 38 46 30 58 34 C72 38 72 56 62 62 C52 70 34 66 32 54 Z" fill={comida} stroke={INK} strokeWidth={3} />
+    </Lienzo>
+    <div style={{ position: "absolute", left: s * 0.5, top: s * 0.5, width: 0, height: 0 }}>{children}</div>
+    {nombre && <div style={{ position: "absolute", left: 0, right: 0, top: s * 1.02, textAlign: "center", fontFamily: FT, fontWeight: 800, fontSize: s * 0.14, color: C.texto }}>{tildes(nombre)}</div>}
+  </div>
+);
+
+/** Pase VIP colgado de su cinta, con estrella que guiña. `vuelo` 0..1 lo balancea. */
+export const PaseVip: React.FC<{ s: number; t: number }> = ({ s, t }) => {
+  const guino = parpadeo(t, 0.4);
+  return (
+    <Lienzo s={s} vb="0 0 80 110">
+      <path d="M22 0 L36 40 M58 0 L44 40" stroke={CORAL} strokeWidth={7} />
+      <path d="M22 0 L36 40 M58 0 L44 40" stroke={INK} strokeWidth={1.6} opacity={0.4} />
+      <rect x={30} y={36} width={20} height={10} rx={2} fill="#9AA3B2" stroke={INK} strokeWidth={2.6} />
+      <rect x={6} y={44} width={68} height={62} rx={8} fill="#F4C152" stroke={INK} strokeWidth={TR} />
+      <rect x={6} y={44} width={68} height={16} rx={8} fill={INK} />
+      <text x={40} y={56.5} textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight={800} fontSize={10} fill="#F4C152" letterSpacing={1}>ACCESO</text>
+      <text x={40} y={98} textAnchor="middle" fontFamily='"Owners Wide", sans-serif' fontWeight={800} fontSize={17} fill={INK}>VIP</text>
+      <path d="M40 64 L43.5 71 L51 72 L45.5 77 L47 84.5 L40 80.5 L33 84.5 L34.5 77 L29 72 L36.5 71 Z" fill="#FFFFFF" stroke={INK} strokeWidth={2} strokeLinejoin="round" />
+      <ellipse cx={37.5} cy={74.5} rx={1.3} ry={1.6 * Math.max(0.1, guino)} fill={INK} />
+      <path d="M41 74.5 Q42.5 73 44 74.5" stroke={INK} strokeWidth={1.4} fill="none" strokeLinecap="round" />
+    </Lienzo>
+  );
+};
+
+/** Portátil: `children` se pinta en la pantalla (coordenadas en px, 0..ancho de pantalla). */
+export const Portatil: React.FC<{ w: number; children?: React.ReactNode; pantalla?: string }> = ({ w, children, pantalla = "#141821" }) => {
+  const sw = w * 0.8;
+  const sh = sw * 0.62;
+  return (
+    <div style={{ position: "relative", width: w, height: sh + w * 0.1 }}>
+      <div style={{ position: "absolute", left: (w - sw) / 2 - w * 0.03, top: 0, width: sw + w * 0.06, height: sh + w * 0.05, background: "#2A3140", border: `${w * 0.012}px solid ${INK}`, borderRadius: w * 0.03, boxSizing: "border-box", boxShadow: `${w * 0.015}px ${w * 0.025}px 0 rgba(0,0,0,0.45)` }} />
+      <div style={{ position: "absolute", left: (w - sw) / 2, top: w * 0.025, width: sw, height: sh, background: pantalla, borderRadius: w * 0.012, overflow: "hidden" }}>{children}</div>
+      <div style={{ position: "absolute", left: 0, top: sh + w * 0.045, width: w, height: w * 0.055, background: "#C9CED8", border: `${w * 0.012}px solid ${INK}`, borderRadius: `${w * 0.008}px ${w * 0.008}px ${w * 0.03}px ${w * 0.03}px`, boxSizing: "border-box" }} />
+      <div style={{ position: "absolute", left: w * 0.42, top: sh + w * 0.045, width: w * 0.16, height: w * 0.018, background: "#8C93A3", borderRadius: `0 0 ${w * 0.01}px ${w * 0.01}px` }} />
+    </div>
+  );
+};
+
+/** Comanda de cocina: papel con borde dentado, chincheta y líneas de texto (`n` = caracteres escritos, si se teclea). */
+export const Comanda: React.FC<{ w: number; lineas: string[]; n?: number; titulo?: string }> = ({ w, lineas, n = Infinity, titulo = "COMANDA" }) => {
+  let quedan = n;
+  return (
+    <div style={{ position: "relative", width: w, filter: `drop-shadow(${w * 0.02}px ${w * 0.035}px 0 rgba(0,0,0,0.45))` }}>
+      <div style={{ background: "#FFFDF6", border: `${w * 0.012}px solid ${INK}`, borderBottom: "none", borderRadius: `${w * 0.03}px ${w * 0.03}px 0 0`, padding: `${w * 0.08}px ${w * 0.07}px ${w * 0.05}px`, boxSizing: "border-box" }}>
+        <div style={{ fontFamily: MONO, fontWeight: 800, fontSize: w * 0.075, color: CORAL, letterSpacing: 2, borderBottom: `${w * 0.008}px dashed #B9AE98`, paddingBottom: w * 0.03, marginBottom: w * 0.03 }}>{titulo}</div>
+        {lineas.map((l, i) => {
+          const vis = l.slice(0, Math.max(0, quedan));
+          quedan -= l.length;
+          return <div key={i} style={{ fontFamily: MONO, fontWeight: 700, fontSize: w * 0.085, color: INK, lineHeight: 1.4, whiteSpace: "nowrap", minHeight: w * 0.12 }}>{vis}</div>;
+        })}
+      </div>
+      <svg width={w} height={w * 0.06} viewBox="0 0 100 6" preserveAspectRatio="none" style={{ display: "block", marginTop: -1 }}>
+        <path d={`M0 0 ${Array.from({ length: 10 }).map((_, i) => `L${i * 10 + 5} 6 L${i * 10 + 10} 0`).join(" ")}`} fill="#FFFDF6" stroke={INK} strokeWidth={1.2} vectorEffect="non-scaling-stroke" />
+      </svg>
+      <div style={{ position: "absolute", left: w * 0.5 - w * 0.05, top: -w * 0.05, width: w * 0.1, height: w * 0.1, borderRadius: "50%", background: CORAL, border: `${w * 0.012}px solid ${INK}` }} />
+    </div>
+  );
+};

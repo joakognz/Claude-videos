@@ -1,0 +1,16 @@
+Ya hay más de un millón de skills publicadas. Y tarde o temprano vas a instalar una 👀
+
+Episodio 15 de 50 del Máster de Claude Code. Arranca el módulo de ciberseguridad.
+
+Una skill es una carpeta que le enseña a Claude un oficio nuevo. Te lo explico en la cocina de un restaurante: Claude es el cocinero y las skills, los recetarios. Y luego nos ponemos las gafas de seguridad 🥽
+
+Tres cosas que casi nadie mira:
+1. La descripción decide cuándo se abre.
+2. Sus programas se ejecutan en tu ordenador.
+3. Puede traer herramientas ya aprobadas. Un pase VIP.
+
+Instalar una skill es instalar un programa.
+
+¿Quieres los esquemas de este episodio? Comenta AUDITORIA. Todo está en el link de mi bio.
+
+#claudecode #inteligenciaartificial #ciberseguridad #automatizacion #pymes #skills
