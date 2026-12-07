@@ -110,6 +110,8 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
 - **Iconos de la serie: los nuevos, con cara y personalidad** (`src/master/componentes/Iconos.tsx`, y en PNG en
   `public/iconos/`, ver `_LEEME_ICONOS.md` y `_muestrario.png`). Los antiguos están retirados en `public/iconos/_antiguos/`:
   al usuario no le gustaban. No los uses en episodios nuevos.
+  **Si falta un icono, lo dibujas tú, con personalidad y su toque propio** (pegatina, cara y expresión cuando encaje,
+  un gesto ligado a lo que dice la voz y movimiento al nombrarse), y lo añades a la biblioteca. Nunca iconos planos genéricos.
 - Sonidos de su librería (repo privado `joakognz/sonidos-videos`, clonar en `/home/user/sonidos-videos`): JSON
   `"sonidos": "libreria"`, `lib()` en `src/master/sfx.ts`, y `node scripts/cues.mjs episodios/ep-NN.json` antes del render.
 

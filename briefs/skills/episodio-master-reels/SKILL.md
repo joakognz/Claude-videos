@@ -31,6 +31,16 @@ lenguaje (movimiento, letra, iconos, sonido, cámara), nunca las escenas: cada e
 - En CADA entrega muestra siempre una tabla con DOS columnas claras: lo que el episodio NECESITA y lo que el usuario YA TIENE (estado TIENES / FALTA), tanto para logos como para otras imágenes (capturas, fotos de ejemplo, iconos). Nunca la omitas, aunque esté todo completo.
 - Si falta algo, pídeselo y espera antes de dar el prompt como final.
 
+### C. Iconos: si falta uno, lo dibujas tú, y con personalidad
+- Los logos de marca nunca se dibujan (regla B). Los **iconos** (candado, llave, tienda, nube, documento, reloj…) sí: si el episodio necesita uno que no está en la biblioteca, **lo generas tú**, no lo pides ni lo dejas fuera.
+- Cada icono nuevo tiene que tener **personalidad y su toque propio**, nunca un icono plano genérico de los de siempre:
+  - estilo pegatina de la serie: trazo de tinta grueso, colores planos crema y coral, sombra dura desplazada;
+  - cuando encaje, **cara con ojos que parpadean y miran**, y una expresión que cuente algo (susto, sonrisa, mueca, sorpresa);
+  - un **gesto o detalle con gracia** que lo haga reconocible y lo conecte con lo que dice la voz (la llave que sonríe y se asusta al acercarse a GitHub, el bicho que se esconde detrás de un documento, el escudo que se asoma);
+  - y que **se mueva**: que reaccione al momento en que se nombra (se abre, se cierra, gira, salta, tiembla).
+- Se dibuja en `src/master/componentes/Iconos.tsx` (repositorio `joakognz/Claude-videos`), se añade a `src/master/IconoSuelto.tsx` y se exporta a PNG con `node scripts/iconos_png.mjs <nombre>`, para que quede en la biblioteca de la serie y ninguna sesión lo tenga que volver a hacer. Súbelo a la rama principal.
+- En la tabla de imágenes y logos, los iconos que vas a dibujar tú van como «LO DIBUJO YO», no como «FALTA».
+
 ### D. /graphify para ahorrar tokens
 - `/graphify` es una skill/herramienta externa (se instala con `pip install graphifyy && graphify install`) que construye un mapa de conocimiento de una carpeta (`graphify-out/GRAPH_REPORT.md` y `graph.json`) para consultarla sin releer todos los archivos.
 - En cada conversación sobre esta serie, si `/graphify` está disponible, úsala sobre la carpeta del proyecto: si ya existe `graphify-out/`, lee antes `GRAPH_REPORT.md` y actualízala con `/graphify . --update` cuando hayan cambiado archivos; si no existe, créala.
@@ -86,7 +96,7 @@ CONFIG
 
 ASSETS (usa SOLO estos archivos; NUNCA redibujes ni inventes un logo de marca; si falta uno, pregúntame)
 Logos: [lista con nombres logo_xxx]
-Iconos de la serie (estilo pegatina con cara; los que no existan se dibujan en ese estilo): [lista]
+Iconos de la serie (biblioteca de iconos pegatina con cara): [lista]. Los que no existan los dibujas tú, con personalidad y un toque propio: estilo pegatina, cara y expresión cuando encaje, un gesto con gracia ligado a lo que dice la voz, y que se mueva al nombrarse. Nunca iconos planos genéricos.
 Tomas (referencia para animar): toma_01…toma_[NN]
 Audio: voz_ep[N].mp3, ts_ep[N].json (timestamps por palabra), musica.mp3 (opcional).
 
@@ -229,7 +239,9 @@ pero con este vocabulario de movimiento, letra, iconos, sonido y cámara.
 - Hay casi 40 hechos (escudo, candado, llave, archivo .env, ficha de cliente, nube de copias, interruptores, web,
   móvil, programa, engranajes, tienda, carpeta, esquema, guía de texto, guía visual, práctica, paso a paso, check,
   cruz, chispa, corona, medidor, varita, dedo…). Muestrario en `public/iconos/_muestrario.png`.
-- Si falta uno, se **dibuja en ese mismo estilo** en `Iconos.tsx`, se añade a `IconoSuelto.tsx` y se exporta con
+- **Si falta uno, lo dibujas tú, con personalidad y su toque propio** (ver la regla C): estilo pegatina, cara y
+  expresión cuando encaje, un gesto con gracia ligado a lo que dice la voz y movimiento cuando se nombra. Nunca un
+  icono plano genérico. Se dibuja en `Iconos.tsx`, se añade a `IconoSuelto.tsx` y se exporta con
   `node scripts/iconos_png.mjs <nombre>`. Los iconos antiguos (planos) están retirados: no se usan.
 - Los logos de marca siguen siendo solo los del usuario (`public/logos/`), nunca redibujados.
 
