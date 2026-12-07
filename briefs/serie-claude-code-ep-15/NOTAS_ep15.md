@@ -1,6 +1,9 @@
 # EP15 · Skills 1/3 · Qué son
 
-**Estado:** por hacer. **Duración objetivo:** unos 2:20. **Formato:** explicación con una sola metáfora que lo sostiene
+**Estado:** guion hecho (`1_guion_y_voz/voz_ep15.txt`, 485 palabras, unos 2:45), pendiente de que el usuario lo revise.
+Datos comprobados el 7 dic 2026 en agentskills.io, platform.claude.com (Agent Skills), code.claude.com (skills y
+features-overview) y el anuncio de Anthropic del 22 oct 2026 (más de 70 plataformas). Claude Code no trae las skills de
+Word, Excel, PowerPoint y PDF (son de la app de Claude): no decirlo en el vídeo. **Duración objetivo:** unos 2:20. **Formato:** explicación con una sola metáfora que lo sostiene
 todo, sin pasos numerados (los pasos se guardan para el EP16).
 
 ## Gancho

@@ -1,0 +1,29 @@
+Episodio quince de cincuenta. Máster de Claude Code.
+
+Claude puede aprender un oficio nuevo en un minuto. Sin programar. Solo con una carpeta. Eso es una skill.
+
+Una skill es una carpeta con un archivo que se llama SKILL punto M D. Arriba lleva un nombre y una descripción que dice qué hace y cuándo usarla. Debajo, las instrucciones: cómo se hace esa tarea, paso a paso. Y si hace falta, la carpeta guarda más cosas: plantillas, ejemplos y hasta pequeños programas que Claude puede ejecutar.
+
+Para entender cómo la usa, entra en la cocina de un restaurante. Claude es el cocinero. Y las skills, los recetarios de la estantería.
+
+Nivel uno. Al empezar, el cocinero solo lee los lomos: el nombre y la descripción de cada recetario. Ocupa tan poco que puede tener muchos a mano sin que le pese.
+
+Nivel dos. Entra un pedido. Si encaja con la descripción de un recetario, lo abre y lee la receta entera. Solo ese.
+
+Nivel tres. Si la receta dice «usa la plantilla de emplatado», va al cajón y la saca. Los archivos extra solo se leen cuando hacen falta. Y si es un programa, lo ejecuta y solo le llega el resultado.
+
+Por eso no se le llena la cabeza. Y por eso la descripción es lo más importante: si es vaga, Claude no sabrá cuándo abrir ese recetario. Aunque también puedes pedírsela tú, escribiendo una barra y su nombre.
+
+¿Y en qué se diferencia de lo que ya conoces? El CLAUDE punto M D son las normas colgadas en la pared de la cocina: se leen siempre, en cada sesión. La skill es una receta: se abre solo cuando toca. Y M C P es el proveedor: conecta a Claude con herramientas de fuera, como tu correo o tu base de datos. M C P trae el género. La skill le enseña a cocinarlo.
+
+En Claude Code, tus skills van en una carpeta skills: dentro del proyecto, o en tu carpeta personal para usarlas en todos.
+
+Y lo mejor: no son solo de Claude. Anthropic las lanzó en octubre de dos mil veinticinco y en diciembre las publicó como estándar abierto. Hoy las admiten más de setenta plataformas, entre ellas ChatGPT, Cursor, GitHub Copilot y Visual Studio Code. Escribes la receta una vez y vale en otras cocinas.
+
+Pero ojo: una skill puede llevar programas que se ejecutan en tu ordenador. Instalar una es como instalar un programa. Solo de fuentes de confianza.
+
+En resumen: Claude lee los títulos, abre la receta que toca y saca del cajón solo lo que necesita.
+
+¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.
+
+En el siguiente episodio, creamos una skill desde cero para tu negocio. Sígueme para no perdértelo.
