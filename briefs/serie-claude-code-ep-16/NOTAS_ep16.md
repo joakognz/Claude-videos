@@ -97,3 +97,12 @@ Antes de grabar, repasar los plazos de datos: pueden cambiar.
 - Iconos nuevos con cara: Reloj, PostIt, Presupuesto, Cena, Casco, Nube, Tijeras (Iconos.tsx e IconoSuelto.tsx;
   falta exportar los PNG con `node scripts/iconos_png.mjs reloj post-it presupuesto cena casco nube tijeras`).
 - Scripts nuevos: `vista_previa.mjs` (tramo a media resolución) y `render-trozos.mjs` (render final por trozos).
+
+## Render y QA (8 dic 2026)
+- Render por trozos (`scripts/render-trozos.mjs`, máquina de 2 núcleos): 1080x1920 a 50 fps, motion blur 10 muestras.
+- Parte 1: `entregas/serie-claude-code-ep-16-p1.mp4`, 172,24 s. QA: -14,0 LUFS, pico -1,5 dBTP, hueco máx. 1,50 s,
+  90 bloques de subtítulos (máx. 2 líneas). Un punto rojo sin efecto: «un» se resalta 0,02 s tarde.
+- Parte 2: `entregas/serie-claude-code-ep-16-p2.mp4`, 176,16 s. QA: -13,9 LUFS, pico -1,6 dBTP, hueco máx. 0,67 s,
+  89 bloques. Dos puntos rojos sin efecto: «la» y «tu» se resaltan 0,02 s tarde.
+- Revisado un fotograma cada 2,5 s en las dos partes.
+- Captions: `7_publicacion/caption_ep16_p1.txt` y `_p2.txt`.

@@ -38,7 +38,8 @@ Este archivo cuenta lo que vive en el repositorio.
 | 13 Cierre del módulo 1 y votación | — | `episodios/ep-13.json` · `entregas/serie-claude-code-ep-13.mp4` · `briefs/serie-claude-code-ep-13/` |
 | 14 Ganó Seguridad: así será el módulo 2 | — | `episodios/ep-14.json` · `entregas/serie-claude-code-ep-14.mp4` · `briefs/serie-claude-code-ep-14/` (50 fps) |
 | 15 Skills 1/3 · Qué son | — | `episodios/ep-15.json` · `entregas/serie-claude-code-ep-15.mp4` · `briefs/serie-claude-code-ep-15/` (50 fps, glow) |
-| 16–25 Módulo 2 · Ciberseguridad | — | plan en `briefs/serie-claude-code-modulo-2.md` · una carpeta por episodio en `briefs/` |
+| 16 Skills 2/3 · Cómo se crean (2 partes) | — | `episodios/ep-16-p1.json` y `ep-16-p2.json` (campo `parte`) · `entregas/serie-claude-code-ep-16-p1.mp4` y `-p2.mp4` · `briefs/serie-claude-code-ep-16/` |
+| 17–25 Módulo 2 · Ciberseguridad | — | plan en `briefs/serie-claude-code-modulo-2.md` · una carpeta por episodio en `briefs/` |
 
 Cada episodio se hizo en su propia rama: para leer uno, `git fetch origin <rama>` y
 `git show origin/<rama>:briefs/serie-claude-code-ep-NN/...`. Siguiente: módulo 2 · Ciberseguridad (ganó la votación del EP13). Va del EP14 al EP25; el plan y el
@@ -77,7 +78,10 @@ node scripts/render-lote.mjs episodios/ep-NN.json            # render final → 
 python scripts/qa_master.py episodios/ep-NN.json out/claude-code-ep-NN.mp4   # todo en verde
 cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
 ```
-- La máquina tiene 4 núcleos: no pongas `CONCURRENCIA` por encima de 4 (el valor por defecto ya va bien).
+- La máquina tiene 4 núcleos: no pongas `CONCURRENCIA` por encima de 4 (el valor por defecto ya va bien). Si la
+  sesión tiene menos núcleos o corta los procesos largos, renderiza por trozos: `node scripts/render-trozos.mjs
+  episodios/ep-NN.json` (luego `… unir`). Vista previa rápida de un tramo: `node scripts/vista_previa.mjs ep.json 0 22`.
+- Episodios en dos partes: `"parte": 1` o `2` en el JSON (salidas `ep-NN-p1`, `cues_epNN_p1.json`…).
 - La voz no se sube a ningún servicio: los tiempos por palabra salen del reconocedor local.
 - Revisa siempre con fotogramas sueltos antes del render y un fotograma cada 2,5 s después.
 - Ficha del episodio en `briefs/serie-claude-code-ep-NN/` (voz, prompt maestro, tomas, logos, caption, NOTAS).
