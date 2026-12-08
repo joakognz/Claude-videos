@@ -12,7 +12,7 @@ Y ahora, casco de seguridad.
 
 Una. En la skill no se guardan contraseñas ni datos de clientes. Una carpeta de proyecto se puede acabar compartiendo.
 
-Dos. Los datos que pegas en cada encargo salen de tu ordenador hacia Anthropic. En planes personales, Free, Pro o Max, si tienes activado ayudar a mejorar los modelos, se pueden usar para entrenar y se guardan cinco años. Si lo desactivas, treinta días. En planes de empresa, por defecto no se entrena con ellos. Excepción: lo que envíes como comentario con barra feedback se guarda cinco años. Mi consejo: pega solo lo necesario. Para presupuestar un baño no hace falta el D N I.
+Dos. Los datos que pegas en cada encargo salen de tu ordenador hacia Anthropic. En planes personales, Free, Pro, Max o Ultra, si tienes activado ayudar a mejorar los modelos, se pueden usar para entrenar y se guardan cinco años. Si lo desactivas, treinta días. En planes de empresa o por A P I, por defecto no se entrena con ellos. Excepción: lo que envíes como comentario con barra feedback se guarda cinco años. Mi consejo: pega solo lo necesario. Para presupuestar un baño no hace falta el D N I.
 
 Tres. Mira si la cabecera pone "allowed tools". Esas herramientas se usan sin pedirte permiso, en principio hasta tu siguiente mensaje. Excepciones: tus reglas de bloquear o preguntar siguen mandando, y tu empresa puede anularlo. Las que no estén en la lista siguen tus permisos de siempre. Para un presupuesto, no la pongas.
 
