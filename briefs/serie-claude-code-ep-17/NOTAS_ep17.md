@@ -81,3 +81,7 @@ es alto (art. 33 y 34 RGPD).
 - La voz abre con el gancho y después dice «Episodio diecisiete de cincuenta. Máster de Claude Code.».
 - Cuando la voz dice el episodio, sale la cuadrícula de 50 casillas (`Rejilla`) con las 17 primeras en naranja, como
   en los episodios antiguos.
+
+## Guion v2 · 8 dic 2026 (`voz_ep17_v2.txt`)
+Sin nicho fijo: se habla al espectador y se mezclan ejemplos de varios negocios (decisión del usuario). Mismos datos
+verificados que la v1. La v1 queda guardada.

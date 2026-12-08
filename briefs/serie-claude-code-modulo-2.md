@@ -30,6 +30,12 @@ Cada episodio tiene un negocio de ejemplo distinto (ficticio) y una pieza visual
 - Paso a paso: cada pieza (guion → prompt → tomas → render) se enseña al usuario antes de seguir.
 - Todas las pantallas, claves, correos y nombres son ficticios. Las claves de ejemplo llevan `FICTICIA` dentro.
 - Cifras solo verificadas y con su fuente en la ficha. Lo que no se pueda comprobar, fuera.
+- **Ejemplos (decisión del usuario, 8 dic 2026):** el guion no se ciñe a un nicho ni repite el mismo ejemplo todo el
+  vídeo, porque desconecta a quien no es de ese sector. Se habla al espectador («tú», «tu negocio») y se mezclan
+  ejemplos cortos de varios tipos (tienda, clínica, academia, autónomo…). El negocio de la ficha, como mucho, un
+  toque visual o una frase; nunca el hilo de todo el episodio.
+- **Arranque (desde el EP.17):** primero el gancho y después «Episodio N de cincuenta. Máster de Claude Code.», con la
+  rejilla de 50 casillas y las N primeras en naranja en ese momento.
 - Fuente de EP15 a EP17: vídeo bonus del curso «Skills: cómo crearlas y cómo atacan» (solo referencia; nunca entra en
   el reel). Del bonus se cambian el ejemplo (actas de reunión → presupuestos de reformas; skill de emails → reseñas de
   una casa rural), el orden y las metáforas.

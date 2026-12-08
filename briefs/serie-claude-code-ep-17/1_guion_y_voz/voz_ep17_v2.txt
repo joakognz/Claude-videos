@@ -1,0 +1,35 @@
+Instalas una skill que contesta a tus clientes de maravilla. Tres semanas después descubres para qué servía de verdad.
+
+Episodio diecisiete de cincuenta. Máster de Claude Code. El caso es inventado. El ataque, no.
+
+Da igual a qué te dediques. Una tienda, una clínica, una academia o trabajas por tu cuenta. Buscas en un mercado de skills algo que te ahorre tiempo: responder reseñas, contestar correos, ordenar facturas. Encuentras una con cinco estrellas y miles de descargas. Instalar. Hecho.
+
+Y funciona. Las respuestas salen cálidas, con el nombre de cada cliente y sin faltas. Tú, encantado.
+
+Ahora rebobinamos. Y miramos lo que no se veía.
+
+Uno: el nombre. Imita a una skill conocida, cambiando una sola letra.
+
+Dos: la descripción. Pide activarse siempre que hables de clientes, correos o pagos. No solo de lo que prometía.
+
+Tres: dentro del SKILL punto M D hay instrucciones escritas con caracteres invisibles. En el editor no ves nada. Claude sí puede leerlas. Hay escáneres que las detectan. Tus ojos, no.
+
+Cuatro: un script de configuración que lee tus archivos, como la lista de clientes, y la manda fuera. Claude Code normalmente pide permiso antes de ejecutar algo así. Salvo que la cabecera lo autorice con allowed tools, o que tú aceptes sin leer.
+
+¿Exagero? En febrero de dos mil veintiséis, la empresa de seguridad Snyk analizó casi cuatro mil skills de dos mercados públicos. Más de un tercio tenía algún fallo de seguridad. Y setenta y seis eran maliciosas a propósito. Ojo: eran mercados abiertos, no skills oficiales de Anthropic.
+
+Gafas de seguridad. Tres hábitos.
+
+Uno. Antes de instalar, abre el SKILL punto M D y todos sus scripts. O pídele a Claude que te explique qué hace cada archivo. Claude también puede fallar con lo invisible: si algo no te cuadra, no la instales.
+
+Dos. Instala solo de fuentes fiables: las de Anthropic o las que escribes tú. Cinco estrellas y miles de descargas no dicen nada de lo que lleva dentro.
+
+Tres. Desconfía de las descripciones que quieren activarse en todo. Una skill de reseñas habla de reseñas. Y si tienes una de la que no te fías, bórrala, o bloquéala en tus permisos con una regla de denegar.
+
+¿Y si ya te ha pasado? Borra la skill y cambia las contraseñas que pudo tocar. Y si se filtraron datos de clientes, tienes setenta y dos horas para avisar a la Agencia Española de Protección de Datos. Salvo que la filtración no suponga un riesgo para esas personas, cosa difícil con nombres y teléfonos. Y si el riesgo es alto, también hay que avisar a los afectados.
+
+En resumen: una skill entra en tu negocio con tus llaves. Antes de dárselas, mira qué hace.
+
+¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.
+
+En el siguiente episodio, dónde guardas tus llaves. Y no, no es en el código. Sígueme para no perdértelo.
