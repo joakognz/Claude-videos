@@ -1,6 +1,6 @@
 # EP18 · Tus llaves
 
-**Estado:** por hacer · necesita tomas. **Duración objetivo:** unos 2:20.
+**Estado:** guion v1 escrito, pendiente de revisión · necesita tomas. **Duración objetivo:** unos 2:20.
 **Formato:** metáfora corta (los primeros 20 s) + demo con cuatro pasos.
 
 ## Gancho
@@ -66,3 +66,11 @@ esto me lo aplico yo el primero».
 
 ## Avance
 «En el siguiente episodio, qué dejas hacer a Claude sin preguntarte.»
+
+## Guion v1 · 8 dic 2026 (`1_guion_y_voz/voz_ep18.txt`, 495 palabras, unos 2:50, una parte)
+Comprobado hoy: `Read(./.env)` en deny y `.claudeignore` sin efecto; la regla frena herramientas de archivos y cat/head
+…, no scripts que abran el archivo (code.claude.com/docs/en/permissions). `.gitignore` no afecta a archivos ya
+seguidos → `git rm --cached` (git-scm.com/docs/gitignore). GitHub bloquea por defecto claves de Anthropic al subir
+(changelog 13 oct 2026); push protection de usuario activa por defecto en repos públicos y se puede saltar
+(docs.github.com). Anthropic desactiva claves halladas en repos públicos y avisa por correo; se borran en
+platform.claude.com/settings/keys (support.claude.com/9767949). El repositorio de la serie es público (comprobado).

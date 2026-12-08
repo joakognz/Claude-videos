@@ -1,0 +1,29 @@
+Episodio dieciocho de cincuenta. Máster de Claude Code.
+
+¿Dejarías la llave de tu negocio debajo del felpudo? Eso es lo que haces cuando pegas una clave dentro del código.
+
+Ejemplo inventado: Pisos Brisa, una inmobiliaria. Su app escribe los anuncios con la A P I de Claude y manda las visitas por Gmail. Las dos claves, pegadas en un archivo de configuración. Y el proyecto, subido a GitHub.
+
+¿Qué es una llave aquí? Una clave de A P I, una contraseña o un token. Quien la tiene entra como si fueras tú. Y gasta a tu nombre.
+
+Paso uno. El punto env. Saca las claves del código y llévalas a un archivo aparte que se llama punto env. El código solo dice el nombre de la llave, nunca el valor.
+
+Paso dos. El punto gitignore. Escribe punto env dentro, y ese archivo no se subirá. Excepción importante: si ya lo habías subido antes, el gitignore no lo saca. Primero hay que dejar de seguirlo con git rm guion guion cached. Y aun así, sigue en el historial: salta al paso cuatro.
+
+Paso tres. El punto env punto example. Una copia con los nombres de las llaves y sin los valores. Esa sí se sube, para que quien instale el proyecto sepa qué le falta.
+
+Paso cuatro. Si se escapa, no basta con borrarla del código. Queda en el historial. Se revoca: en la consola de Claude, en la página de claves, la borras y creas otra. Y la cambias donde la usabas.
+
+Buena noticia, con letra pequeña. GitHub ya bloquea por defecto las claves de Anthropic cuando intentas subirlas. Y si una aparece en un repositorio público, Anthropic la desactiva y te avisa por correo. Pero eso cubre formatos conocidos y repositorios públicos. La clave de Gmail o una contraseña normal pueden pasar. Y el bloqueo se puede saltar con un clic. No lo uses de red: úsalo de casco.
+
+Extra con Claude Code. Que Claude tampoco lea tu punto env. En tus permisos, añade una regla de denegar: Read, y entre paréntesis, punto barra punto env. Mito desmontado: un archivo punto claudeignore no sirve para nada. Lo que vale son las reglas de denegar.
+
+Y su excepción: esa regla frena las herramientas de archivos de Claude y comandos como cat. Pero un script que abra el archivo por su cuenta todavía podría leerlo. Para cerrar eso del todo está el modo sandbox, que veremos con los permisos.
+
+Mi repositorio de esta serie es público. Así que esto me lo aplico yo el primero.
+
+En resumen: llaves fuera del código, punto env fuera de GitHub, y si se escapa, se revoca. Borrar no basta.
+
+¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.
+
+En el siguiente episodio, qué dejas hacer a Claude sin preguntarte. Sígueme para no perdértelo.

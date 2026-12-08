@@ -1,6 +1,6 @@
 # EP17 · Skills 3/3 · Cómo atacan
 
-**Estado:** por hacer · cifras ya verificadas (abajo). **Duración objetivo:** unos 2:30.
+**Estado:** guion v1 escrito, pendiente de revisión · cifras ya verificadas (abajo). **Duración objetivo:** unos 2:30.
 **Formato:** historia con giro. Es una historia inventada, pero el ataque es real. Hay que decirlo así en la voz
 para no asustar ni engañar.
 
@@ -68,3 +68,11 @@ como diapositivas, y hay tres hábitos en lugar de una lista.
 
 ## Avance
 «En el siguiente episodio, dónde guardas tus llaves. Y no, no es en el código.»
+
+## Guion v1 · 8 dic 2026 (`1_guion_y_voz/voz_ep17.txt`, 494 palabras, unos 2:50, una parte)
+Comprobado hoy: Snyk ToxicSkills (5 feb 2026): 3.984 skills de ClawHub y skills.sh, 36,82 % con fallos, 76 maliciosas
+confirmadas; skills para OpenClaw, Claude Code y Cursor. Caracteres invisibles: embracethered.com (feb 2026) y CSA
+(mar 2026); hay escáneres que los detectan. Claude Code: reglas `Skill(nombre)` en deny, scripts y `allowed-tools`
+(code.claude.com/docs/en/skills). Fuentes fiables: platform.claude.com (Agent Skills, consideraciones de seguridad).
+AEPD: 72 h desde que se tiene constancia, salvo que sea improbable un riesgo; comunicar a los afectados si el riesgo
+es alto (art. 33 y 34 RGPD).
