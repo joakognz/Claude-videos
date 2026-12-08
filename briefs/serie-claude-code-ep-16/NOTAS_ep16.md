@@ -1,6 +1,6 @@
 # EP16 · Skills 2/3 · Cómo se crean
 
-**Estado:** guion v2 en dos partes (`1_guion_y_voz/voz_ep16_v2_parte1.txt` y `_parte2.txt`; la v1 queda guardada), pendiente de que el usuario lo revise · **necesita tomas**. **Duración objetivo:** unos 2:40 (si no cabe, 2 partes).
+**Estado:** dos partes montadas en Remotion (`episodios/ep-16-p1.json` y `ep-16-p2.json`, bloques `ep16a_*` y `ep16b_*` en `src/master/bloques/ep16/`). Voz: parte 1 «Manu Gordillo PVC» (2:51); parte 2 = toma «Manu Gordillo» (hasta «no la pongas») + toma PVC desde «Cuatro» (empalme a 121,7 s), 2:55.
 **Formato:** demo en pantalla con pasos numerados. Es el episodio más práctico de los tres de skills.
 
 ## Gancho
@@ -82,3 +82,18 @@ primera línea, recorte de la descripción, archivos de apoyo, `disable-model-in
 `allowed-tools` y sus excepciones, órdenes `!`), code.claude.com/docs/en/data-usage (entrenamiento y conservación) y
 platform.claude.com (Agent Skills: nombre y descripción obligatorios fuera de Claude Code).
 Antes de grabar, repasar los plazos de datos: pueden cambiar.
+
+## Montaje (8 dic 2026)
+- Guion: `1_guion_y_voz/voz_ep16_v2_parte1.txt` y `_parte2.txt` (ganchos nuevos). La v1 de una sola parte queda guardada.
+- Episodios en dos partes: campo `"parte"` en el JSON; salidas `ep-16-p1` / `ep-16-p2` (preparar, fotogramas, cues, render).
+- Parte 1 · gancho: estallido de notas de obra + EP.16 + PARTE 1 DE 2 → noche (reloj 22:00, pila ×37, «desde cero») →
+  cuatro notas, móvil, cena que se congela → se hace de día, Claude, SKILL.md que se escribe, presupuestos solos →
+  carpeta SKILL «ESO ES UNA SKILL». Bloques: negocio (plano del baño), carpeta (explorador, proyecto/usuario, nube,
+  quién manda), cabecera (tres guiones, mala/buena, recorte, obligatorio), instrucciones (orden fijo, pendiente,
+  importes, plantilla), prueba (Claude Code recreado, «puede», /nombre, disable-model-invocation, /reload-skills), CTA, avance.
+- Parte 2 · gancho: cintas «PRECAUCIÓN» → skill «inofensiva» → glitch y rayos X → terminal que ejecuta sola, «SIN
+  PERMISO» → dónde mirar → atajos → casco a cámara. Bloques: caminos, reglas (muro que no es muro), cambias, casco,
+  una…cinco, resumen, CTA (el de la parte 1, notas según la parte), avance EP.17.
+- Iconos nuevos con cara: Reloj, PostIt, Presupuesto, Cena, Casco, Nube, Tijeras (Iconos.tsx e IconoSuelto.tsx;
+  falta exportar los PNG con `node scripts/iconos_png.mjs reloj post-it presupuesto cena casco nube tijeras`).
+- Scripts nuevos: `vista_previa.mjs` (tramo a media resolución) y `render-trozos.mjs` (render final por trozos).

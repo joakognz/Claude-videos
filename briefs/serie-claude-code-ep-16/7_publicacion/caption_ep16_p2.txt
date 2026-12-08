@@ -1,0 +1,9 @@
+EP.16 · Parte 2 ⛑️ Crear una skill es fácil. Lo difícil es saber qué hace.
+
+Tres atajos para crearla, cinco reglas para que quede fina y cinco puntos de seguridad: nada de contraseñas dentro, qué pasa con los datos que pegas, allowed-tools, las órdenes con «!» y por qué la firma sigue siendo tuya.
+
+Reduce riesgos, no los borra.
+
+¿Quieres los esquemas? Comenta AUDITORIA y te respondo con el enlace. Siempre en el link de mi bio 🔗
+
+#claudecode #inteligenciaartificial #automatizacion #pymes #ciberseguridad #skills

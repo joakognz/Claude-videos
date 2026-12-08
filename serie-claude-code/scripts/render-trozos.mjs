@@ -44,7 +44,11 @@ if (a1 === "estado") {
   const faltan = trozos.filter((k) => !fs.existsSync(archivo(k)));
   if (faltan.length) { console.error(`Faltan trozos: ${faltan.map(([a]) => a).join(" ")}`); process.exit(1); }
   const audio = path.join(DIR, "audio.wav");
-  await renderMedia({ serveUrl, composition, inputProps: composition.props, codec: "wav", outputLocation: audio, overwrite: true, puppeteerInstance: browser, logLevel: "warn", concurrency });
+  // el audio no depende del motion blur: sin él, la pasada de audio es mucho más rápida
+  const sinBlur = { ...ep };
+  delete sinBlur.motion_blur;
+  const compAudio = await selectComposition({ serveUrl, id: ep.composicion ?? "Episodio", inputProps: sinBlur, puppeteerInstance: browser, logLevel: "warn" });
+  await renderMedia({ serveUrl, composition: compAudio, inputProps: compAudio.props, codec: "wav", outputLocation: audio, overwrite: true, puppeteerInstance: browser, logLevel: "warn", concurrency });
   const lista = path.join(DIR, "lista.txt");
   fs.writeFileSync(lista, trozos.map((k) => `file '${archivo(k)}'`).join("\n") + "\n");
   const salida = path.join(ROOT, "out", `${nombre}.mp4`);
