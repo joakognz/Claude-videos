@@ -33,7 +33,8 @@ carpeta, carpeta-abierta, charla, check, chispa, corona, cruz, dedo, engranajes,
 esquema, ficha-cliente, guia-texto, guia-visual, interruptores, lapiz, llave, medidor, movil, nube-copia, paso-a-paso,
 practica, precio,
 programa, skill, sobre, sorpresa, tienda, varita y web. Del EP.15: cocinero, lomo, recetario, recetario-abierto,
-cajon, gafas, chorizo, plato, pase-vip, portatil y comanda.
+cajon, gafas, chorizo, plato, pase-vip, portatil y comanda. Del EP.16: reloj (despertador que suena), post-it,
+presupuesto (se construye por bloques, importes «— €»), cena (se congela), casco (de obra, con linterna), nube y tijeras.
 
 Para añadir uno: dibújalo en `Iconos.tsx`, añádelo a la lista `ICONOS` de `src/master/IconoSuelto.tsx` y ejecuta
 `node scripts/iconos_png.mjs <nombre>` (rehace también el muestrario).
