@@ -1,6 +1,6 @@
 # EP16 · Skills 2/3 · Cómo se crean
 
-**Estado:** por hacer · **necesita tomas**. **Duración objetivo:** unos 2:40 (si no cabe, 2 partes).
+**Estado:** guion v1 escrito (`1_guion_y_voz/voz_ep16.txt`), pendiente de que el usuario lo revise · **necesita tomas**. **Duración objetivo:** unos 2:40 (si no cabe, 2 partes).
 **Formato:** demo en pantalla con pasos numerados. Es el episodio más práctico de los tres de skills.
 
 ## Gancho
@@ -67,3 +67,11 @@ ordenan de otra manera.
 
 ## Avance
 «En el siguiente episodio, la cara oscura: cómo te pueden atacar con una skill.»
+
+## Guion v1 · comprobado el 8 dic 2026
+- code.claude.com/docs/en/skills: rutas de proyecto y personal; ningún campo obligatorio; `name` = carpeta por defecto;
+  invocación sola o con `/nombre`; menos de 500 líneas; `allowed-tools` sin pedir permiso; compartir con git;
+  plugin `skill-creator@claude-plugins-official` (incluye pruebas).
+- platform.claude.com (best practices de Agent Skills): la descripción dice qué hace y cuándo usarla; plantillas y ejemplos.
+- El guion no usa «lo aprendemos juntos» (la skill de guiones lo prohíbe).
+- CTA: se mantiene el fijo («esquemas»); sigue pendiente ofrecer la plantilla de skill en su lugar.

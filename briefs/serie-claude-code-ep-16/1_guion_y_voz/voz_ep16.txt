@@ -1,0 +1,31 @@
+Episodio dieciséis de cincuenta. Máster de Claude Code.
+
+Sales de ver una obra con cuatro notas en el móvil. Y por la noche, otra vez a montar el mismo presupuesto desde cero. Hoy lo convertimos en una skill.
+
+Nuestro negocio de ejemplo es inventado: Reformas Altamira. Las notas dicen: baño de seis metros, fuera bañera, plato de ducha, azulejo hasta el techo y el cliente quiere mampara. Con eso queremos un presupuesto ordenado, siempre con la misma forma.
+
+Paso uno. La carpeta. Dentro de tu proyecto, en Visual Studio Code, crea una carpeta punto claude. Dentro, otra llamada skills. Y dentro, la tuya: presupuesto guion reforma. Ahí va un archivo: SKILL punto M D. Si la quieres en todos tus proyectos, va en la carpeta punto claude de tu usuario.
+
+Paso dos. La descripción. La línea que más manda. "Ayuda con presupuestos" es como decirle a un albañil "haz cosas". La buena dice qué hace y cuándo usarla: "Crea presupuestos de reforma. Úsala cuando pegue notas de una visita de obra o pida un presupuesto".
+
+Paso tres. Las instrucciones. Debajo escribes el orden fijo: datos del cliente, partidas, plazos, qué no incluye y condiciones. Y al lado, una plantilla con tu formato. Dos órdenes que yo no me saltaría: si falta un dato, márcalo como pendiente. Y los importes no te los inventes: los pongo yo.
+
+Paso cuatro. Pruébala. Pegas las notas, tal cual, con sus prisas. Si encajan con la descripción, Claude usa la skill sin que se la nombres. Y si no salta, escribe una barra y el nombre de la carpeta, y revisa la descripción. ¿Que ni aparece? Reinicia Claude Code.
+
+¿Te da pereza escribirla? Tienes tres caminos. A mano, como acabamos de ver. Pidiéndoselo a Claude: cuéntale cómo haces tus presupuestos y que te la redacte. O con skill creator, el complemento oficial de Anthropic, que además te ayuda a ponerla a prueba.
+
+Cinco reglas para que quede fina. Una tarea por skill. Descripción concreta. Menos de quinientas líneas. Un buen ejemplo dentro. Y lo que nunca cambia, en una plantilla.
+
+Hasta aquí, obra terminada. Ahora, casco de seguridad. Tres cosas.
+
+Una. En la skill no se guardan datos de clientes ni contraseñas. La skill explica cómo se hace; los datos llegan en cada encargo. Además, una carpeta de proyecto se puede acabar compartiendo.
+
+Dos. Mira la cabecera. Si pone allowed tools, esas herramientas se usan sin pedirte permiso. Para un presupuesto, no la pongas.
+
+Tres. Aunque te la escriba Claude, léela entera antes de usarla. Y cada presupuesto, revísalo antes de enviarlo. La firma es tuya.
+
+En resumen: una carpeta, una buena descripción, tus instrucciones y una prueba real.
+
+¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.
+
+En el siguiente episodio, la cara oscura: cómo te pueden atacar con una skill. Sígueme para no perdértelo.
