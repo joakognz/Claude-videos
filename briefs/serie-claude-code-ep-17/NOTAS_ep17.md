@@ -85,3 +85,11 @@ es alto (art. 33 y 34 RGPD).
 ## Guion v2 · 8 dic 2026 (`voz_ep17_v2.txt`)
 Sin nicho fijo: se habla al espectador y se mezclan ejemplos de varios negocios (decisión del usuario). Mismos datos
 verificados que la v1. La v1 queda guardada.
+
+## Voz y montaje · 9 dic 2026
+- Voz grabada con la **v1** (la de Lucía, gancho primero): `audio/raw/serie-claude-code/ep-17_toma1.mp3` +
+  `ep-17_toma2_final.mp3`, empalmadas en 154,70 s con 0,25 s de silencio y a 1,02× para no pasar de 3:00
+  → `ep-17_montaje.mp3` (177,6 s).
+- Bloques en `src/master/bloques/ep17/` (`Gancho17`, `Historia17`, `Defensa17`, `comun17` con `RejillaEpisodio` y
+  `FichaMercado`). CTA reutiliza `ep16a_cta` con los pósits «3 HÁBITOS · SEÑALES · SI YA PASÓ».
+- Iconos nuevos: casa-rural y lupa (PNG en `public/iconos/`).

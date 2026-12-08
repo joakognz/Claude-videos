@@ -83,3 +83,13 @@ platform.claude.com/settings/keys (support.claude.com/9767949). El repositorio d
 ## Guion v2 · 8 dic 2026 (`voz_ep18_v2.txt`)
 Sin nicho fijo: se habla al espectador y se mezclan ejemplos de varios negocios (decisión del usuario). Mismos datos
 verificados que la v1. La v1 queda guardada.
+
+## Voz y montaje · 9 dic 2026
+- Voz grabada con la **v2**: `audio/raw/serie-claude-code/ep-18.mp3` (+1 s de silencio → `ep-18_montaje.mp3`, 175,9 s).
+- Bloques en `src/master/bloques/ep18/`: `Gancho18` (felpudo → la llave vuela y se clava en `config.js` → ojos en
+  la oscuridad → rejilla con 18 naranjas) y `Cuerpo18` (llavero de web/reservas/bot; qué es una llave; paso 1 con
+  tijeras y caja fuerte; paso 2 con barrera, excepción `git rm --cached` e historial; paso 3 `.env.example`; paso 4
+  borrar ≠ revocar con la consola de claves recreada; letra pequeña de GitHub/Anthropic y «no es una red, es un
+  casco»; extra `Read(./.env)`, mito del `.claudeignore`, excepción del script y sandbox; repositorio público con
+  sus archivos; resumen y avance con semáforo). CTA reutiliza `ep16a_cta` con «.ENV · GITIGNORE · REVOCAR».
+- Iconos nuevos: felpudo, caja-fuerte y barrera (PNG en `public/iconos/`).
