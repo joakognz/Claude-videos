@@ -934,3 +934,90 @@ export const Tijeras: React.FC<{ s: number; t: number; corta?: number }> = ({ s,
     </Lienzo>
   );
 };
+
+// ── EP.17 y EP.18 ───────────────────────────────────────────────────────────────────────────────────────────────
+/** Casa rural de piedra con cara en la ventana grande. `cara`: sonrisa / o / mueca. `humo` 0..1 chimenea. */
+export const CasaRural: React.FC<{ s: number; t: number; cara?: "sonrisa" | "o" | "mueca" | "recta"; humo?: number }> = ({ s, t, cara = "sonrisa", humo = 1 }) => (
+  <Lienzo s={s} vb="0 0 100 100">
+    {[0, 1, 2].map((i) => (
+      <circle key={i} cx={74 + Math.sin(t * 2 + i) * 3} cy={14 - ((t * 9 + i * 7) % 20)} r={4 + i} fill="#D9D2C4" opacity={humo * (0.7 - ((t * 9 + i * 7) % 20) / 30)} />
+    ))}
+    <rect x={68} y={18} width={10} height={20} fill="#9A7A5A" stroke={INK} strokeWidth={3.5} />
+    <path d="M8 50 L50 16 L92 50 Z" fill={CORAL} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <rect x={16} y={48} width={68} height={44} fill="#E9DCC0" stroke={INK} strokeWidth={TR} />
+    {[[22, 56], [40, 62], [58, 54], [70, 66], [26, 74], [62, 80]].map(([x, y], i) => (
+      <rect key={i} x={x} y={y} width={10} height={6} rx={2} fill="#D2C2A0" stroke={INK} strokeWidth={1.6} />
+    ))}
+    <rect x={42} y={68} width={16} height={24} rx={3} fill="#9A6A42" stroke={INK} strokeWidth={3} />
+    <rect x={24} y={52} width={32} height={20} rx={4} fill={CREMA} stroke={INK} strokeWidth={3} />
+    <Ojos cx={40} cy={60} sep={7} r={3.2} t={t} fase={0.45} susto={cara === "o" ? 0.6 : 0} />
+    <Boca cx={40} cy={67} w={6} tipo={cara} />
+  </Lienzo>
+);
+
+/** Lupa con un ojo dentro que mira. `mira` dirección del ojo. */
+export const Lupa: React.FC<{ s: number; t: number; mira?: { x: number; y: number }; brillo?: number }> = ({ s, t, mira = { x: 0, y: 0 }, brillo = 0 }) => (
+  <Lienzo s={s} vb="0 0 100 100">
+    <path d="M62 62 L90 90" stroke={INK} strokeWidth={16} strokeLinecap="round" />
+    <path d="M62 62 L88 88" stroke={CORAL} strokeWidth={9} strokeLinecap="round" />
+    <circle cx={40} cy={40} r={30} fill={`rgba(191,227,255,${0.35 + 0.3 * brillo})`} stroke={INK} strokeWidth={TR} />
+    <circle cx={40} cy={40} r={30} fill="none" stroke="#FFFFFF" strokeWidth={3} strokeDasharray="20 200" strokeDashoffset={-12} opacity={0.8} />
+    <ellipse cx={40} cy={40} rx={14} ry={11 * (1 - 0.9 * parpadeo(t, 0.3))} fill="#FFFFFF" stroke={INK} strokeWidth={3} />
+    <circle cx={40 + mira.x * 6} cy={40 + mira.y * 4} r={5.5 * (1 - 0.9 * parpadeo(t, 0.3))} fill={INK} />
+  </Lienzo>
+);
+
+/** Felpudo «BIENVENIDO» que se levanta (`levanta` 0..1) y deja ver lo que hay debajo (children). Ojos en la esquina. */
+export const Felpudo: React.FC<{ w: number; t: number; levanta?: number; children?: React.ReactNode }> = ({ w, t, levanta = 0, children }) => {
+  const h = w * 0.55;
+  return (
+    <div style={{ position: "relative", width: w, height: h }}>
+      <div style={{ position: "absolute", left: 0, top: 0, width: w, height: h, display: "flex", alignItems: "center", justifyContent: "center" }}>{children}</div>
+      <div style={{ position: "absolute", left: 0, top: 0, width: w, height: h, transformOrigin: "50% 0%", transform: `perspective(${w * 2}px) rotateX(${-75 * levanta}deg) translateY(${-h * 0.15 * levanta}px)` }}>
+        <svg width={w} height={h} viewBox="0 0 200 110" style={{ overflow: "visible", filter: `drop-shadow(${w * 0.02}px ${w * 0.03}px 0 rgba(0,0,0,0.5))` }}>
+          <rect x={4} y={4} width={192} height={102} rx={14} fill="#B9864E" stroke={INK} strokeWidth={6} />
+          <rect x={14} y={14} width={172} height={82} rx={8} fill="none" stroke="#8C5E30" strokeWidth={5} strokeDasharray="10 6" />
+          {Array.from({ length: 20 }).map((_, i) => <path key={i} d={`M${10 + i * 9.5} 106 v6`} stroke="#8C5E30" strokeWidth={3} strokeLinecap="round" />)}
+          <text x={100} y={62} textAnchor="middle" fontFamily="Owners Wide, sans-serif" fontWeight={800} fontSize={24} fill={INK}>BIENVENIDO</text>
+          <Ojos cx={170} cy={28} sep={9} r={4} t={t} fase={0.8} susto={levanta} mira={{ x: -0.4, y: 0.5 }} />
+        </svg>
+      </div>
+    </div>
+  );
+};
+
+/** Caja fuerte con cara en la puerta. `abre` 0..1 la abre; `etiqueta` en la placa. */
+export const CajaFuerte: React.FC<{ s: number; t: number; abre?: number; etiqueta?: string; cara?: "sonrisa" | "o" | "recta" }> = ({ s, t, abre = 0, etiqueta = ".env", cara = "sonrisa" }) => (
+  <div style={{ position: "relative", width: s, height: s }}>
+    <Lienzo s={s} vb="0 0 100 100">
+      <rect x={10} y={10} width={80} height={80} rx={10} fill="#5E6B7E" stroke={INK} strokeWidth={TR} />
+      <rect x={18} y={18} width={64} height={64} rx={6} fill="#20242C" stroke={INK} strokeWidth={3} />
+      <rect x={16} y={88} width={12} height={8} rx={2} fill={INK} />
+      <rect x={72} y={88} width={12} height={8} rx={2} fill={INK} />
+      <g transform={`translate(18 18) scale(${1 - 0.85 * abre} 1)`}>
+        <rect x={0} y={0} width={64} height={64} rx={6} fill="#8A99AE" stroke={INK} strokeWidth={3.5} />
+        <circle cx={44} cy={40} r={11} fill={CREMA} stroke={INK} strokeWidth={3} />
+        <g transform={`rotate(${t * 40} 44 40)`}><path d="M44 31 V36 M44 44 V49 M35 40 H40 M48 40 H53" stroke={INK} strokeWidth={2.4} strokeLinecap="round" /></g>
+        <Ojos cx={20} cy={22} sep={8} r={3.6} t={t} fase={0.6} susto={cara === "o" ? 0.6 : 0} />
+        <Boca cx={20} cy={32} w={7} tipo={cara} />
+      </g>
+    </Lienzo>
+    <div style={{ position: "absolute", left: s * 0.18, top: s * 0.71, width: s * 0.38, padding: `${s * 0.01}px 0`, borderRadius: s * 0.02, background: CORAL, border: `${s * 0.012}px solid ${INK}`, fontFamily: "JetBrains Mono, monospace", fontWeight: 800, fontSize: s * 0.075, color: INK, textAlign: "center", opacity: 1 - abre }}>{etiqueta}</div>
+  </div>
+);
+
+/** Barrera de parking con cara en la caseta. `baja` 0..1 (1 = cerrada). */
+export const Barrera: React.FC<{ s: number; t: number; baja?: number; cara?: "sonrisa" | "o" | "recta" }> = ({ s, t, baja = 1, cara = "recta" }) => (
+  <Lienzo s={s} vb="0 0 140 100">
+    <g transform={`rotate(${-80 * (1 - baja)} 30 52)`}>
+      <rect x={30} y={46} width={106} height={12} rx={6} fill="#FFFFFF" stroke={INK} strokeWidth={4} />
+      {[0, 1, 2, 3].map((i) => <rect key={i} x={44 + i * 24} y={46} width={12} height={12} fill={ROJO} />)}
+      <rect x={30} y={46} width={106} height={12} rx={6} fill="none" stroke={INK} strokeWidth={4} />
+    </g>
+    <rect x={8} y={36} width={36} height={60} rx={6} fill="#F4C152" stroke={INK} strokeWidth={TR} />
+    <rect x={12} y={44} width={28} height={22} rx={4} fill={CREMA} stroke={INK} strokeWidth={3} />
+    <Ojos cx={26} cy={52} sep={7} r={3.2} t={t} fase={0.2} susto={cara === "o" ? 0.6 : 0} />
+    <Boca cx={26} cy={60} w={6} tipo={cara} />
+    <circle cx={26} cy={30} r={6} fill={baja > 0.5 ? ROJO : VERDE} stroke={INK} strokeWidth={3} />
+  </Lienzo>
+);

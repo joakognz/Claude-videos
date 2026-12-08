@@ -34,7 +34,9 @@ esquema, ficha-cliente, guia-texto, guia-visual, interruptores, lapiz, llave, me
 practica, precio,
 programa, skill, sobre, sorpresa, tienda, varita y web. Del EP.15: cocinero, lomo, recetario, recetario-abierto,
 cajon, gafas, chorizo, plato, pase-vip, portatil y comanda. Del EP.16: reloj (despertador que suena), post-it,
-presupuesto (se construye por bloques, importes «— €»), cena (se congela), casco (de obra, con linterna), nube y tijeras.
+presupuesto (se construye por bloques, importes «— €»), cena (se congela), casco (de obra, con linterna), nube y tijeras. Del EP.17 y EP.18: casa-rural (con humo en la chimenea), lupa (con
+ojo que mira), felpudo (se levanta y enseña lo que hay debajo), caja-fuerte (la del .env, se abre) y barrera (baja y
+frena lo que no debe pasar).
 
 Para añadir uno: dibújalo en `Iconos.tsx`, añádelo a la lista `ICONOS` de `src/master/IconoSuelto.tsx` y ejecuta
 `node scripts/iconos_png.mjs <nombre>` (rehace también el muestrario).

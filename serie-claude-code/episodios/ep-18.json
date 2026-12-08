@@ -1,0 +1,218 @@
+{
+  "composicion": "Master",
+  "serie": "Máster de Claude Code",
+  "total": 50,
+  "handle": "@aigencyx.labs",
+  "musica": {
+    "audio": "audio/musica.wav",
+    "db": -20,
+    "duckingDb": -8
+  },
+  "cta": {
+    "tipo": "auditoria",
+    "pregunta": "¿Quieres los esquemas de este episodio?",
+    "palabra_clave": "AUDITORIA",
+    "texto": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+  },
+  "sonidos": "libreria",
+  "motion_blur": {
+    "samples": 10,
+    "shutterAngle": 360
+  },
+  "sfx_cortes": [
+    "01 Woosh - transiciones/Woosh rapido 24.wav",
+    "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
+    "01 Woosh - transiciones/Woosh rapido 33.wav",
+    "01 Woosh - transiciones/SWHOOSH.wav",
+    "01 Woosh - transiciones/Woosh rapido 40.wav",
+    "01 Woosh - transiciones/Woosh Effect 6.wav",
+    "01 Woosh - transiciones/Woosh rapido 30.wav",
+    "01 Woosh - transiciones/VS_Short Whoosh 1.wav"
+  ],
+  "fps": 50,
+  "episodio": 18,
+  "titulo": "Tus llaves",
+  "voz": {
+    "audio": "episodios/ep-18/voz.wav",
+    "timestamps": "episodios/ep-18/palabras.json"
+  },
+  "siguiente_episodio": 19,
+  "avance": {
+    "titulo": "EP.19 · PERMISOS",
+    "subtitulo": "Qué dejas hacer a Claude sin preguntarte"
+  },
+  "logos": {
+    "claude": "logos/claude.png",
+    "claude_code": "logos/claude-code-mascota.png",
+    "anthropic": "logos/anthropic.png",
+    "aigencyx": "logos/aigencyx.png",
+    "vscode": "logos/vscode.png",
+    "github": "logos/github.png",
+    "gmail": "logos/gmail.png"
+  },
+  "glow": [
+    {
+      "escena": "gancho",
+      "palabra": "felpudo",
+      "n": 0
+    },
+    {
+      "escena": "quees",
+      "palabra": "nombre.",
+      "n": 0
+    },
+    {
+      "escena": "paso1",
+      "palabra": "nunca",
+      "n": 0
+    },
+    {
+      "escena": "paso2",
+      "palabra": "historial:",
+      "n": 0
+    },
+    {
+      "escena": "paso4",
+      "palabra": "revoca:",
+      "n": 0
+    },
+    {
+      "escena": "noticia",
+      "palabra": "casco.",
+      "n": 0
+    },
+    {
+      "escena": "extra",
+      "palabra": "Mito",
+      "n": 0
+    },
+    {
+      "escena": "excepcion",
+      "palabra": "sandbox,",
+      "n": 0
+    },
+    {
+      "escena": "resumen",
+      "palabra": "basta.",
+      "n": 0
+    }
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "voz": "¿Dejarías la llave de tu negocio debajo del felpudo? Eso es lo que haces cuando pegas una clave dentro del código."
+    },
+    {
+      "id": "arranque",
+      "voz": "Episodio 18 de 50. Máster de Claude Code."
+    },
+    {
+      "id": "llaves",
+      "voz": "Si usas Claude Code, tarde o temprano tendrás llaves. La web que manda tus formularios por correo. La app de reservas que cobra. El bot que contesta con la API de Claude. Cada una funciona con una clave."
+    },
+    {
+      "id": "quees",
+      "voz": "¿Qué es una llave aquí? Una clave de API, una contraseña o un token. Quien la tiene entra como si fueras tú. Y gasta a tu nombre."
+    },
+    {
+      "id": "paso1",
+      "voz": "Paso uno. El .env. Saca las claves del código y llévalas a un archivo aparte que se llama .env. El código solo dice el nombre de la llave, nunca el valor."
+    },
+    {
+      "id": "paso2",
+      "voz": "Paso dos. El .gitignore. Escribe .env dentro, y ese archivo no se subirá a GitHub. Excepción importante: si ya lo habías subido antes, el gitignore no lo saca. Primero hay que dejar de seguirlo con git rm --cached. Y aun así, sigue en el historial: salta al paso cuatro."
+    },
+    {
+      "id": "paso3",
+      "voz": "Paso tres. El .env.example. Una copia con los nombres de las llaves y sin los valores. Esa sí se sube, para que quien instale el proyecto sepa qué le falta."
+    },
+    {
+      "id": "paso4",
+      "voz": "Paso cuatro. Si se escapa, no basta con borrarla del código. Queda en el historial. Se revoca: entras en la web del servicio, la borras y creas otra. En la de Claude, en la consola, en la página de claves. Y la cambias donde la usabas."
+    },
+    {
+      "id": "noticia",
+      "voz": "Buena noticia, con letra pequeña. GitHub ya bloquea por defecto las claves de Anthropic cuando intentas subirlas. Y si una aparece en un repositorio público, Anthropic la desactiva y te avisa por correo. Pero eso cubre formatos conocidos y repositorios públicos. Otras claves o una contraseña normal pueden pasar. Y el bloqueo se puede saltar con un clic. No lo uses de red: úsalo de casco."
+    },
+    {
+      "id": "extra",
+      "voz": "Extra con Claude Code. Que Claude tampoco lea tu .env. En tus permisos, añade una regla de denegar: Read(./.env). Mito desmontado: un archivo .claudeignore no sirve para nada. Lo que vale son las reglas de denegar."
+    },
+    {
+      "id": "excepcion",
+      "voz": "Y su excepción: esa regla frena las herramientas de archivos de Claude y comandos como cat. Pero un script que abra el archivo por su cuenta todavía podría leerlo. Para cerrar eso del todo está el modo sandbox, que veremos con los permisos."
+    },
+    {
+      "id": "repo",
+      "voz": "Mi repositorio de esta serie es público. Así que esto me lo aplico yo el primero."
+    },
+    {
+      "id": "resumen",
+      "voz": "En resumen: llaves fuera del código, .env fuera de GitHub, y si se escapa, se revoca. Borrar no basta."
+    },
+    {
+      "id": "auditoria",
+      "voz": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+    },
+    {
+      "id": "avance",
+      "voz": "En el siguiente episodio, qué dejas hacer a Claude sin preguntarte. Sígueme para no perdértelo."
+    }
+  ],
+  "bloques": [
+    {
+      "tipo": "ep18_gancho",
+      "desde": "gancho"
+    },
+    {
+      "tipo": "ep18_llaves",
+      "desde": "llaves",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep18_paso1",
+      "desde": "paso1",
+      "transicion": "arriba"
+    },
+    {
+      "tipo": "ep18_paso2",
+      "desde": "paso2",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep18_paso3",
+      "desde": "paso3",
+      "transicion": "arriba"
+    },
+    {
+      "tipo": "ep18_paso4",
+      "desde": "paso4",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep18_noticia",
+      "desde": "noticia",
+      "transicion": "arriba"
+    },
+    {
+      "tipo": "ep18_extra",
+      "desde": "extra",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep18_repo",
+      "desde": "repo",
+      "transicion": "arriba"
+    },
+    {
+      "tipo": "ep16a_cta",
+      "desde": "auditoria",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep18_avance",
+      "desde": "avance",
+      "transicion": "arriba"
+    }
+  ]
+}

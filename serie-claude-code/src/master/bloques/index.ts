@@ -43,6 +43,11 @@ import { Cabecera16a, Carpeta16a, Negocio16a, eventosCabecera16a, eventosCarpeta
 import { Instrucciones16a, Prueba16a, eventosInstrucciones16a, eventosPrueba16a } from "./ep16/Pasos16a";
 import { Avance16a, Cta16a, eventosAvance16a, eventosCta16a } from "./ep16/Final16a";
 import { Gancho16b, eventosGancho16b } from "./ep16/Gancho16b";
+import { Gancho17, eventosGancho17 } from "./ep17/Gancho17";
+import { Invisibles17, Promesa17, Rebobina17, Script17, eventosInvisibles17, eventosPromesa17, eventosRebobina17, eventosScript17 } from "./ep17/Historia17";
+import { Gancho18, eventosGancho18 } from "./ep18/Gancho18";
+import { Avance18, Extra18, Llaves18, Noticia18, Paso1_18, Paso2_18, Paso3_18, Paso4_18, Repo18, eventosAvance18, eventosExtra18, eventosLlaves18, eventosNoticia18, eventosPaso1_18, eventosPaso2_18, eventosPaso3_18, eventosPaso4_18, eventosRepo18 } from "./ep18/Cuerpo18";
+import { Avance17, Dato17, Habitos17, Lucia17, Resumen17, eventosAvance17, eventosDato17, eventosHabitos17, eventosLucia17, eventosResumen17 } from "./ep17/Defensa17";
 import { Caminos16b, Cambias16b, Casco16b, Reglas16b, eventosCaminos16b, eventosCambias16b, eventosCasco16b, eventosReglas16b } from "./ep16/Cuerpo16b";
 import { Avance16b, Cinco16b, Cuatro16b, Dos16b, Resumen16b, Tres16b, Una16b, eventosAvance16b, eventosCinco16b, eventosCuatro16b, eventosDos16b, eventosResumen16b, eventosTres16b, eventosUna16b } from "./ep16/Seguridad16b";
 import { Ejemplo15, Gancho15, Que15, eventosEjemplo15, eventosGancho15, eventosQue15 } from "./ep15/Inicio15";
@@ -138,4 +143,25 @@ export const BLOQUES: Record<string, DefBloque> = {
   ep16b_cinco: { Componente: Cinco16b, eventos: eventosCinco16b },
   ep16b_resumen: { Componente: Resumen16b, eventos: eventosResumen16b },
   ep16b_avance: { Componente: Avance16b, eventos: eventosAvance16b },
+  // EP.17 · cómo atacan las skills
+  ep17_gancho: { Componente: Gancho17, eventos: eventosGancho17 },
+  ep17_promesa: { Componente: Promesa17, eventos: eventosPromesa17 },
+  ep17_rebobina: { Componente: Rebobina17, eventos: eventosRebobina17 },
+  ep17_invisibles: { Componente: Invisibles17, eventos: eventosInvisibles17 },
+  ep17_script: { Componente: Script17, eventos: eventosScript17 },
+  ep17_dato: { Componente: Dato17, eventos: eventosDato17 },
+  ep17_habitos: { Componente: Habitos17, eventos: eventosHabitos17 },
+  ep17_lucia: { Componente: Lucia17, eventos: eventosLucia17 },
+  ep17_resumen: { Componente: Resumen17, eventos: eventosResumen17 },
+  ep17_avance: { Componente: Avance17, eventos: eventosAvance17 },
+  ep18_gancho: { Componente: Gancho18, eventos: eventosGancho18 },
+  ep18_llaves: { Componente: Llaves18, eventos: eventosLlaves18 },
+  ep18_paso1: { Componente: Paso1_18, eventos: eventosPaso1_18 },
+  ep18_paso2: { Componente: Paso2_18, eventos: eventosPaso2_18 },
+  ep18_paso3: { Componente: Paso3_18, eventos: eventosPaso3_18 },
+  ep18_paso4: { Componente: Paso4_18, eventos: eventosPaso4_18 },
+  ep18_noticia: { Componente: Noticia18, eventos: eventosNoticia18 },
+  ep18_extra: { Componente: Extra18, eventos: eventosExtra18 },
+  ep18_repo: { Componente: Repo18, eventos: eventosRepo18 },
+  ep18_avance: { Componente: Avance18, eventos: eventosAvance18 },
 };
