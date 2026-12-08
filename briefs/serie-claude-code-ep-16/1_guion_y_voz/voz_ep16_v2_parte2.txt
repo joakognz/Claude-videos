@@ -1,6 +1,6 @@
 Episodio dieciséis de cincuenta. Máster de Claude Code. Parte dos.
 
-Ya tienes tu skill de presupuestos: carpeta, cabecera, instrucciones y prueba. Ahora, los atajos. Y después, el casco.
+Una skill de presupuestos parece lo más inofensivo del mundo. Pero según lo que lleve dentro, puede hacer cosas en tu ordenador sin pedirte permiso. Antes de que te pase, te enseño dónde mirar. Primero, los atajos para crearla. Después, el casco.
 
 ¿Te da pereza escribirla? Tienes tres caminos. A mano. Pidiéndoselo a Claude: cuéntale cómo haces tus presupuestos y que te la redacte. O con skill creator, el complemento oficial de Anthropic. Se instala aparte, y además te ayuda a ponerla a prueba.
 
