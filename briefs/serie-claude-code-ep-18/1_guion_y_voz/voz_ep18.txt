@@ -1,6 +1,6 @@
-Episodio dieciocho de cincuenta. Máster de Claude Code.
-
 ¿Dejarías la llave de tu negocio debajo del felpudo? Eso es lo que haces cuando pegas una clave dentro del código.
+
+Episodio dieciocho de cincuenta. Máster de Claude Code.
 
 Ejemplo inventado: Pisos Brisa, una inmobiliaria. Su app escribe los anuncios con la A P I de Claude y manda las visitas por Gmail. Las dos claves, pegadas en un archivo de configuración. Y el proyecto, subido a GitHub.
 

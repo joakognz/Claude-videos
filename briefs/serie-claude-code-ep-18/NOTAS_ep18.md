@@ -74,3 +74,8 @@ seguidos → `git rm --cached` (git-scm.com/docs/gitignore). GitHub bloquea por 
 (changelog 13 oct 2026); push protection de usuario activa por defecto en repos públicos y se puede saltar
 (docs.github.com). Anthropic desactiva claves halladas en repos públicos y avisa por correo; se borran en
 platform.claude.com/settings/keys (support.claude.com/9767949). El repositorio de la serie es público (comprobado).
+
+## Decisión del usuario (8 dic 2026)
+- La voz abre con el gancho y después dice «Episodio dieciocho de cincuenta. Máster de Claude Code.».
+- Cuando la voz dice el episodio, sale la cuadrícula de 50 casillas (`Rejilla`) con las 18 primeras en naranja, como
+  en los episodios antiguos.

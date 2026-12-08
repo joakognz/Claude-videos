@@ -76,3 +76,8 @@ confirmadas; skills para OpenClaw, Claude Code y Cursor. Caracteres invisibles: 
 (code.claude.com/docs/en/skills). Fuentes fiables: platform.claude.com (Agent Skills, consideraciones de seguridad).
 AEPD: 72 h desde que se tiene constancia, salvo que sea improbable un riesgo; comunicar a los afectados si el riesgo
 es alto (art. 33 y 34 RGPD).
+
+## Decisión del usuario (8 dic 2026)
+- La voz abre con el gancho y después dice «Episodio diecisiete de cincuenta. Máster de Claude Code.».
+- Cuando la voz dice el episodio, sale la cuadrícula de 50 casillas (`Rejilla`) con las 17 primeras en naranja, como
+  en los episodios antiguos.
