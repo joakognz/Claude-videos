@@ -6,7 +6,8 @@
  *                                                                           en trozos de TROZO fotogramas (300)
  *   node scripts/render-trozos.mjs episodios/ep-NN.json unir              → audio + unión → out/claude-code-ep-NN.mp4
  *   node scripts/render-trozos.mjs episodios/ep-NN.json estado            → qué trozos faltan
- * Los trozos ya hechos se saltan. Variables: CONCURRENCIA (núcleos), CRF (18), TROZO (300).
+ * Los trozos ya hechos se saltan. Variables: CONCURRENCIA (núcleos), CRF (18), TROZO (300), LIMITE_S (no empieza
+ * un trozo nuevo pasado ese tiempo).
  */
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderMedia, selectComposition } from "@remotion/renderer";
@@ -55,7 +56,10 @@ if (a1 === "estado") {
 } else {
   const desde = Number(a1 ?? 0);
   const hasta = Number(a2 ?? N);
+  const inicio = Date.now();
+  const LIMITE = Number(process.env.LIMITE_S ?? Infinity) * 1000;
   for (const k of trozos) {
+    if (Date.now() - inicio > LIMITE) break;
     if (k[0] < desde || k[0] >= hasta || fs.existsSync(archivo(k))) continue;
     const t0 = Date.now();
     const tmp = archivo(k).replace(/\.mp4$/, ".tmp.mp4");

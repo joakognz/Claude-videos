@@ -42,7 +42,7 @@ export const Cta16a: React.FC<BloqueProps> = ({ t, ep, L, desde }) => {
       <Titular palabras={[{ w: "¿QUIERES", at: T.quieres }, { w: "LOS", at: T.quieres + 0.3 }]} x={540} y={720} t={t} size={70} />
       <Titular palabras={[{ w: "ESQUEMAS?", at: T.esquemas, acento: true }]} x={540} y={830} t={t} size={100} />
       {/* esquemas como notas de obra que se clavan */}
-      {["PASO 1-4", "EXCEPCIONES", "PLANTILLA"].map((s, i) => (
+      {(ep.parte === 2 ? ["ATAJOS", "5 REGLAS", "SEGURIDAD"] : ["PASO 1-4", "EXCEPCIONES", "PLANTILLA"]).map((s, i) => (
         <E key={i} x={260 + i * 280} y={1060} t={t} at={T.esquemas + i * 0.12} entra="abajo" dist={300} dur={0.4} rot={[-8, 4, 9][i]}>
           <PostIt s={200} texto={s} color={["#F4C152", "#F0A989", "#9ED9B8"][i]} />
         </E>

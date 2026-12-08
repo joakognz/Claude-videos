@@ -42,6 +42,9 @@ import { Gancho16a, eventosGancho16a } from "./ep16/Gancho16a";
 import { Cabecera16a, Carpeta16a, Negocio16a, eventosCabecera16a, eventosCarpeta16a, eventosNegocio16a } from "./ep16/Cuerpo16a";
 import { Instrucciones16a, Prueba16a, eventosInstrucciones16a, eventosPrueba16a } from "./ep16/Pasos16a";
 import { Avance16a, Cta16a, eventosAvance16a, eventosCta16a } from "./ep16/Final16a";
+import { Gancho16b, eventosGancho16b } from "./ep16/Gancho16b";
+import { Caminos16b, Cambias16b, Casco16b, Reglas16b, eventosCaminos16b, eventosCambias16b, eventosCasco16b, eventosReglas16b } from "./ep16/Cuerpo16b";
+import { Avance16b, Cinco16b, Cuatro16b, Dos16b, Resumen16b, Tres16b, Una16b, eventosAvance16b, eventosCinco16b, eventosCuatro16b, eventosDos16b, eventosResumen16b, eventosTres16b, eventosUna16b } from "./ep16/Seguridad16b";
 import { Ejemplo15, Gancho15, Que15, eventosEjemplo15, eventosGancho15, eventosQue15 } from "./ep15/Inicio15";
 
 export type DefBloque = {
@@ -122,4 +125,17 @@ export const BLOQUES: Record<string, DefBloque> = {
   ep16a_prueba: { Componente: Prueba16a, eventos: eventosPrueba16a },
   ep16a_cta: { Componente: Cta16a, eventos: eventosCta16a },
   ep16a_avance: { Componente: Avance16a, eventos: eventosAvance16a },
+  // EP.16 · parte 2
+  ep16b_gancho: { Componente: Gancho16b, eventos: eventosGancho16b },
+  ep16b_caminos: { Componente: Caminos16b, eventos: eventosCaminos16b },
+  ep16b_reglas: { Componente: Reglas16b, eventos: eventosReglas16b },
+  ep16b_cambias: { Componente: Cambias16b, eventos: eventosCambias16b },
+  ep16b_casco: { Componente: Casco16b, eventos: eventosCasco16b },
+  ep16b_una: { Componente: Una16b, eventos: eventosUna16b },
+  ep16b_dos: { Componente: Dos16b, eventos: eventosDos16b },
+  ep16b_tres: { Componente: Tres16b, eventos: eventosTres16b },
+  ep16b_cuatro: { Componente: Cuatro16b, eventos: eventosCuatro16b },
+  ep16b_cinco: { Componente: Cinco16b, eventos: eventosCinco16b },
+  ep16b_resumen: { Componente: Resumen16b, eventos: eventosResumen16b },
+  ep16b_avance: { Componente: Avance16b, eventos: eventosAvance16b },
 };
