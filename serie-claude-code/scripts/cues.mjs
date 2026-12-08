@@ -63,7 +63,7 @@ const cues = ev.map((e) => ({
 }));
 const dir = path.join(ROOT, "..", "briefs", `serie-claude-code-ep-${NN}`, "5_proyecto_remotion");
 fs.mkdirSync(dir, { recursive: true });
-fs.writeFileSync(path.join(dir, `cues_ep${NN}.json`), JSON.stringify(cues, null, 1) + "\n");
+fs.writeFileSync(path.join(dir, `cues_ep${NN}${ep.parte ? `_p${ep.parte}` : ""}.json`), JSON.stringify(cues, null, 1) + "\n");
 console.log(`${cues.length} sonidos · ${usados.length} archivos distintos copiados a public/sfx/ · cues_ep${NN}.json`);
 if (fallos.length) {
   console.error("REGLAS NO CUMPLIDAS:\n  " + fallos.join("\n  "));

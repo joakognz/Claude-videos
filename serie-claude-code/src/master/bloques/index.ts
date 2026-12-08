@@ -38,6 +38,10 @@ import { Ruta14, eventosRuta14 } from "./ep14/Ruta14";
 import { Cocina15, eventosCocina15 } from "./ep15/Cocina15";
 import { Avance15, Cta15, Estandar15, Regla15, Resumen15, eventosAvance15, eventosCta15, eventosEstandar15, eventosRegla15, eventosResumen15 } from "./ep15/Final15";
 import { Dos15, Gafas15, Tres15, Una15, eventosDos15, eventosGafas15, eventosTres15, eventosUna15 } from "./ep15/Riesgos15";
+import { Gancho16a, eventosGancho16a } from "./ep16/Gancho16a";
+import { Cabecera16a, Carpeta16a, Negocio16a, eventosCabecera16a, eventosCarpeta16a, eventosNegocio16a } from "./ep16/Cuerpo16a";
+import { Instrucciones16a, Prueba16a, eventosInstrucciones16a, eventosPrueba16a } from "./ep16/Pasos16a";
+import { Avance16a, Cta16a, eventosAvance16a, eventosCta16a } from "./ep16/Final16a";
 import { Ejemplo15, Gancho15, Que15, eventosEjemplo15, eventosGancho15, eventosQue15 } from "./ep15/Inicio15";
 
 export type DefBloque = {
@@ -109,4 +113,13 @@ export const BLOQUES: Record<string, DefBloque> = {
   ep15_resumen: { Componente: Resumen15, eventos: eventosResumen15 },
   ep15_cta: { Componente: Cta15, eventos: eventosCta15 },
   ep15_avance: { Componente: Avance15, eventos: eventosAvance15 },
+  // EP.16 · creamos una skill (parte 1)
+  ep16a_gancho: { Componente: Gancho16a, eventos: eventosGancho16a },
+  ep16a_negocio: { Componente: Negocio16a, eventos: eventosNegocio16a },
+  ep16a_carpeta: { Componente: Carpeta16a, eventos: eventosCarpeta16a },
+  ep16a_cabecera: { Componente: Cabecera16a, eventos: eventosCabecera16a },
+  ep16a_instrucciones: { Componente: Instrucciones16a, eventos: eventosInstrucciones16a },
+  ep16a_prueba: { Componente: Prueba16a, eventos: eventosPrueba16a },
+  ep16a_cta: { Componente: Cta16a, eventos: eventosCta16a },
+  ep16a_avance: { Componente: Avance16a, eventos: eventosAvance16a },
 };

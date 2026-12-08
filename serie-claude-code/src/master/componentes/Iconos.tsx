@@ -764,3 +764,173 @@ export const Comanda: React.FC<{ w: number; lineas: string[]; n?: number; titulo
     </div>
   );
 };
+
+// ── EP.16 · la obra y el presupuesto ────────────────────────────────────────────────────────────────────────────
+/** Despertador con cara cansada. `h` y `m`: hora (las agujas giran si se animan). `suena` 0..1: tiembla y suena. */
+export const Reloj: React.FC<{ s: number; t: number; h?: number; m?: number; suena?: number; cara?: "mueca" | "o" | "sonrisa" }> = ({ s, t, h = 10, m = 0, suena = 0, cara = "mueca" }) => {
+  const tb = suena * Math.sin(t * 70) * 7;
+  const ah = ((h % 12) + m / 60) * 30;
+  const am = m * 6;
+  return (
+    <Lienzo s={s} vb="0 0 100 110">
+      <g transform={`rotate(${tb} 50 58)`}>
+        {[-1, 1].map((k) => (
+          <g key={k} transform={`rotate(${k * (28 + suena * 10 * Math.sin(t * 90 + k))} 50 58)`}>
+            <path d="M38 12 A14 14 0 0 1 62 12 Z" transform={`translate(${k * 0}, 0)`} fill={CORAL} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+          </g>
+        ))}
+        <path d="M30 94 L22 106 M70 94 L78 106" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+        <circle cx={50} cy={58} r={40} fill={CORAL} stroke={INK} strokeWidth={TR} />
+        <circle cx={50} cy={58} r={31} fill={CREMA} stroke={INK} strokeWidth={3} />
+        {Array.from({ length: 12 }).map((_, i) => (
+          <rect key={i} x={49} y={29.5} width={2} height={i % 3 ? 3 : 5.5} rx={1} fill={INK} transform={`rotate(${i * 30} 50 58)`} />
+        ))}
+        <Ojos cx={50} cy={46} sep={10} r={4.6} t={t} fase={0.2} susto={suena} mira={{ x: 0, y: -0.3 }} />
+        {cara === "mueca" && <path d="M38 41 L45 43 M62 41 L55 43" stroke={INK} strokeWidth={2.4} strokeLinecap="round" />}
+        <Boca cx={50} cy={76} w={10} tipo={suena > 0.4 ? "o" : cara} />
+        <path d={`M50 58 L50 ${58 - 15}`} stroke={INK} strokeWidth={4.5} strokeLinecap="round" transform={`rotate(${ah} 50 58)`} />
+        <path d={`M50 58 L50 ${58 - 23}`} stroke={CORAL} strokeWidth={3} strokeLinecap="round" transform={`rotate(${am} 50 58)`} />
+        <circle cx={50} cy={58} r={3.6} fill={INK} />
+      </g>
+      {suena > 0.05 &&
+        [-1, 1].map((k) => (
+          <path key={k} d={k < 0 ? "M10 30 Q4 40 10 50 M4 24 Q-6 40 4 56" : "M90 30 Q96 40 90 50 M96 24 Q106 40 96 56"} fill="none" stroke={CORAL} strokeWidth={3.2} strokeLinecap="round" opacity={suena * (0.5 + 0.5 * Math.sin(t * 30))} />
+        ))}
+    </Lienzo>
+  );
+};
+
+/** Nota adhesiva con el texto escrito a mano (`n` = caracteres visibles) y la esquina levantada. */
+export const PostIt: React.FC<{ s: number; texto: string; color?: string; n?: number }> = ({ s, texto, color = "#F4C152", n = Infinity }) => (
+  <div style={{ position: "relative", width: s, height: s, filter: `drop-shadow(${s * 0.03}px ${s * 0.05}px 0 rgba(0,0,0,0.45))` }}>
+    <svg width={s} height={s} viewBox="0 0 100 100" style={{ position: "absolute", overflow: "visible" }}>
+      <path d="M4 4 H96 V78 L78 96 H4 Z" fill={color} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+      <path d="M96 78 L78 96 Q80 82 96 78 Z" fill="#FFFFFF" opacity={0.55} stroke={INK} strokeWidth={2.6} strokeLinejoin="round" />
+      <rect x={34} y={-6} width={32} height={14} rx={2} fill="#FFFFFF" opacity={0.6} transform="rotate(-4 50 0)" />
+    </svg>
+    <div style={{ position: "absolute", left: s * 0.1, top: s * 0.16, width: s * 0.8, fontFamily: UI, fontWeight: 800, fontSize: s * 0.135, lineHeight: 1.18, color: INK, whiteSpace: "pre-wrap", textAlign: "left" }}>
+      {texto.slice(0, Math.max(0, n))}
+    </div>
+  </div>
+);
+
+/** Presupuesto que se construye por bloques (`p` 0..1: cabecera → cliente → partidas → plazos → no incluye →
+ *  condiciones). Importes siempre «— €». `cara`: el sello de la esquina mira y sonríe. `borra` 0..1 lo deja en blanco. */
+export const Presupuesto: React.FC<{ w: number; t: number; p?: number; cara?: boolean; borra?: number; titulo?: string; partidas?: string[]; pendiente?: number }> = ({
+  w, t, p = 1, cara = false, borra = 0, titulo = "PRESUPUESTO", pendiente = 0,
+  partidas = ["Retirar bañera", "Plato de ducha", "Azulejo hasta techo", "Mampara"],
+}) => {
+  const k = (i: number, n = 6) => clamp01((p * n - i) * 1.6) * (1 - clamp01(borra * 1.4 - (n - 1 - i) * 0.08));
+  const fs = w * 0.045;
+  const fila = (i: number, a: string, b?: string, op = 1) => (
+    <div style={{ display: "flex", justifyContent: "space-between", fontFamily: UI, fontWeight: 700, fontSize: fs, color: INK, lineHeight: 1.55, opacity: op }}>
+      <span>{a}</span>
+      {b && <span style={{ fontFamily: MONO, color: "#8A7F6A" }}>{b}</span>}
+    </div>
+  );
+  const seccion = (i: number, tit: string, cuerpo: React.ReactNode) => (
+    <div style={{ opacity: k(i), transform: `translateX(${(1 - k(i)) * -w * 0.08}px)`, marginTop: w * 0.025 }}>
+      <div style={{ fontFamily: FT, fontWeight: 800, fontSize: fs * 0.95, color: CORAL, letterSpacing: 0.5, borderBottom: `${w * 0.004}px solid #D9CCB0`, paddingBottom: w * 0.008, marginBottom: w * 0.008 }}>{tildes(tit)}</div>
+      {cuerpo}
+    </div>
+  );
+  return (
+    <div style={{ position: "relative", width: w, borderRadius: w * 0.035, background: "#FFFDF6", border: `${w * 0.012}px solid ${INK}`, boxShadow: `${w * 0.02}px ${w * 0.032}px 0 rgba(0,0,0,0.45)`, padding: `${w * 0.05}px ${w * 0.06}px ${w * 0.06}px`, boxSizing: "border-box", textAlign: "left", whiteSpace: "normal" }}>
+      <div style={{ opacity: k(0), display: "flex", alignItems: "center", justifyContent: "space-between", background: CORAL, margin: `${-w * 0.05}px ${-w * 0.06}px 0`, padding: `${w * 0.04}px ${w * 0.06}px`, borderRadius: `${w * 0.022}px ${w * 0.022}px 0 0`, borderBottom: `${w * 0.01}px solid ${INK}` }}>
+        <div>
+          <div style={{ fontFamily: FT, fontWeight: 800, fontSize: w * 0.07, color: INK, lineHeight: 1 }}>{tildes(titulo)}</div>
+          <div style={{ fontFamily: UI, fontWeight: 700, fontSize: fs * 0.85, color: INK, opacity: 0.75, marginTop: w * 0.01 }}>Reformas Altamira</div>
+        </div>
+        {cara && (
+          <svg width={w * 0.14} height={w * 0.14} viewBox="0 0 40 40">
+            <circle cx={20} cy={20} r={17} fill={CREMA} stroke={INK} strokeWidth={2.6} />
+            <Ojos cx={20} cy={17} sep={6} r={3.2} t={t} fase={0.7} />
+            <Boca cx={20} cy={26} w={8} />
+          </svg>
+        )}
+      </div>
+      {seccion(1, "CLIENTE", fila(1, "Baño · 6 m²", pendiente > 0 ? undefined : "Calle ficticia, 1"))}
+      {pendiente > 0 && (
+        <div style={{ marginTop: -w * 0.035, marginLeft: w * 0.42, display: "inline-block", padding: `${w * 0.004}px ${w * 0.02}px`, borderRadius: w * 0.012, background: "#F4C152", border: `${w * 0.005}px solid ${INK}`, fontFamily: MONO, fontWeight: 800, fontSize: fs * 0.8, color: INK, opacity: pendiente, transform: `scale(${0.6 + 0.4 * pendiente}) rotate(-3deg)` }}>PENDIENTE</div>
+      )}
+      {seccion(2, "PARTIDAS", partidas.map((a, i) => <React.Fragment key={i}>{fila(i, a, "— €", clamp01((p * 6 - 2) * 1.6 - i * 0.35))}</React.Fragment>))}
+      {seccion(3, "PLAZOS", fila(3, "Ejecución: por confirmar"))}
+      {seccion(4, "NO INCLUYE", fila(4, "Licencias y tasas"))}
+      {seccion(5, "CONDICIONES", fila(5, "Validez del presupuesto: 30 días"))}
+    </div>
+  );
+};
+
+/** Plato de cena con cara. `frio` 0..1: se va el vapor, entra la escarcha y tirita. */
+export const Cena: React.FC<{ s: number; t: number; frio?: number }> = ({ s, t, frio = 0 }) => {
+  const tir = frio * Math.sin(t * 80) * 1.6;
+  return (
+    <Lienzo s={s} vb="0 0 100 100">
+      {[0, 1, 2].map((i) => (
+        <path key={i} d={`M${36 + i * 14} 30 q-6 -8 0 -14 q6 -6 0 -14`} fill="none" stroke="#FFFFFF" strokeWidth={3.4} strokeLinecap="round"
+          opacity={(1 - frio) * (0.5 + 0.5 * Math.sin(t * 4 + i))} transform={`translate(0 ${-((t * 8 + i * 5) % 6)})`} />
+      ))}
+      <g transform={`translate(${tir} 0)`}>
+        <ellipse cx={50} cy={64} rx={46} ry={30} fill="#FFFFFF" stroke={INK} strokeWidth={TR} />
+        <ellipse cx={50} cy={62} rx={33} ry={20} fill="none" stroke="#D9D2C4" strokeWidth={3} />
+        <path d="M24 64 C22 46 44 40 56 42 C74 44 80 60 70 68 C60 78 28 78 24 64 Z" fill={frio > 0.5 ? "#C7A07A" : "#E8A15A"} stroke={INK} strokeWidth={3} />
+        <ellipse cx={50} cy={64} rx={46} ry={30} fill="#BFE3FF" opacity={0.45 * frio} />
+        <Ojos cx={50} cy={56} sep={9} r={4} t={t} fase={0.9} susto={frio * 0.6} mira={{ x: 0, y: -0.4 * frio }} />
+        <Boca cx={50} cy={66} w={9} tipo={frio > 0.4 ? "mueca" : "sonrisa"} />
+        {frio > 0.05 &&
+          [[18, 50], [82, 52], [30, 84], [72, 84], [50, 38]].map(([x, y], i) => (
+            <g key={i} transform={`translate(${x} ${y}) scale(${frio * (0.8 + 0.2 * Math.sin(t * 6 + i))})`} stroke="#FFFFFF" strokeWidth={2.4} strokeLinecap="round">
+              <path d="M-5 0 H5 M0 -5 V5 M-3.5 -3.5 L3.5 3.5 M-3.5 3.5 L3.5 -3.5" />
+            </g>
+          ))}
+      </g>
+    </Lienzo>
+  );
+};
+
+/** Casco de obra con cara bajo la visera. `cara`: sonrisa / o / recta. `luz` 0..1 enciende la linterna. */
+export const Casco: React.FC<{ s: number; t: number; cara?: "sonrisa" | "o" | "recta" | "mueca"; luz?: number; mira?: { x: number; y: number } }> = ({ s, t, cara = "sonrisa", luz = 0, mira }) => (
+  <Lienzo s={s} vb="0 0 100 90">
+    {luz > 0 && <path d="M50 22 L20 -30 H80 Z" fill="#FFF3C4" opacity={0.35 * luz} />}
+    <path d="M14 56 C14 26 30 10 50 10 C70 10 86 26 86 56 Z" fill="#F4C152" stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <path d="M44 11 V56 M56 11 V56" stroke={INK} strokeWidth={2.6} opacity={0.35} />
+    <rect x={42} y={16} width={16} height={10} rx={3} fill={luz > 0 ? "#FFF3C4" : CREMA} stroke={INK} strokeWidth={2.6} />
+    <path d="M4 56 H96 A4 4 0 0 1 96 64 H4 A4 4 0 0 1 4 56 Z" fill="#E2A93B" stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <path d="M22 64 C22 80 36 88 50 88 C64 88 78 80 78 64 Z" fill={CREMA} stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <Ojos cx={50} cy={72} sep={11} r={4.6} t={t} fase={0.35} mira={mira} susto={cara === "o" ? 0.6 : 0} />
+    <Boca cx={50} cy={82} w={9} tipo={cara} />
+  </Lienzo>
+);
+
+/** Nube con cara (las sesiones en la nube). `triste` 0..1. */
+export const Nube: React.FC<{ s: number; t: number; triste?: number }> = ({ s, t, triste = 0 }) => (
+  <Lienzo s={s} vb="0 0 100 70">
+    <path d="M22 62 A16 16 0 0 1 20 30 A20 20 0 0 1 56 18 A18 18 0 0 1 86 34 A14 14 0 0 1 82 62 Z" fill="#DDE6F3" stroke={INK} strokeWidth={TR} strokeLinejoin="round" />
+    <Ojos cx={52} cy={40} sep={10} r={4.4} t={t} fase={0.15} mira={{ x: -0.5 * triste, y: 0.4 * triste }} />
+    {triste > 0.3 && <path d="M38 33 L45 31 M66 33 L59 31" stroke={INK} strokeWidth={2.4} strokeLinecap="round" />}
+    <Boca cx={52} cy={52} w={9} tipo={triste > 0.4 ? "mueca" : "sonrisa"} />
+  </Lienzo>
+);
+
+/** Tijeras con ojos en el tornillo. `corta` 0..1 cierra las hojas. */
+export const Tijeras: React.FC<{ s: number; t: number; corta?: number }> = ({ s, t, corta = 0 }) => {
+  const a = 22 * (1 - corta);
+  return (
+    <Lienzo s={s} vb="0 0 100 100">
+      <g transform={`rotate(${-a} 50 52)`}>
+        <path d="M50 52 L94 40 L92 48 Z" fill="#DCE2EA" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+        <circle cx={22} cy={70} r={14} fill="none" stroke={CORAL} strokeWidth={8} />
+        <circle cx={22} cy={70} r={14} fill="none" stroke={INK} strokeWidth={2} />
+        <path d="M33 62 L50 52" stroke={CORAL} strokeWidth={8} strokeLinecap="round" />
+      </g>
+      <g transform={`rotate(${a} 50 52)`}>
+        <path d="M50 52 L94 64 L92 56 Z" fill="#EEF2F6" stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+        <circle cx={22} cy={34} r={14} fill="none" stroke={CORAL} strokeWidth={8} />
+        <circle cx={22} cy={34} r={14} fill="none" stroke={INK} strokeWidth={2} />
+        <path d="M33 42 L50 52" stroke={CORAL} strokeWidth={8} strokeLinecap="round" />
+      </g>
+      <circle cx={50} cy={52} r={9} fill={CREMA} stroke={INK} strokeWidth={2.6} />
+      <Ojos cx={50} cy={51} sep={3.6} r={2.2} t={t} fase={0.6} />
+    </Lienzo>
+  );
+};

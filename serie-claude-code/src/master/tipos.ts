@@ -14,6 +14,8 @@ export type EpisodioMaster = {
   composicion: "Master";
   serie: string;
   episodio: number;
+  /** episodios en dos partes (EP.16 en adelante): 1 o 2 */
+  parte?: number;
   total: number;
   titulo?: string;
   handle: string;

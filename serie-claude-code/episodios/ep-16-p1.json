@@ -1,0 +1,219 @@
+{
+ "composicion": "Master",
+ "serie": "Máster de Claude Code",
+ "episodio": 16,
+ "parte": 1,
+ "total": 50,
+ "titulo": "Creamos una skill (parte 1): carpeta, cabecera, instrucciones y prueba",
+ "handle": "@aigencyx.labs",
+ "voz": {
+  "audio": "episodios/ep-16-p1/voz.wav",
+  "timestamps": "episodios/ep-16-p1/palabras.json"
+ },
+ "musica": {
+  "audio": "audio/musica.wav",
+  "db": -20,
+  "duckingDb": -8
+ },
+ "cta": {
+  "tipo": "auditoria",
+  "pregunta": "¿Quieres los esquemas de este episodio?",
+  "palabra_clave": "AUDITORIA",
+  "texto": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+ },
+ "siguiente_episodio": 16,
+ "avance": {
+  "titulo": "PARTE 2",
+  "subtitulo": "Atajos para crearla y lo que puede salir mal"
+ },
+ "sonidos": "libreria",
+ "logos": {
+  "claude": "logos/claude.png",
+  "claude_code": "logos/claude-code-mascota.png",
+  "vscode": "logos/vscode.png",
+  "anthropic": "logos/anthropic.png",
+  "aigencyx": "logos/aigencyx.png",
+  "drive": "logos/drive.png",
+  "gmail": "logos/gmail.png"
+ },
+ "glow": [
+  {
+   "escena": "gancho",
+   "palabra": "skill."
+  },
+  {
+   "escena": "negocio",
+   "palabra": "inventado:"
+  },
+  {
+   "escena": "paso1",
+   "palabra": "SKILL.md."
+  },
+  {
+   "escena": "personal",
+   "palabra": "nube,"
+  },
+  {
+   "escena": "personal",
+   "palabra": "empresa"
+  },
+  {
+   "escena": "paso2",
+   "palabra": "primera"
+  },
+  {
+   "escena": "descripcion",
+   "palabra": "cuándo:"
+  },
+  {
+   "escena": "descripcion",
+   "palabra": "recorta."
+  },
+  {
+   "escena": "obligatorios",
+   "palabra": "exige"
+  },
+  {
+   "escena": "paso3",
+   "palabra": "pendiente."
+  },
+  {
+   "escena": "paso3",
+   "palabra": "invente."
+  },
+  {
+   "escena": "plantilla",
+   "palabra": "nómbrala"
+  },
+  {
+   "escena": "paso4",
+   "palabra": "garantizado."
+  },
+  {
+   "escena": "disable",
+   "palabra": "tú."
+  },
+  {
+   "escena": "auditoria",
+   "palabra": "AUDITORIA"
+  }
+ ],
+ "escenas": [
+  {
+   "id": "arranque",
+   "voz": "Episodio 16 de 50. Máster de Claude Code. Parte 1."
+  },
+  {
+   "id": "gancho",
+   "voz": "Son las 10 de la noche. Y tú, otra vez montando el mismo presupuesto desde cero. Cuatro notas de la obra, el móvil en la mano y la cena fría. Hoy le explicas a Claude cómo lo haces, y lo dejas por escrito para las próximas veces. Eso es una skill."
+  },
+  {
+   "id": "negocio",
+   "voz": "Negocio inventado: Reformas Altamira. Las notas: baño de 6 metros, fuera bañera, plato de ducha, azulejo hasta el techo y mampara."
+  },
+  {
+   "id": "paso1",
+   "voz": "Paso uno. La carpeta. En tu proyecto, crea una carpeta .claude. Dentro, otra llamada skills. Dentro, presupuesto-reforma. Y ahí, un archivo: SKILL.md."
+  },
+  {
+   "id": "personal",
+   "voz": "Así vale para ese proyecto. Si la quieres en todos, va en la carpeta .claude de tu usuario. Excepción importante: esa personal no la leen las sesiones en la nube, porque no están en tu ordenador. Y si repites nombre, la personal manda sobre la del proyecto. Y si tu empresa reparte una, esa manda sobre las dos."
+  },
+  {
+   "id": "paso2",
+   "voz": "Paso dos. La cabecera. Va entre dos líneas de tres guiones, y la primera tiene que ser la primera línea del archivo. Si no, Claude Code no la lee como cabecera. Dentro, sobre todo, la descripción."
+  },
+  {
+   "id": "descripcion",
+   "voz": "«Ayuda con presupuestos» es como decirle a un albañil «haz cosas». La buena dice qué hace y cuándo: «Crea presupuestos de reforma. Úsala cuando pegue notas de una visita de obra o pida un presupuesto». Lo importante, al principio: en la lista que ve Claude, un texto muy largo se recorta."
+  },
+  {
+   "id": "obligatorios",
+   "voz": "En Claude Code, el nombre y la descripción no son obligatorios. Pero si vas a subir la skill a la app de Claude, ahí sí te exige los dos."
+  },
+  {
+   "id": "paso3",
+   "voz": "Paso tres. Las instrucciones. Debajo de la cabecera, el orden fijo: cliente, partidas, plazos, qué no incluye y condiciones. Si falta un dato, que lo marque como pendiente. Y los importes, que no se los invente."
+  },
+  {
+   "id": "plantilla",
+   "voz": "¿Tienes una plantilla? Métela en la carpeta y nómbrala en SKILL.md, explicando para qué sirve. Si no la nombras, Claude puede no enterarse de que está."
+  },
+  {
+   "id": "paso4",
+   "voz": "Paso cuatro. Pruébala. Pega las notas. Si encajan con la descripción, Claude puede usarla sin que se la nombres. Puede: no está garantizado. Para forzarlo, escribe una barra y el nombre de la carpeta."
+  },
+  {
+   "id": "disable",
+   "voz": "Otra excepción: si la cabecera lleva disable-model-invocation en true, Claude no la usará por su cuenta. Solo cuando la llames tú. Muy útil para cosas delicadas, como enviar algo."
+  },
+  {
+   "id": "reload",
+   "voz": "¿No aparece? Escribe /reload-skills."
+  },
+  {
+   "id": "auditoria",
+   "voz": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+  },
+  {
+   "id": "avance",
+   "voz": "En la parte 2, atajos para crearla y lo que puede salir mal. Sígueme para no perdértela."
+  }
+ ],
+ "bloques": [
+  {
+   "tipo": "ep16a_gancho",
+   "desde": "arranque"
+  },
+  {
+   "tipo": "ep16a_negocio",
+   "desde": "negocio",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep16a_carpeta",
+   "desde": "paso1",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep16a_cabecera",
+   "desde": "paso2",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep16a_instrucciones",
+   "desde": "paso3",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep16a_prueba",
+   "desde": "paso4",
+   "transicion": "izq"
+  },
+  {
+   "tipo": "ep16a_cta",
+   "desde": "auditoria",
+   "transicion": "arriba"
+  },
+  {
+   "tipo": "ep16a_avance",
+   "desde": "avance",
+   "transicion": "izq"
+  }
+ ],
+ "motion_blur": {
+  "samples": 10,
+  "shutterAngle": 360
+ },
+ "sfx_cortes": [
+  "01 Woosh - transiciones/Woosh rapido 24.wav",
+  "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
+  "01 Woosh - transiciones/Woosh rapido 33.wav",
+  "01 Woosh - transiciones/SWHOOSH.wav",
+  "01 Woosh - transiciones/Woosh rapido 40.wav",
+  "01 Woosh - transiciones/Woosh Effect 6.wav",
+  "01 Woosh - transiciones/Woosh rapido 30.wav",
+  "01 Woosh - transiciones/VS_Short Whoosh 1.wav"
+ ],
+ "fps": 50
+}

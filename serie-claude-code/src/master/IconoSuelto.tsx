@@ -8,6 +8,7 @@ import {
   ArchivoEnv, Aviso, Bicho, Bolita, Candado, Carpeta, Charla, Chispa, Corona, CORAL, Dedo, DocSkill, Engranajes, Enlace, Escudo,
   Fachada, FichaCliente, Interruptores, Lapiz, Llave, Medidor, Movil, NubeCopia, Pegatina, Precio, Programa, Recurso, SobreGala,
   Sorpresa, Varita, Web, Cocinero, Lomo, Recetario, Cajon, Gafas, Chorizo, Plato, PaseVip, Portatil, Comanda,
+  Reloj, PostIt, Presupuesto, Cena, Casco, Nube, Tijeras,
 } from "./componentes/Iconos";
 
 const T = 0.4; // instante fijo (ojos abiertos)
@@ -15,6 +16,13 @@ const S = 420;
 
 /** nombre del archivo → icono */
 export const ICONOS: Record<string, React.ReactNode> = {
+  reloj: <Reloj s={S} t={T} h={10} m={0} />,
+  "post-it": <PostIt s={S} texto={"baño 6 m²\nfuera bañera"} />,
+  presupuesto: <Presupuesto w={S} t={T} cara />,
+  cena: <Cena s={S} t={T} frio={1} />,
+  casco: <Casco s={S} t={T} />,
+  nube: <Nube s={S} t={T} />,
+  tijeras: <Tijeras s={S} t={T} corta={0.2} />,
   escudo: <Escudo s={S} t={T} />,
   "escudo-susto": <Escudo s={S} t={T} cara="o" />,
   sobre: <SobreGala s={S} abre={0} />,

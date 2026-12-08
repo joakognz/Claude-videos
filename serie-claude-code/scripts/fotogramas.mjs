@@ -23,7 +23,7 @@ if (!fichero || !tiempos.length) {
 const ep = JSON.parse(fs.readFileSync(path.resolve(ROOT, fichero), "utf8"));
 // SIN_BLUR=1: revisa la composición sin motion blur (mucho más rápido)
 if (process.env.SIN_BLUR) delete ep.motion_blur;
-const salida = path.join(ROOT, "out", "fotogramas", `ep-${String(ep.episodio).padStart(2, "0")}`);
+const salida = path.join(ROOT, "out", "fotogramas", `ep-${String(ep.episodio).padStart(2, "0")}${ep.parte ? `-p${ep.parte}` : ""}`);
 fs.mkdirSync(salida, { recursive: true });
 const serveUrl = await bundle({ entryPoint: path.join(ROOT, "src/index.ts"), rspack: true });
 const browser = await openBrowser("chrome", { browserExecutable });
