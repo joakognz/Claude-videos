@@ -1,0 +1,29 @@
+Episodio dieciséis de cincuenta. Máster de Claude Code. Parte uno.
+
+Sales de ver una obra con cuatro notas en el móvil. Y por la noche, a montar el mismo presupuesto desde cero. Hoy lo convertimos en una skill.
+
+Negocio inventado: Reformas Altamira. Las notas: baño de seis metros, fuera bañera, plato de ducha, azulejo hasta el techo y mampara.
+
+Paso uno. La carpeta. En tu proyecto, crea una carpeta punto claude. Dentro, otra llamada skills. Dentro, presupuesto guion reforma. Y ahí, un archivo: SKILL punto M D.
+
+Así vale para ese proyecto. Si la quieres en todos, va en la carpeta punto claude de tu usuario. Excepción importante: esa personal no la leen las sesiones en la nube, porque no están en tu ordenador. Y si repites nombre, la personal manda sobre la del proyecto. Y si tu empresa reparte una, esa manda sobre las dos.
+
+Paso dos. La cabecera. Va entre dos líneas de tres guiones, y la primera tiene que ser la primera línea del archivo. Si no, Claude Code no la lee como cabecera. Dentro, sobre todo, la descripción.
+
+"Ayuda con presupuestos" es como decirle a un albañil "haz cosas". La buena dice qué hace y cuándo: "Crea presupuestos de reforma. Úsala cuando pegue notas de una visita de obra o pida un presupuesto". Lo importante, al principio: en la lista que ve Claude, un texto muy largo se recorta.
+
+En Claude Code, el nombre y la descripción no son obligatorios. Pero si vas a subir la skill a la app de Claude, ahí sí te exige los dos.
+
+Paso tres. Las instrucciones. Debajo de la cabecera, el orden fijo: cliente, partidas, plazos, qué no incluye y condiciones. Si falta un dato, que lo marque como pendiente. Y los importes, que no se los invente.
+
+¿Tienes una plantilla? Métela en la carpeta y nómbrala en SKILL punto M D, explicando para qué sirve. Si no la nombras, Claude puede no enterarse de que está.
+
+Paso cuatro. Pruébala. Pega las notas. Si encajan con la descripción, Claude puede usarla sin que se la nombres. Puede: no está garantizado. Para forzarlo, escribe una barra y el nombre de la carpeta.
+
+Otra excepción: si la cabecera lleva "disable model invocation" en true, Claude no la usará por su cuenta. Solo cuando la llames tú. Muy útil para cosas delicadas, como enviar algo.
+
+¿No aparece? Escribe barra reload skills.
+
+¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.
+
+En la parte dos, atajos para crearla y lo que puede salir mal. Sígueme para no perdértela.

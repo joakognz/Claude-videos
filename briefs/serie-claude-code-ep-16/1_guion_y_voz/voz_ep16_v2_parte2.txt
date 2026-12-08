@@ -1,0 +1,27 @@
+Episodio dieciséis de cincuenta. Máster de Claude Code. Parte dos.
+
+Ya tienes tu skill de presupuestos: carpeta, cabecera, instrucciones y prueba. Ahora, los atajos. Y después, el casco.
+
+¿Te da pereza escribirla? Tienes tres caminos. A mano. Pidiéndoselo a Claude: cuéntale cómo haces tus presupuestos y que te la redacte. O con skill creator, el complemento oficial de Anthropic. Se instala aparte, y además te ayuda a ponerla a prueba.
+
+Cinco reglas para que quede fina. Una tarea por skill. Descripción concreta. Un buen ejemplo dentro. Lo que nunca cambia, en una plantilla. Y menos de quinientas líneas. Ojo: es una recomendación, no un muro. Si te pasas, mueve el detalle a otros archivos.
+
+¿Cambias la skill a mitad de conversación? Lo que Claude ya cargó no se relee solo. Vuelve a llamarla y comprueba que usa la versión nueva.
+
+Y ahora, casco de seguridad.
+
+Una. En la skill no se guardan contraseñas ni datos de clientes. Una carpeta de proyecto se puede acabar compartiendo.
+
+Dos. Los datos que pegas en cada encargo salen de tu ordenador hacia Anthropic. En planes personales, Free, Pro o Max, si tienes activado ayudar a mejorar los modelos, se pueden usar para entrenar y se guardan cinco años. Si lo desactivas, treinta días. En planes de empresa, por defecto no se entrena con ellos. Excepción: lo que envíes como comentario con barra feedback se guarda cinco años. Mi consejo: pega solo lo necesario. Para presupuestar un baño no hace falta el D N I.
+
+Tres. Mira si la cabecera pone "allowed tools". Esas herramientas se usan sin pedirte permiso, en principio hasta tu siguiente mensaje. Excepciones: tus reglas de bloquear o preguntar siguen mandando, y tu empresa puede anularlo. Las que no estén en la lista siguen tus permisos de siempre. Para un presupuesto, no la pongas.
+
+Cuatro. Una skill puede llevar órdenes con un signo de exclamación que se ejecutan al cargarla, antes de que Claude lea el resultado. Pasan por controles de permisos, pero tú búscalas igual. Y si la skill no es tuya, abre todos sus archivos.
+
+Cinco. Aunque la escriba Claude, léela entera. Y revisa cada presupuesto antes de enviarlo. Que la skill ordene bien no significa que acierte. La firma es tuya.
+
+En resumen: crearla es fácil; saber qué hace y qué datos le das es lo que te protege. Reduce riesgos, no los borra.
+
+¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.
+
+En el siguiente episodio, la cara oscura: cómo te pueden atacar con una skill. Sígueme para no perdértelo.

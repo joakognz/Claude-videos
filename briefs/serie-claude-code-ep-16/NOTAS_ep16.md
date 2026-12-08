@@ -1,6 +1,6 @@
 # EP16 · Skills 2/3 · Cómo se crean
 
-**Estado:** guion v1 escrito (`1_guion_y_voz/voz_ep16.txt`), pendiente de que el usuario lo revise · **necesita tomas**. **Duración objetivo:** unos 2:40 (si no cabe, 2 partes).
+**Estado:** guion v2 en dos partes (`1_guion_y_voz/voz_ep16_v2_parte1.txt` y `_parte2.txt`; la v1 queda guardada), pendiente de que el usuario lo revise · **necesita tomas**. **Duración objetivo:** unos 2:40 (si no cabe, 2 partes).
 **Formato:** demo en pantalla con pasos numerados. Es el episodio más práctico de los tres de skills.
 
 ## Gancho
@@ -75,3 +75,10 @@ ordenan de otra manera.
 - platform.claude.com (best practices de Agent Skills): la descripción dice qué hace y cuándo usarla; plantillas y ejemplos.
 - El guion no usa «lo aprendemos juntos» (la skill de guiones lo prohíbe).
 - CTA: se mantiene el fijo («esquemas»); sigue pendiente ofrecer la plantilla de skill en su lugar.
+
+## Guion v2 · 8 dic 2026 (pedido: investigar al máximo y decir las excepciones)
+Dos partes. Comprobado en code.claude.com/docs/en/skills (nube y skills personales, prioridad por nombre, cabecera en la
+primera línea, recorte de la descripción, archivos de apoyo, `disable-model-invocation`, `/reload-skills`, recarga,
+`allowed-tools` y sus excepciones, órdenes `!`), code.claude.com/docs/en/data-usage (entrenamiento y conservación) y
+platform.claude.com (Agent Skills: nombre y descripción obligatorios fuera de Claude Code).
+Antes de grabar, repasar los plazos de datos: pueden cambiar.
