@@ -1,0 +1,2748 @@
+{
+ "fuente": "parakeet-tdt-0.6b-v3",
+ "duracion": 156.951,
+ "palabras": [
+  {
+   "texto": "Hay",
+   "inicio": 0.0,
+   "fin": 0.32,
+   "escena": "gancho"
+  },
+  {
+   "texto": "algo",
+   "inicio": 0.32,
+   "fin": 0.48,
+   "escena": "gancho"
+  },
+  {
+   "texto": "que",
+   "inicio": 0.48,
+   "fin": 0.64,
+   "escena": "gancho"
+  },
+  {
+   "texto": "le",
+   "inicio": 0.64,
+   "fin": 0.8,
+   "escena": "gancho"
+  },
+  {
+   "texto": "explicas",
+   "inicio": 0.8,
+   "fin": 1.2,
+   "escena": "gancho"
+  },
+  {
+   "texto": "a",
+   "inicio": 1.2,
+   "fin": 1.36,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Claude",
+   "inicio": 1.36,
+   "fin": 1.84,
+   "escena": "gancho"
+  },
+  {
+   "texto": "cada",
+   "inicio": 1.84,
+   "fin": 2.08,
+   "escena": "gancho"
+  },
+  {
+   "texto": "semana.",
+   "inicio": 2.08,
+   "fin": 2.52,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Lo",
+   "inicio": 2.69,
+   "fin": 2.96,
+   "escena": "gancho"
+  },
+  {
+   "texto": "mismo,",
+   "inicio": 2.96,
+   "fin": 3.5,
+   "escena": "gancho"
+  },
+  {
+   "texto": "con",
+   "inicio": 3.5,
+   "fin": 3.84,
+   "escena": "gancho"
+  },
+  {
+   "texto": "las",
+   "inicio": 3.84,
+   "fin": 4.0,
+   "escena": "gancho"
+  },
+  {
+   "texto": "mismas",
+   "inicio": 4.0,
+   "fin": 4.48,
+   "escena": "gancho"
+  },
+  {
+   "texto": "palabras.",
+   "inicio": 4.48,
+   "fin": 5.07,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 5.34,
+   "fin": 5.44,
+   "escena": "gancho"
+  },
+  {
+   "texto": "lo",
+   "inicio": 5.44,
+   "fin": 5.6,
+   "escena": "gancho"
+  },
+  {
+   "texto": "escribes",
+   "inicio": 5.6,
+   "fin": 6.16,
+   "escena": "gancho"
+  },
+  {
+   "texto": "una",
+   "inicio": 6.16,
+   "fin": 6.4,
+   "escena": "gancho"
+  },
+  {
+   "texto": "vez…",
+   "inicio": 6.4,
+   "fin": 6.63,
+   "escena": "gancho"
+  },
+  {
+   "texto": "y",
+   "inicio": 6.85,
+   "fin": 6.96,
+   "escena": "gancho"
+  },
+  {
+   "texto": "no",
+   "inicio": 6.96,
+   "fin": 7.2,
+   "escena": "gancho"
+  },
+  {
+   "texto": "vuelves",
+   "inicio": 7.2,
+   "fin": 7.68,
+   "escena": "gancho"
+  },
+  {
+   "texto": "a",
+   "inicio": 7.68,
+   "fin": 7.84,
+   "escena": "gancho"
+  },
+  {
+   "texto": "explicarlo",
+   "inicio": 7.84,
+   "fin": 8.56,
+   "escena": "gancho"
+  },
+  {
+   "texto": "nunca.",
+   "inicio": 8.56,
+   "fin": 8.97,
+   "escena": "gancho"
+  },
+  {
+   "texto": "Episodio",
+   "inicio": 9.31,
+   "fin": 9.92,
+   "escena": "intro"
+  },
+  {
+   "texto": "16",
+   "inicio": 9.92,
+   "fin": 10.64,
+   "escena": "intro"
+  },
+  {
+   "texto": "de",
+   "inicio": 10.64,
+   "fin": 10.8,
+   "escena": "intro"
+  },
+  {
+   "texto": "50.",
+   "inicio": 10.8,
+   "fin": 11.52,
+   "escena": "intro"
+  },
+  {
+   "texto": "Máster",
+   "inicio": 11.52,
+   "fin": 12.0,
+   "escena": "intro"
+  },
+  {
+   "texto": "de",
+   "inicio": 12.0,
+   "fin": 12.192,
+   "escena": "intro"
+  },
+  {
+   "texto": "Claude",
+   "inicio": 12.192,
+   "fin": 12.64,
+   "escena": "intro"
+  },
+  {
+   "texto": "Code.",
+   "inicio": 12.64,
+   "fin": 12.99,
+   "escena": "intro"
+  },
+  {
+   "texto": "Hoy",
+   "inicio": 13.16,
+   "fin": 13.36,
+   "escena": "hoy"
+  },
+  {
+   "texto": "creas",
+   "inicio": 13.36,
+   "fin": 13.76,
+   "escena": "hoy"
+  },
+  {
+   "texto": "tu",
+   "inicio": 13.76,
+   "fin": 13.92,
+   "escena": "hoy"
+  },
+  {
+   "texto": "primera",
+   "inicio": 13.92,
+   "fin": 14.24,
+   "escena": "hoy"
+  },
+  {
+   "texto": "skill",
+   "inicio": 14.24,
+   "fin": 14.72,
+   "escena": "hoy"
+  },
+  {
+   "texto": "en",
+   "inicio": 14.72,
+   "fin": 14.88,
+   "escena": "hoy"
+  },
+  {
+   "texto": "cuatro",
+   "inicio": 14.88,
+   "fin": 15.28,
+   "escena": "hoy"
+  },
+  {
+   "texto": "pasos.",
+   "inicio": 15.28,
+   "fin": 15.78,
+   "escena": "hoy"
+  },
+  {
+   "texto": "Vamos,",
+   "inicio": 15.97,
+   "fin": 16.4,
+   "escena": "hoy"
+  },
+  {
+   "texto": "dejarle",
+   "inicio": 16.4,
+   "fin": 17.04,
+   "escena": "hoy"
+  },
+  {
+   "texto": "la",
+   "inicio": 17.04,
+   "fin": 17.12,
+   "escena": "hoy"
+  },
+  {
+   "texto": "receta",
+   "inicio": 17.12,
+   "fin": 17.52,
+   "escena": "hoy"
+  },
+  {
+   "texto": "pegada",
+   "inicio": 17.52,
+   "fin": 17.92,
+   "escena": "hoy"
+  },
+  {
+   "texto": "en",
+   "inicio": 17.92,
+   "fin": 18.0,
+   "escena": "hoy"
+  },
+  {
+   "texto": "la",
+   "inicio": 18.0,
+   "fin": 18.16,
+   "escena": "hoy"
+  },
+  {
+   "texto": "nevera.",
+   "inicio": 18.16,
+   "fin": 18.53,
+   "escena": "hoy"
+  },
+  {
+   "texto": "Paso",
+   "inicio": 18.9,
+   "fin": 19.25,
+   "escena": "paso1"
+  },
+  {
+   "texto": "1.",
+   "inicio": 19.25,
+   "fin": 19.54,
+   "escena": "paso1"
+  },
+  {
+   "texto": "La",
+   "inicio": 19.81,
+   "fin": 19.97,
+   "escena": "paso1"
+  },
+  {
+   "texto": "carpeta.",
+   "inicio": 19.97,
+   "fin": 20.53,
+   "escena": "paso1"
+  },
+  {
+   "texto": "En",
+   "inicio": 20.8,
+   "fin": 20.93,
+   "escena": "paso1"
+  },
+  {
+   "texto": "tu",
+   "inicio": 20.93,
+   "fin": 21.09,
+   "escena": "paso1"
+  },
+  {
+   "texto": "proyecto,",
+   "inicio": 21.09,
+   "fin": 21.65,
+   "escena": "paso1"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 21.65,
+   "fin": 21.97,
+   "escena": "paso1"
+  },
+  {
+   "texto": "de",
+   "inicio": 21.97,
+   "fin": 22.05,
+   "escena": "paso1"
+  },
+  {
+   "texto": "la",
+   "inicio": 22.05,
+   "fin": 22.21,
+   "escena": "paso1"
+  },
+  {
+   "texto": "carpeta",
+   "inicio": 22.21,
+   "fin": 22.69,
+   "escena": "paso1"
+  },
+  {
+   "texto": ".claude,",
+   "inicio": 22.69,
+   "fin": 23.54,
+   "escena": "paso1"
+  },
+  {
+   "texto": "crea",
+   "inicio": 23.7,
+   "fin": 24.05,
+   "escena": "paso1"
+  },
+  {
+   "texto": "otra",
+   "inicio": 24.05,
+   "fin": 24.37,
+   "escena": "paso1"
+  },
+  {
+   "texto": "llamada",
+   "inicio": 24.37,
+   "fin": 24.93,
+   "escena": "paso1"
+  },
+  {
+   "texto": "skills.",
+   "inicio": 24.93,
+   "fin": 25.65,
+   "escena": "paso1"
+  },
+  {
+   "texto": "Y",
+   "inicio": 25.65,
+   "fin": 25.89,
+   "escena": "paso1"
+  },
+  {
+   "texto": "dentro,",
+   "inicio": 25.89,
+   "fin": 26.37,
+   "escena": "paso1"
+  },
+  {
+   "texto": "una",
+   "inicio": 26.37,
+   "fin": 26.61,
+   "escena": "paso1"
+  },
+  {
+   "texto": "con",
+   "inicio": 26.61,
+   "fin": 26.77,
+   "escena": "paso1"
+  },
+  {
+   "texto": "el",
+   "inicio": 26.77,
+   "fin": 26.93,
+   "escena": "paso1"
+  },
+  {
+   "texto": "nombre",
+   "inicio": 26.93,
+   "fin": 27.17,
+   "escena": "paso1"
+  },
+  {
+   "texto": "de",
+   "inicio": 27.17,
+   "fin": 27.33,
+   "escena": "paso1"
+  },
+  {
+   "texto": "tu",
+   "inicio": 27.33,
+   "fin": 27.49,
+   "escena": "paso1"
+  },
+  {
+   "texto": "tarea:",
+   "inicio": 27.49,
+   "fin": 29.17,
+   "escena": "paso1"
+  },
+  {
+   "texto": "fichas-producto,",
+   "inicio": 29.17,
+   "fin": 29.71,
+   "escena": "paso1"
+  },
+  {
+   "texto": "por",
+   "inicio": 29.71,
+   "fin": 29.89,
+   "escena": "paso1"
+  },
+  {
+   "texto": "ejemplo.",
+   "inicio": 29.89,
+   "fin": 30.37,
+   "escena": "paso1"
+  },
+  {
+   "texto": "Y",
+   "inicio": 30.37,
+   "fin": 30.61,
+   "escena": "paso1"
+  },
+  {
+   "texto": "ahí,",
+   "inicio": 30.61,
+   "fin": 30.93,
+   "escena": "paso1"
+  },
+  {
+   "texto": "un",
+   "inicio": 30.93,
+   "fin": 31.09,
+   "escena": "paso1"
+  },
+  {
+   "texto": "archivo:",
+   "inicio": 31.09,
+   "fin": 31.65,
+   "escena": "paso1"
+  },
+  {
+   "texto": "SKILL.md.",
+   "inicio": 31.81,
+   "fin": 33.37,
+   "escena": "paso1"
+  },
+  {
+   "texto": "Así",
+   "inicio": 33.57,
+   "fin": 33.92,
+   "escena": "paso1"
+  },
+  {
+   "texto": "sirve",
+   "inicio": 33.92,
+   "fin": 34.32,
+   "escena": "paso1"
+  },
+  {
+   "texto": "en",
+   "inicio": 34.32,
+   "fin": 34.48,
+   "escena": "paso1"
+  },
+  {
+   "texto": "ese",
+   "inicio": 34.48,
+   "fin": 34.64,
+   "escena": "paso1"
+  },
+  {
+   "texto": "proyecto.",
+   "inicio": 34.64,
+   "fin": 35.12,
+   "escena": "paso1"
+  },
+  {
+   "texto": "Para",
+   "inicio": 35.28,
+   "fin": 35.52,
+   "escena": "paso1"
+  },
+  {
+   "texto": "todos",
+   "inicio": 35.52,
+   "fin": 35.84,
+   "escena": "paso1"
+  },
+  {
+   "texto": "tus",
+   "inicio": 35.84,
+   "fin": 36.08,
+   "escena": "paso1"
+  },
+  {
+   "texto": "proyectos,",
+   "inicio": 36.08,
+   "fin": 36.72,
+   "escena": "paso1"
+  },
+  {
+   "texto": "en",
+   "inicio": 36.72,
+   "fin": 36.8,
+   "escena": "paso1"
+  },
+  {
+   "texto": "la",
+   "inicio": 36.8,
+   "fin": 36.96,
+   "escena": "paso1"
+  },
+  {
+   "texto": "carpeta",
+   "inicio": 36.96,
+   "fin": 37.728,
+   "escena": "paso1"
+  },
+  {
+   "texto": ".claude",
+   "inicio": 37.728,
+   "fin": 38.4,
+   "escena": "paso1"
+  },
+  {
+   "texto": "de",
+   "inicio": 38.4,
+   "fin": 38.56,
+   "escena": "paso1"
+  },
+  {
+   "texto": "tu",
+   "inicio": 38.56,
+   "fin": 38.72,
+   "escena": "paso1"
+  },
+  {
+   "texto": "usuario.",
+   "inicio": 38.72,
+   "fin": 39.25,
+   "escena": "paso1"
+  },
+  {
+   "texto": "Paso",
+   "inicio": 39.58,
+   "fin": 39.92,
+   "escena": "paso2"
+  },
+  {
+   "texto": "2.",
+   "inicio": 39.92,
+   "fin": 40.33,
+   "escena": "paso2"
+  },
+  {
+   "texto": "La",
+   "inicio": 40.56,
+   "fin": 40.72,
+   "escena": "paso2"
+  },
+  {
+   "texto": "descripción.",
+   "inicio": 40.72,
+   "fin": 41.46,
+   "escena": "paso2"
+  },
+  {
+   "texto": "Arriba,",
+   "inicio": 41.76,
+   "fin": 42.32,
+   "escena": "paso2"
+  },
+  {
+   "texto": "entre",
+   "inicio": 42.32,
+   "fin": 42.56,
+   "escena": "paso2"
+  },
+  {
+   "texto": "dos",
+   "inicio": 42.56,
+   "fin": 42.72,
+   "escena": "paso2"
+  },
+  {
+   "texto": "líneas",
+   "inicio": 42.72,
+   "fin": 43.12,
+   "escena": "paso2"
+  },
+  {
+   "texto": "de",
+   "inicio": 43.12,
+   "fin": 43.28,
+   "escena": "paso2"
+  },
+  {
+   "texto": "tres",
+   "inicio": 43.28,
+   "fin": 43.52,
+   "escena": "paso2"
+  },
+  {
+   "texto": "guiones,",
+   "inicio": 43.52,
+   "fin": 44.16,
+   "escena": "paso2"
+  },
+  {
+   "texto": "va",
+   "inicio": 44.16,
+   "fin": 44.32,
+   "escena": "paso2"
+  },
+  {
+   "texto": "la",
+   "inicio": 44.32,
+   "fin": 44.48,
+   "escena": "paso2"
+  },
+  {
+   "texto": "cabecera,",
+   "inicio": 44.48,
+   "fin": 45.1,
+   "escena": "paso2"
+  },
+  {
+   "texto": "con",
+   "inicio": 45.1,
+   "fin": 45.28,
+   "escena": "paso2"
+  },
+  {
+   "texto": "la",
+   "inicio": 45.28,
+   "fin": 45.44,
+   "escena": "paso2"
+  },
+  {
+   "texto": "frase",
+   "inicio": 45.44,
+   "fin": 45.76,
+   "escena": "paso2"
+  },
+  {
+   "texto": "que",
+   "inicio": 45.76,
+   "fin": 46.0,
+   "escena": "paso2"
+  },
+  {
+   "texto": "más",
+   "inicio": 46.0,
+   "fin": 46.32,
+   "escena": "paso2"
+  },
+  {
+   "texto": "importa:",
+   "inicio": 46.32,
+   "fin": 46.77,
+   "escena": "paso2"
+  },
+  {
+   "texto": "la",
+   "inicio": 46.96,
+   "fin": 47.2,
+   "escena": "paso2"
+  },
+  {
+   "texto": "descripción.",
+   "inicio": 47.2,
+   "fin": 47.91,
+   "escena": "paso2"
+  },
+  {
+   "texto": "Claude",
+   "inicio": 48.1,
+   "fin": 48.48,
+   "escena": "paso2"
+  },
+  {
+   "texto": "la",
+   "inicio": 48.48,
+   "fin": 48.64,
+   "escena": "paso2"
+  },
+  {
+   "texto": "lee",
+   "inicio": 48.64,
+   "fin": 49.04,
+   "escena": "paso2"
+  },
+  {
+   "texto": "siempre",
+   "inicio": 49.04,
+   "fin": 49.44,
+   "escena": "paso2"
+  },
+  {
+   "texto": "para",
+   "inicio": 49.44,
+   "fin": 49.6,
+   "escena": "paso2"
+  },
+  {
+   "texto": "decidir",
+   "inicio": 49.6,
+   "fin": 50.08,
+   "escena": "paso2"
+  },
+  {
+   "texto": "si",
+   "inicio": 50.08,
+   "fin": 50.24,
+   "escena": "paso2"
+  },
+  {
+   "texto": "usa",
+   "inicio": 50.24,
+   "fin": 50.56,
+   "escena": "paso2"
+  },
+  {
+   "texto": "tu",
+   "inicio": 50.56,
+   "fin": 50.72,
+   "escena": "paso2"
+  },
+  {
+   "texto": "skill.",
+   "inicio": 50.72,
+   "fin": 51.07,
+   "escena": "paso2"
+  },
+  {
+   "texto": "\"Ayuda",
+   "inicio": 51.24,
+   "fin": 51.71,
+   "escena": "paso2"
+  },
+  {
+   "texto": "con",
+   "inicio": 51.71,
+   "fin": 51.87,
+   "escena": "paso2"
+  },
+  {
+   "texto": "textos\"",
+   "inicio": 51.87,
+   "fin": 52.51,
+   "escena": "paso2"
+  },
+  {
+   "texto": "no",
+   "inicio": 52.51,
+   "fin": 52.67,
+   "escena": "paso2"
+  },
+  {
+   "texto": "le",
+   "inicio": 52.67,
+   "fin": 52.83,
+   "escena": "paso2"
+  },
+  {
+   "texto": "dice",
+   "inicio": 52.83,
+   "fin": 53.15,
+   "escena": "paso2"
+  },
+  {
+   "texto": "nada.",
+   "inicio": 53.15,
+   "fin": 53.38,
+   "escena": "paso2"
+  },
+  {
+   "texto": "\"Escribe",
+   "inicio": 53.56,
+   "fin": 54.11,
+   "escena": "paso2"
+  },
+  {
+   "texto": "fichas",
+   "inicio": 54.11,
+   "fin": 54.51,
+   "escena": "paso2"
+  },
+  {
+   "texto": "de",
+   "inicio": 54.51,
+   "fin": 54.59,
+   "escena": "paso2"
+  },
+  {
+   "texto": "producto.",
+   "inicio": 54.59,
+   "fin": 55.15,
+   "escena": "paso2"
+  },
+  {
+   "texto": "Úsala",
+   "inicio": 55.15,
+   "fin": 55.63,
+   "escena": "paso2"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 55.63,
+   "fin": 55.87,
+   "escena": "paso2"
+  },
+  {
+   "texto": "pegue",
+   "inicio": 55.87,
+   "fin": 56.27,
+   "escena": "paso2"
+  },
+  {
+   "texto": "los",
+   "inicio": 56.27,
+   "fin": 56.35,
+   "escena": "paso2"
+  },
+  {
+   "texto": "datos",
+   "inicio": 56.35,
+   "fin": 56.59,
+   "escena": "paso2"
+  },
+  {
+   "texto": "de",
+   "inicio": 56.59,
+   "fin": 56.75,
+   "escena": "paso2"
+  },
+  {
+   "texto": "un",
+   "inicio": 56.75,
+   "fin": 56.91,
+   "escena": "paso2"
+  },
+  {
+   "texto": "producto",
+   "inicio": 56.91,
+   "fin": 57.23,
+   "escena": "paso2"
+  },
+  {
+   "texto": "nuevo\",",
+   "inicio": 57.23,
+   "fin": 57.62,
+   "escena": "paso2"
+  },
+  {
+   "texto": "sí.",
+   "inicio": 57.79,
+   "fin": 58.09,
+   "escena": "paso2"
+  },
+  {
+   "texto": "Qué",
+   "inicio": 58.39,
+   "fin": 58.59,
+   "escena": "paso2"
+  },
+  {
+   "texto": "hace",
+   "inicio": 58.59,
+   "fin": 58.99,
+   "escena": "paso2"
+  },
+  {
+   "texto": "y",
+   "inicio": 58.99,
+   "fin": 59.23,
+   "escena": "paso2"
+  },
+  {
+   "texto": "cuándo.",
+   "inicio": 59.23,
+   "fin": 59.65,
+   "escena": "paso2"
+  },
+  {
+   "texto": "Ojo:",
+   "inicio": 59.86,
+   "fin": 60.22,
+   "escena": "paso2"
+  },
+  {
+   "texto": "esas",
+   "inicio": 60.36,
+   "fin": 60.67,
+   "escena": "paso2"
+  },
+  {
+   "texto": "tres",
+   "inicio": 60.67,
+   "fin": 60.91,
+   "escena": "paso2"
+  },
+  {
+   "texto": "rayas",
+   "inicio": 60.91,
+   "fin": 61.39,
+   "escena": "paso2"
+  },
+  {
+   "texto": "tienen",
+   "inicio": 61.39,
+   "fin": 61.71,
+   "escena": "paso2"
+  },
+  {
+   "texto": "que",
+   "inicio": 61.71,
+   "fin": 61.87,
+   "escena": "paso2"
+  },
+  {
+   "texto": "ser",
+   "inicio": 61.87,
+   "fin": 62.11,
+   "escena": "paso2"
+  },
+  {
+   "texto": "la",
+   "inicio": 62.11,
+   "fin": 62.27,
+   "escena": "paso2"
+  },
+  {
+   "texto": "primera",
+   "inicio": 62.27,
+   "fin": 62.59,
+   "escena": "paso2"
+  },
+  {
+   "texto": "línea",
+   "inicio": 62.59,
+   "fin": 62.91,
+   "escena": "paso2"
+  },
+  {
+   "texto": "del",
+   "inicio": 62.91,
+   "fin": 63.15,
+   "escena": "paso2"
+  },
+  {
+   "texto": "archivo.",
+   "inicio": 63.15,
+   "fin": 63.56,
+   "escena": "paso2"
+  },
+  {
+   "texto": "Si",
+   "inicio": 63.71,
+   "fin": 63.87,
+   "escena": "paso2"
+  },
+  {
+   "texto": "no,",
+   "inicio": 63.87,
+   "fin": 64.03,
+   "escena": "paso2"
+  },
+  {
+   "texto": "Claude",
+   "inicio": 64.03,
+   "fin": 64.59,
+   "escena": "paso2"
+  },
+  {
+   "texto": "no",
+   "inicio": 64.59,
+   "fin": 64.75,
+   "escena": "paso2"
+  },
+  {
+   "texto": "lee",
+   "inicio": 64.75,
+   "fin": 65.07,
+   "escena": "paso2"
+  },
+  {
+   "texto": "la",
+   "inicio": 65.07,
+   "fin": 65.15,
+   "escena": "paso2"
+  },
+  {
+   "texto": "cabecera.",
+   "inicio": 65.15,
+   "fin": 65.64,
+   "escena": "paso2"
+  },
+  {
+   "texto": "Paso",
+   "inicio": 65.98,
+   "fin": 66.35,
+   "escena": "paso3"
+  },
+  {
+   "texto": "3.",
+   "inicio": 66.35,
+   "fin": 66.76,
+   "escena": "paso3"
+  },
+  {
+   "texto": "Las",
+   "inicio": 66.99,
+   "fin": 67.23,
+   "escena": "paso3"
+  },
+  {
+   "texto": "instrucciones.",
+   "inicio": 67.23,
+   "fin": 68.11,
+   "escena": "paso3"
+  },
+  {
+   "texto": "Debajo,",
+   "inicio": 68.28,
+   "fin": 68.91,
+   "escena": "paso3"
+  },
+  {
+   "texto": "escribe",
+   "inicio": 68.91,
+   "fin": 69.47,
+   "escena": "paso3"
+  },
+  {
+   "texto": "cómo",
+   "inicio": 69.47,
+   "fin": 69.71,
+   "escena": "paso3"
+  },
+  {
+   "texto": "lo",
+   "inicio": 69.71,
+   "fin": 69.87,
+   "escena": "paso3"
+  },
+  {
+   "texto": "haces",
+   "inicio": 69.87,
+   "fin": 70.19,
+   "escena": "paso3"
+  },
+  {
+   "texto": "tú,",
+   "inicio": 70.19,
+   "fin": 70.42,
+   "escena": "paso3"
+  },
+  {
+   "texto": "como",
+   "inicio": 70.56,
+   "fin": 70.75,
+   "escena": "paso3"
+  },
+  {
+   "texto": "si",
+   "inicio": 70.75,
+   "fin": 70.91,
+   "escena": "paso3"
+  },
+  {
+   "texto": "se",
+   "inicio": 70.91,
+   "fin": 70.99,
+   "escena": "paso3"
+  },
+  {
+   "texto": "lo",
+   "inicio": 70.99,
+   "fin": 71.15,
+   "escena": "paso3"
+  },
+  {
+   "texto": "explicaras",
+   "inicio": 71.15,
+   "fin": 71.71,
+   "escena": "paso3"
+  },
+  {
+   "texto": "a",
+   "inicio": 71.71,
+   "fin": 71.79,
+   "escena": "paso3"
+  },
+  {
+   "texto": "alguien",
+   "inicio": 71.79,
+   "fin": 72.11,
+   "escena": "paso3"
+  },
+  {
+   "texto": "nuevo.",
+   "inicio": 72.11,
+   "fin": 72.41,
+   "escena": "paso3"
+  },
+  {
+   "texto": "El",
+   "inicio": 72.59,
+   "fin": 72.75,
+   "escena": "paso3"
+  },
+  {
+   "texto": "orden,",
+   "inicio": 72.75,
+   "fin": 73.31,
+   "escena": "paso3"
+  },
+  {
+   "texto": "el",
+   "inicio": 73.31,
+   "fin": 73.55,
+   "escena": "paso3"
+  },
+  {
+   "texto": "tono,",
+   "inicio": 73.55,
+   "fin": 74.03,
+   "escena": "paso3"
+  },
+  {
+   "texto": "lo",
+   "inicio": 74.03,
+   "fin": 74.27,
+   "escena": "paso3"
+  },
+  {
+   "texto": "que",
+   "inicio": 74.27,
+   "fin": 74.43,
+   "escena": "paso3"
+  },
+  {
+   "texto": "nunca",
+   "inicio": 74.43,
+   "fin": 74.75,
+   "escena": "paso3"
+  },
+  {
+   "texto": "puede",
+   "inicio": 74.75,
+   "fin": 75.07,
+   "escena": "paso3"
+  },
+  {
+   "texto": "faltar",
+   "inicio": 75.07,
+   "fin": 75.47,
+   "escena": "paso3"
+  },
+  {
+   "texto": "y",
+   "inicio": 75.47,
+   "fin": 75.71,
+   "escena": "paso3"
+  },
+  {
+   "texto": "lo",
+   "inicio": 75.71,
+   "fin": 75.87,
+   "escena": "paso3"
+  },
+  {
+   "texto": "que",
+   "inicio": 75.87,
+   "fin": 76.03,
+   "escena": "paso3"
+  },
+  {
+   "texto": "no",
+   "inicio": 76.03,
+   "fin": 76.19,
+   "escena": "paso3"
+  },
+  {
+   "texto": "se",
+   "inicio": 76.19,
+   "fin": 76.35,
+   "escena": "paso3"
+  },
+  {
+   "texto": "puede",
+   "inicio": 76.35,
+   "fin": 76.67,
+   "escena": "paso3"
+  },
+  {
+   "texto": "inventar.",
+   "inicio": 76.67,
+   "fin": 77.22,
+   "escena": "paso3"
+  },
+  {
+   "texto": "Sirve",
+   "inicio": 77.39,
+   "fin": 77.79,
+   "escena": "paso3"
+  },
+  {
+   "texto": "igual",
+   "inicio": 77.79,
+   "fin": 78.11,
+   "escena": "paso3"
+  },
+  {
+   "texto": "para",
+   "inicio": 78.11,
+   "fin": 78.27,
+   "escena": "paso3"
+  },
+  {
+   "texto": "un",
+   "inicio": 78.27,
+   "fin": 78.43,
+   "escena": "paso3"
+  },
+  {
+   "texto": "presupuesto,",
+   "inicio": 78.43,
+   "fin": 79.15,
+   "escena": "paso3"
+  },
+  {
+   "texto": "la",
+   "inicio": 79.15,
+   "fin": 79.31,
+   "escena": "paso3"
+  },
+  {
+   "texto": "respuesta",
+   "inicio": 79.31,
+   "fin": 79.79,
+   "escena": "paso3"
+  },
+  {
+   "texto": "a",
+   "inicio": 79.79,
+   "fin": 79.87,
+   "escena": "paso3"
+  },
+  {
+   "texto": "una",
+   "inicio": 79.87,
+   "fin": 80.11,
+   "escena": "paso3"
+  },
+  {
+   "texto": "reseña",
+   "inicio": 80.11,
+   "fin": 80.59,
+   "escena": "paso3"
+  },
+  {
+   "texto": "o",
+   "inicio": 80.59,
+   "fin": 80.75,
+   "escena": "paso3"
+  },
+  {
+   "texto": "el",
+   "inicio": 80.75,
+   "fin": 80.91,
+   "escena": "paso3"
+  },
+  {
+   "texto": "recordatorio",
+   "inicio": 80.91,
+   "fin": 81.63,
+   "escena": "paso3"
+  },
+  {
+   "texto": "de",
+   "inicio": 81.63,
+   "fin": 81.71,
+   "escena": "paso3"
+  },
+  {
+   "texto": "una",
+   "inicio": 81.71,
+   "fin": 81.95,
+   "escena": "paso3"
+  },
+  {
+   "texto": "cita.",
+   "inicio": 81.95,
+   "fin": 82.31,
+   "escena": "paso3"
+  },
+  {
+   "texto": "Un",
+   "inicio": 82.45,
+   "fin": 82.59,
+   "escena": "paso3"
+  },
+  {
+   "texto": "buen",
+   "inicio": 82.59,
+   "fin": 82.83,
+   "escena": "paso3"
+  },
+  {
+   "texto": "ejemplo",
+   "inicio": 82.83,
+   "fin": 83.23,
+   "escena": "paso3"
+  },
+  {
+   "texto": "dentro",
+   "inicio": 83.23,
+   "fin": 83.71,
+   "escena": "paso3"
+  },
+  {
+   "texto": "vale",
+   "inicio": 83.71,
+   "fin": 84.03,
+   "escena": "paso3"
+  },
+  {
+   "texto": "más",
+   "inicio": 84.03,
+   "fin": 84.19,
+   "escena": "paso3"
+  },
+  {
+   "texto": "que",
+   "inicio": 84.19,
+   "fin": 84.439,
+   "escena": "paso3"
+  },
+  {
+   "texto": "diez",
+   "inicio": 84.439,
+   "fin": 84.75,
+   "escena": "paso3"
+  },
+  {
+   "texto": "reglas.",
+   "inicio": 84.75,
+   "fin": 85.28,
+   "escena": "paso3"
+  },
+  {
+   "texto": "¿Tienes",
+   "inicio": 85.47,
+   "fin": 85.83,
+   "escena": "paso3"
+  },
+  {
+   "texto": "una",
+   "inicio": 85.83,
+   "fin": 85.99,
+   "escena": "paso3"
+  },
+  {
+   "texto": "plantilla?",
+   "inicio": 85.99,
+   "fin": 86.55,
+   "escena": "paso3"
+  },
+  {
+   "texto": "Métela",
+   "inicio": 86.55,
+   "fin": 87.11,
+   "escena": "paso3"
+  },
+  {
+   "texto": "en",
+   "inicio": 87.11,
+   "fin": 87.19,
+   "escena": "paso3"
+  },
+  {
+   "texto": "la",
+   "inicio": 87.19,
+   "fin": 87.27,
+   "escena": "paso3"
+  },
+  {
+   "texto": "carpeta",
+   "inicio": 87.27,
+   "fin": 87.67,
+   "escena": "paso3"
+  },
+  {
+   "texto": "y",
+   "inicio": 87.67,
+   "fin": 87.83,
+   "escena": "paso3"
+  },
+  {
+   "texto": "nómbrala",
+   "inicio": 87.83,
+   "fin": 88.47,
+   "escena": "paso3"
+  },
+  {
+   "texto": "en",
+   "inicio": 88.47,
+   "fin": 88.55,
+   "escena": "paso3"
+  },
+  {
+   "texto": "el",
+   "inicio": 88.55,
+   "fin": 88.63,
+   "escena": "paso3"
+  },
+  {
+   "texto": "archivo,",
+   "inicio": 88.63,
+   "fin": 89.11,
+   "escena": "paso3"
+  },
+  {
+   "texto": "o",
+   "inicio": 89.11,
+   "fin": 89.27,
+   "escena": "paso3"
+  },
+  {
+   "texto": "Claude",
+   "inicio": 89.27,
+   "fin": 89.75,
+   "escena": "paso3"
+  },
+  {
+   "texto": "puede",
+   "inicio": 89.75,
+   "fin": 90.07,
+   "escena": "paso3"
+  },
+  {
+   "texto": "no",
+   "inicio": 90.07,
+   "fin": 90.23,
+   "escena": "paso3"
+  },
+  {
+   "texto": "saber",
+   "inicio": 90.23,
+   "fin": 90.47,
+   "escena": "paso3"
+  },
+  {
+   "texto": "que",
+   "inicio": 90.47,
+   "fin": 90.63,
+   "escena": "paso3"
+  },
+  {
+   "texto": "existe.",
+   "inicio": 90.63,
+   "fin": 91.06,
+   "escena": "paso3"
+  },
+  {
+   "texto": "Paso",
+   "inicio": 91.43,
+   "fin": 91.75,
+   "escena": "paso4"
+  },
+  {
+   "texto": "4.",
+   "inicio": 91.75,
+   "fin": 92.23,
+   "escena": "paso4"
+  },
+  {
+   "texto": "Pruébala.",
+   "inicio": 92.41,
+   "fin": 93.01,
+   "escena": "paso4"
+  },
+  {
+   "texto": "Si",
+   "inicio": 93.28,
+   "fin": 93.35,
+   "escena": "paso4"
+  },
+  {
+   "texto": "tus",
+   "inicio": 93.35,
+   "fin": 93.59,
+   "escena": "paso4"
+  },
+  {
+   "texto": "datos",
+   "inicio": 93.59,
+   "fin": 93.91,
+   "escena": "paso4"
+  },
+  {
+   "texto": "encajan",
+   "inicio": 93.91,
+   "fin": 94.47,
+   "escena": "paso4"
+  },
+  {
+   "texto": "con",
+   "inicio": 94.47,
+   "fin": 94.55,
+   "escena": "paso4"
+  },
+  {
+   "texto": "la",
+   "inicio": 94.55,
+   "fin": 94.71,
+   "escena": "paso4"
+  },
+  {
+   "texto": "descripción,",
+   "inicio": 94.71,
+   "fin": 95.27,
+   "escena": "paso4"
+  },
+  {
+   "texto": "Claude",
+   "inicio": 95.27,
+   "fin": 95.83,
+   "escena": "paso4"
+  },
+  {
+   "texto": "puede",
+   "inicio": 95.83,
+   "fin": 96.07,
+   "escena": "paso4"
+  },
+  {
+   "texto": "usarla",
+   "inicio": 96.07,
+   "fin": 96.47,
+   "escena": "paso4"
+  },
+  {
+   "texto": "solo.",
+   "inicio": 96.47,
+   "fin": 96.8,
+   "escena": "paso4"
+  },
+  {
+   "texto": "Si",
+   "inicio": 96.95,
+   "fin": 97.11,
+   "escena": "paso4"
+  },
+  {
+   "texto": "no,",
+   "inicio": 97.11,
+   "fin": 97.35,
+   "escena": "paso4"
+  },
+  {
+   "texto": "llámala",
+   "inicio": 97.35,
+   "fin": 97.99,
+   "escena": "paso4"
+  },
+  {
+   "texto": "tú:",
+   "inicio": 97.99,
+   "fin": 98.35,
+   "escena": "paso4"
+  },
+  {
+   "texto": "barra",
+   "inicio": 98.35,
+   "fin": 98.83,
+   "escena": "paso4"
+  },
+  {
+   "texto": "y",
+   "inicio": 98.83,
+   "fin": 98.99,
+   "escena": "paso4"
+  },
+  {
+   "texto": "su",
+   "inicio": 98.99,
+   "fin": 99.15,
+   "escena": "paso4"
+  },
+  {
+   "texto": "nombre.",
+   "inicio": 99.15,
+   "fin": 99.55,
+   "escena": "paso4"
+  },
+  {
+   "texto": "Y",
+   "inicio": 99.55,
+   "fin": 99.71,
+   "escena": "paso4"
+  },
+  {
+   "texto": "si",
+   "inicio": 99.71,
+   "fin": 99.87,
+   "escena": "paso4"
+  },
+  {
+   "texto": "hace",
+   "inicio": 99.87,
+   "fin": 100.11,
+   "escena": "paso4"
+  },
+  {
+   "texto": "algo",
+   "inicio": 100.11,
+   "fin": 100.35,
+   "escena": "paso4"
+  },
+  {
+   "texto": "delicado,",
+   "inicio": 100.35,
+   "fin": 100.91,
+   "escena": "paso4"
+  },
+  {
+   "texto": "como",
+   "inicio": 100.91,
+   "fin": 101.15,
+   "escena": "paso4"
+  },
+  {
+   "texto": "enviar",
+   "inicio": 101.15,
+   "fin": 101.55,
+   "escena": "paso4"
+  },
+  {
+   "texto": "un",
+   "inicio": 101.55,
+   "fin": 101.71,
+   "escena": "paso4"
+  },
+  {
+   "texto": "correo,",
+   "inicio": 101.71,
+   "fin": 102.19,
+   "escena": "paso4"
+  },
+  {
+   "texto": "haz",
+   "inicio": 102.19,
+   "fin": 102.43,
+   "escena": "paso4"
+  },
+  {
+   "texto": "que",
+   "inicio": 102.43,
+   "fin": 102.67,
+   "escena": "paso4"
+  },
+  {
+   "texto": "solo",
+   "inicio": 102.67,
+   "fin": 102.91,
+   "escena": "paso4"
+  },
+  {
+   "texto": "funcione",
+   "inicio": 102.91,
+   "fin": 103.39,
+   "escena": "paso4"
+  },
+  {
+   "texto": "cuando",
+   "inicio": 103.39,
+   "fin": 103.55,
+   "escena": "paso4"
+  },
+  {
+   "texto": "la",
+   "inicio": 103.55,
+   "fin": 103.71,
+   "escena": "paso4"
+  },
+  {
+   "texto": "llames",
+   "inicio": 103.71,
+   "fin": 104.11,
+   "escena": "paso4"
+  },
+  {
+   "texto": "tú.",
+   "inicio": 104.11,
+   "fin": 104.27,
+   "escena": "paso4"
+  },
+  {
+   "texto": "¿Pereza",
+   "inicio": 104.27,
+   "fin": 104.99,
+   "escena": "atajo"
+  },
+  {
+   "texto": "de",
+   "inicio": 104.99,
+   "fin": 105.07,
+   "escena": "atajo"
+  },
+  {
+   "texto": "escribirla?",
+   "inicio": 105.07,
+   "fin": 105.71,
+   "escena": "atajo"
+  },
+  {
+   "texto": "Cuéntale",
+   "inicio": 105.71,
+   "fin": 106.19,
+   "escena": "atajo"
+  },
+  {
+   "texto": "a",
+   "inicio": 106.19,
+   "fin": 106.27,
+   "escena": "atajo"
+  },
+  {
+   "texto": "Claude",
+   "inicio": 106.27,
+   "fin": 106.75,
+   "escena": "atajo"
+  },
+  {
+   "texto": "cómo",
+   "inicio": 106.75,
+   "fin": 106.91,
+   "escena": "atajo"
+  },
+  {
+   "texto": "lo",
+   "inicio": 106.91,
+   "fin": 106.99,
+   "escena": "atajo"
+  },
+  {
+   "texto": "haces",
+   "inicio": 106.99,
+   "fin": 107.31,
+   "escena": "atajo"
+  },
+  {
+   "texto": "y",
+   "inicio": 107.31,
+   "fin": 107.47,
+   "escena": "atajo"
+  },
+  {
+   "texto": "que",
+   "inicio": 107.47,
+   "fin": 107.63,
+   "escena": "atajo"
+  },
+  {
+   "texto": "te",
+   "inicio": 107.63,
+   "fin": 107.71,
+   "escena": "atajo"
+  },
+  {
+   "texto": "la",
+   "inicio": 107.71,
+   "fin": 107.87,
+   "escena": "atajo"
+  },
+  {
+   "texto": "redacte.",
+   "inicio": 107.87,
+   "fin": 108.43,
+   "escena": "atajo"
+  },
+  {
+   "texto": "O",
+   "inicio": 108.43,
+   "fin": 108.59,
+   "escena": "atajo"
+  },
+  {
+   "texto": "usa",
+   "inicio": 108.59,
+   "fin": 108.91,
+   "escena": "atajo"
+  },
+  {
+   "texto": "skill",
+   "inicio": 108.91,
+   "fin": 109.31,
+   "escena": "atajo"
+  },
+  {
+   "texto": "creator,",
+   "inicio": 109.31,
+   "fin": 110.03,
+   "escena": "atajo"
+  },
+  {
+   "texto": "el",
+   "inicio": 110.03,
+   "fin": 110.19,
+   "escena": "atajo"
+  },
+  {
+   "texto": "complemento",
+   "inicio": 110.19,
+   "fin": 110.59,
+   "escena": "atajo"
+  },
+  {
+   "texto": "oficial",
+   "inicio": 110.59,
+   "fin": 110.91,
+   "escena": "atajo"
+  },
+  {
+   "texto": "de",
+   "inicio": 110.91,
+   "fin": 111.07,
+   "escena": "atajo"
+  },
+  {
+   "texto": "Anthropic,",
+   "inicio": 111.07,
+   "fin": 111.79,
+   "escena": "atajo"
+  },
+  {
+   "texto": "que",
+   "inicio": 111.79,
+   "fin": 111.95,
+   "escena": "atajo"
+  },
+  {
+   "texto": "además",
+   "inicio": 111.95,
+   "fin": 112.27,
+   "escena": "atajo"
+  },
+  {
+   "texto": "la",
+   "inicio": 112.27,
+   "fin": 112.43,
+   "escena": "atajo"
+  },
+  {
+   "texto": "pone",
+   "inicio": 112.43,
+   "fin": 112.75,
+   "escena": "atajo"
+  },
+  {
+   "texto": "a",
+   "inicio": 112.75,
+   "fin": 112.83,
+   "escena": "atajo"
+  },
+  {
+   "texto": "prueba.",
+   "inicio": 112.83,
+   "fin": 113.27,
+   "escena": "atajo"
+  },
+  {
+   "texto": "Yo",
+   "inicio": 113.27,
+   "fin": 113.51,
+   "escena": "atajo"
+  },
+  {
+   "texto": "tengo",
+   "inicio": 113.51,
+   "fin": 113.83,
+   "escena": "atajo"
+  },
+  {
+   "texto": "una",
+   "inicio": 113.83,
+   "fin": 114.07,
+   "escena": "atajo"
+  },
+  {
+   "texto": "para",
+   "inicio": 114.07,
+   "fin": 114.31,
+   "escena": "atajo"
+  },
+  {
+   "texto": "cada",
+   "inicio": 114.31,
+   "fin": 114.55,
+   "escena": "atajo"
+  },
+  {
+   "texto": "pieza",
+   "inicio": 114.55,
+   "fin": 114.95,
+   "escena": "atajo"
+  },
+  {
+   "texto": "de",
+   "inicio": 114.95,
+   "fin": 115.11,
+   "escena": "atajo"
+  },
+  {
+   "texto": "esta",
+   "inicio": 115.11,
+   "fin": 115.27,
+   "escena": "atajo"
+  },
+  {
+   "texto": "serie:",
+   "inicio": 115.27,
+   "fin": 115.75,
+   "escena": "atajo"
+  },
+  {
+   "texto": "el",
+   "inicio": 115.75,
+   "fin": 115.91,
+   "escena": "atajo"
+  },
+  {
+   "texto": "guion,",
+   "inicio": 115.91,
+   "fin": 116.55,
+   "escena": "atajo"
+  },
+  {
+   "texto": "el",
+   "inicio": 116.55,
+   "fin": 116.71,
+   "escena": "atajo"
+  },
+  {
+   "texto": "montaje",
+   "inicio": 116.71,
+   "fin": 117.27,
+   "escena": "atajo"
+  },
+  {
+   "texto": "y",
+   "inicio": 117.27,
+   "fin": 117.43,
+   "escena": "atajo"
+  },
+  {
+   "texto": "la",
+   "inicio": 117.43,
+   "fin": 117.59,
+   "escena": "atajo"
+  },
+  {
+   "texto": "descripción.",
+   "inicio": 117.59,
+   "fin": 118.24,
+   "escena": "atajo"
+  },
+  {
+   "texto": "Y",
+   "inicio": 118.49,
+   "fin": 118.63,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "ahora,",
+   "inicio": 118.63,
+   "fin": 119.11,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "gafas",
+   "inicio": 119.11,
+   "fin": 119.67,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "de",
+   "inicio": 119.67,
+   "fin": 119.83,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "seguridad.",
+   "inicio": 119.83,
+   "fin": 120.42,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "Uno:",
+   "inicio": 120.801,
+   "fin": 121.03,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "nada",
+   "inicio": 121.19,
+   "fin": 121.51,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "de",
+   "inicio": 121.51,
+   "fin": 121.67,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "contraseñas",
+   "inicio": 121.67,
+   "fin": 122.39,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "ni",
+   "inicio": 122.39,
+   "fin": 122.63,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "datos",
+   "inicio": 122.63,
+   "fin": 122.95,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "de",
+   "inicio": 122.95,
+   "fin": 123.03,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "clientes",
+   "inicio": 123.03,
+   "fin": 123.51,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "dentro.",
+   "inicio": 123.51,
+   "fin": 123.89,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "Esa",
+   "inicio": 124.02,
+   "fin": 124.23,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "carpeta",
+   "inicio": 124.23,
+   "fin": 124.79,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "se",
+   "inicio": 124.79,
+   "fin": 124.95,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "puede",
+   "inicio": 124.95,
+   "fin": 125.19,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "acabar",
+   "inicio": 125.19,
+   "fin": 125.59,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "compartiendo.",
+   "inicio": 125.59,
+   "fin": 126.23,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "Dos:",
+   "inicio": 126.63,
+   "fin": 126.95,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "si",
+   "inicio": 126.95,
+   "fin": 127.11,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "en",
+   "inicio": 127.11,
+   "fin": 127.27,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "la",
+   "inicio": 127.27,
+   "fin": 127.35,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "cabecera",
+   "inicio": 127.35,
+   "fin": 127.904,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "ves",
+   "inicio": 127.904,
+   "fin": 128.15,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "allowed",
+   "inicio": 128.15,
+   "fin": 128.71,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "tools,",
+   "inicio": 128.71,
+   "fin": 129.25,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "esas",
+   "inicio": 129.25,
+   "fin": 129.59,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "herramientas",
+   "inicio": 129.59,
+   "fin": 130.07,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "se",
+   "inicio": 130.07,
+   "fin": 130.23,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "usan",
+   "inicio": 130.23,
+   "fin": 130.63,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "sin",
+   "inicio": 130.63,
+   "fin": 130.79,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "pedirte",
+   "inicio": 130.79,
+   "fin": 131.27,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "permiso",
+   "inicio": 131.27,
+   "fin": 131.75,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "mientras",
+   "inicio": 131.75,
+   "fin": 132.07,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "trabaja.",
+   "inicio": 132.07,
+   "fin": 132.51,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "Tres:",
+   "inicio": 132.716,
+   "fin": 133.12,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "aunque",
+   "inicio": 133.12,
+   "fin": 133.44,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "te",
+   "inicio": 133.44,
+   "fin": 133.6,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "la",
+   "inicio": 133.6,
+   "fin": 133.76,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "escriba",
+   "inicio": 133.76,
+   "fin": 134.16,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "Claude,",
+   "inicio": 134.16,
+   "fin": 134.56,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "léela",
+   "inicio": 134.56,
+   "fin": 135.12,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "entera.",
+   "inicio": 135.12,
+   "fin": 135.68,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "La",
+   "inicio": 135.68,
+   "fin": 135.84,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "firma",
+   "inicio": 135.84,
+   "fin": 136.24,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "sigue",
+   "inicio": 136.24,
+   "fin": 136.56,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "siendo",
+   "inicio": 136.56,
+   "fin": 136.88,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "tuya.",
+   "inicio": 136.88,
+   "fin": 137.25,
+   "escena": "seguridad"
+  },
+  {
+   "texto": "En",
+   "inicio": 137.48,
+   "fin": 137.6,
+   "escena": "resumen"
+  },
+  {
+   "texto": "resumen:",
+   "inicio": 137.6,
+   "fin": 138.18,
+   "escena": "resumen"
+  },
+  {
+   "texto": "carpeta,",
+   "inicio": 138.33,
+   "fin": 139.12,
+   "escena": "resumen"
+  },
+  {
+   "texto": "descripción,",
+   "inicio": 139.12,
+   "fin": 140.0,
+   "escena": "resumen"
+  },
+  {
+   "texto": "instrucciones",
+   "inicio": 140.0,
+   "fin": 140.8,
+   "escena": "resumen"
+  },
+  {
+   "texto": "y",
+   "inicio": 140.8,
+   "fin": 141.04,
+   "escena": "resumen"
+  },
+  {
+   "texto": "prueba.",
+   "inicio": 141.04,
+   "fin": 141.5,
+   "escena": "resumen"
+  },
+  {
+   "texto": "Lo",
+   "inicio": 141.62,
+   "fin": 141.84,
+   "escena": "resumen"
+  },
+  {
+   "texto": "explicas",
+   "inicio": 141.84,
+   "fin": 142.4,
+   "escena": "resumen"
+  },
+  {
+   "texto": "una",
+   "inicio": 142.4,
+   "fin": 142.64,
+   "escena": "resumen"
+  },
+  {
+   "texto": "vez",
+   "inicio": 142.64,
+   "fin": 142.88,
+   "escena": "resumen"
+  },
+  {
+   "texto": "y",
+   "inicio": 142.88,
+   "fin": 143.04,
+   "escena": "resumen"
+  },
+  {
+   "texto": "lo",
+   "inicio": 143.04,
+   "fin": 143.2,
+   "escena": "resumen"
+  },
+  {
+   "texto": "hace",
+   "inicio": 143.2,
+   "fin": 143.6,
+   "escena": "resumen"
+  },
+  {
+   "texto": "siempre",
+   "inicio": 143.6,
+   "fin": 144.0,
+   "escena": "resumen"
+  },
+  {
+   "texto": "igual.",
+   "inicio": 144.0,
+   "fin": 144.34,
+   "escena": "resumen"
+  },
+  {
+   "texto": "¿Quieres",
+   "inicio": 144.48,
+   "fin": 145.04,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "los",
+   "inicio": 145.04,
+   "fin": 145.2,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "esquemas",
+   "inicio": 145.2,
+   "fin": 145.68,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "de",
+   "inicio": 145.68,
+   "fin": 145.84,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "este",
+   "inicio": 145.84,
+   "fin": 146.0,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "episodio?",
+   "inicio": 146.0,
+   "fin": 146.57,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "Comenta",
+   "inicio": 146.7,
+   "fin": 147.31,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "AUDITORIA",
+   "inicio": 147.31,
+   "fin": 148.03,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "y",
+   "inicio": 148.03,
+   "fin": 148.11,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "te",
+   "inicio": 148.11,
+   "fin": 148.27,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "respondo",
+   "inicio": 148.27,
+   "fin": 148.75,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "con",
+   "inicio": 148.75,
+   "fin": 148.83,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "el",
+   "inicio": 148.83,
+   "fin": 148.99,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "enlace.",
+   "inicio": 148.99,
+   "fin": 149.46,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "Lo",
+   "inicio": 149.63,
+   "fin": 149.79,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "tienes",
+   "inicio": 149.79,
+   "fin": 150.11,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "siempre",
+   "inicio": 150.11,
+   "fin": 150.43,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "en",
+   "inicio": 150.43,
+   "fin": 150.51,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "el",
+   "inicio": 150.51,
+   "fin": 150.67,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "link",
+   "inicio": 150.67,
+   "fin": 150.91,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "de",
+   "inicio": 150.91,
+   "fin": 150.99,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "mi",
+   "inicio": 150.99,
+   "fin": 151.15,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "bio.",
+   "inicio": 151.15,
+   "fin": 151.55,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "Y",
+   "inicio": 151.55,
+   "fin": 151.71,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "si",
+   "inicio": 151.71,
+   "fin": 151.87,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "tienes",
+   "inicio": 151.87,
+   "fin": 152.11,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "un",
+   "inicio": 152.11,
+   "fin": 152.27,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "negocio,",
+   "inicio": 152.27,
+   "fin": 152.75,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "te",
+   "inicio": 152.75,
+   "fin": 152.91,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "preparamos",
+   "inicio": 152.91,
+   "fin": 153.47,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "una",
+   "inicio": 153.47,
+   "fin": 153.63,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "auditoría",
+   "inicio": 153.63,
+   "fin": 154.27,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "para",
+   "inicio": 154.27,
+   "fin": 154.43,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "optimizar",
+   "inicio": 154.43,
+   "fin": 155.07,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "tus",
+   "inicio": 155.07,
+   "fin": 155.31,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "procesos.",
+   "inicio": 155.31,
+   "fin": 155.442,
+   "escena": "auditoria"
+  },
+  {
+   "texto": "En",
+   "inicio": 155.442,
+   "fin": 155.502,
+   "escena": "avance"
+  },
+  {
+   "texto": "el",
+   "inicio": 155.486,
+   "fin": 155.546,
+   "escena": "avance"
+  },
+  {
+   "texto": "siguiente",
+   "inicio": 155.53,
+   "fin": 155.676,
+   "escena": "avance"
+  },
+  {
+   "texto": "episodio,",
+   "inicio": 155.676,
+   "fin": 155.808,
+   "escena": "avance"
+  },
+  {
+   "texto": "la",
+   "inicio": 155.808,
+   "fin": 155.868,
+   "escena": "avance"
+  },
+  {
+   "texto": "cara",
+   "inicio": 155.852,
+   "fin": 155.925,
+   "escena": "avance"
+  },
+  {
+   "texto": "oscura:",
+   "inicio": 155.925,
+   "fin": 156.028,
+   "escena": "avance"
+  },
+  {
+   "texto": "cómo",
+   "inicio": 156.028,
+   "fin": 156.101,
+   "escena": "avance"
+  },
+  {
+   "texto": "te",
+   "inicio": 156.101,
+   "fin": 156.161,
+   "escena": "avance"
+  },
+  {
+   "texto": "pueden",
+   "inicio": 156.145,
+   "fin": 156.248,
+   "escena": "avance"
+  },
+  {
+   "texto": "atacar",
+   "inicio": 156.248,
+   "fin": 156.35,
+   "escena": "avance"
+  },
+  {
+   "texto": "con",
+   "inicio": 156.35,
+   "fin": 156.41,
+   "escena": "avance"
+  },
+  {
+   "texto": "una",
+   "inicio": 156.409,
+   "fin": 156.469,
+   "escena": "avance"
+  },
+  {
+   "texto": "skill.",
+   "inicio": 156.468,
+   "fin": 156.555,
+   "escena": "avance"
+  },
+  {
+   "texto": "Sígueme",
+   "inicio": 156.555,
+   "fin": 156.673,
+   "escena": "avance"
+  },
+  {
+   "texto": "para",
+   "inicio": 156.673,
+   "fin": 156.746,
+   "escena": "avance"
+  },
+  {
+   "texto": "no",
+   "inicio": 156.746,
+   "fin": 156.806,
+   "escena": "avance"
+  },
+  {
+   "texto": "perdértelo.",
+   "inicio": 156.79,
+   "fin": 156.85,
+   "escena": "avance"
+  }
+ ]
+}

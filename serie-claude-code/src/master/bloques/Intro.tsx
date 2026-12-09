@@ -11,6 +11,7 @@ import { GEO_REJILLA, Rejilla, olaEntrada, posCasilla } from "../componentes/Rej
 import { Etiqueta } from "../componentes/Sello";
 import { C, EASE, EASE_OUT, TITULO, clamp01, rand, ramp, sp, vis } from "../nucleo";
 import type { Evento, Linea, Toma } from "../nucleo";
+import { lib } from "../sfx";
 import type { BloqueProps, EpisodioMaster } from "../tipos";
 
 const G = GEO_REJILLA;
@@ -23,7 +24,8 @@ const TIT = {
 };
 
 const tiempos = (L: Linea, ep: EpisodioMaster) => {
-  const id = ep.escenas[0].id;
+  // la escena que dice «Episodio N…» (desde el EP.16 v3 el gancho va antes que la intro)
+  const id = ep.escenas.find((e) => /^episodio/i.test(e.voz.trim()))?.id ?? ep.escenas[0].id;
   const enciende = L.en(id, String(ep.episodio));
   const titulo = L.en(id, ep.serie.split(" ")[0]);
   const deshace = Math.max(enciende + 0.65, titulo - 0.55);
@@ -142,6 +144,13 @@ const Serie: React.FC<{ texto: string; t: number; at: number }> = ({ texto, t, a
 
 export const eventosIntro = (L: Linea, ep: EpisodioMaster): Evento[] => {
   const { enciende, titulo, deshace } = tiempos(L, ep);
+  if (ep.sonidos === "libreria")
+    return [
+      lib("02 Clicks - textos/8-bit Game digital typing.wav", Math.max(0.05, enciende - 0.55), 0.14, "se encienden las casillas", 0.55),
+      lib("06 Varios/Golpe 13.wav", enciende, 0.36, "casilla del episodio"),
+      lib("01 Woosh - transiciones/Largos (zooms)/Woosh largo 01.wav", deshace + 0.2, 0.26, "la rejilla se deshace"),
+      lib("04 Destellos y notificaciones/Destello 06.wav", titulo + 0.05, 0.3, "título de la serie"),
+    ];
   return [
     { t: 0.05, sfx: "whoosh", vol: 0.25 },
     { t: enciende, sfx: "tick", vol: 0.55 },

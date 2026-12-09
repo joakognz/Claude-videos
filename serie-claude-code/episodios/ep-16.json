@@ -1,0 +1,158 @@
+{
+  "composicion": "Master",
+  "serie": "Máster de Claude Code",
+  "episodio": 16,
+  "total": 50,
+  "handle": "@aigencyx.labs",
+  "musica": {
+    "audio": "audio/musica.wav",
+    "db": -20,
+    "duckingDb": -8
+  },
+  "cta": {
+    "tipo": "auditoria",
+    "pregunta": "¿Quieres los esquemas de este episodio?",
+    "palabra_clave": "AUDITORIA",
+    "texto": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.",
+    "sello": {
+      "texto": "AUDITORÍA PARA TU NEGOCIO",
+      "en": "negocio,"
+    },
+    "remate": {
+      "texto": "Optimiza tus procesos",
+      "en": "optimizar"
+    }
+  },
+  "siguiente_episodio": 16,
+  "sonidos": "libreria",
+  "motion_blur": {
+    "samples": 10,
+    "shutterAngle": 360
+  },
+  "sfx_cortes": [
+    "01 Woosh - transiciones/Woosh rapido 24.wav",
+    "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
+    "01 Woosh - transiciones/Woosh rapido 33.wav",
+    "01 Woosh - transiciones/SWHOOSH.wav",
+    "01 Woosh - transiciones/Woosh rapido 40.wav",
+    "01 Woosh - transiciones/Woosh Effect 6.wav",
+    "01 Woosh - transiciones/Woosh rapido 30.wav",
+    "01 Woosh - transiciones/VS_Short Whoosh 1.wav"
+  ],
+  "fps": 50,
+  "titulo": "Skills 2/3 · Cómo se crean",
+  "voz": {
+    "audio": "episodios/ep-16/voz.wav",
+    "timestamps": "episodios/ep-16/palabras.json"
+  },
+  "avance": {
+    "titulo": "EP.17 · CÓMO ATACAN",
+    "subtitulo": "La cara oscura de las skills"
+  },
+  "logos": {
+    "claude": "logos/claude.png",
+    "claude_code": "logos/claude-code-mascota.png",
+    "vscode": "logos/vscode.png",
+    "anthropic": "logos/anthropic.png",
+    "aigencyx": "logos/aigencyx.png",
+    "drive": "logos/drive.png",
+    "gmail": "logos/gmail.png",
+    "claude_code_texto": "logos/claude-code-pixel.png"
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "voz": "Hay algo que le explicas a Claude cada semana. Lo mismo, con las mismas palabras. Hoy lo escribes una vez… y no vuelves a explicarlo nunca."
+    },
+    {
+      "id": "intro",
+      "voz": "Episodio 16 de 50. Máster de Claude Code."
+    },
+    {
+      "id": "hoy",
+      "voz": "Hoy creas tu primera skill en cuatro pasos. Vamos, dejarle la receta pegada en la nevera."
+    },
+    {
+      "id": "paso1",
+      "voz": "Paso 1. La carpeta. En tu proyecto, dentro de la carpeta .claude, crea otra llamada skills. Y dentro, una con el nombre de tu tarea: fichas-producto, por ejemplo. Y ahí, un archivo: SKILL.md. Así sirve en ese proyecto. Para todos tus proyectos, en la carpeta .claude de tu usuario."
+    },
+    {
+      "id": "paso2",
+      "voz": "Paso 2. La descripción. Arriba, entre dos líneas de tres guiones, va la cabecera, con la frase que más importa: la descripción. Claude la lee siempre para decidir si usa tu skill. \"Ayuda con textos\" no le dice nada. \"Escribe fichas de producto. Úsala cuando pegue los datos de un producto nuevo\", sí. Qué hace y cuándo. Ojo: esas tres rayas tienen que ser la primera línea del archivo. Si no, Claude no lee la cabecera."
+    },
+    {
+      "id": "paso3",
+      "voz": "Paso 3. Las instrucciones. Debajo, escribe cómo lo haces tú, como si se lo explicaras a alguien nuevo. El orden, el tono, lo que nunca puede faltar y lo que no se puede inventar. Sirve igual para un presupuesto, la respuesta a una reseña o el recordatorio de una cita. Un buen ejemplo dentro vale más que diez reglas. ¿Tienes una plantilla? Métela en la carpeta y nómbrala en el archivo, o Claude puede no saber que existe."
+    },
+    {
+      "id": "paso4",
+      "voz": "Paso 4. Pruébala. Si tus datos encajan con la descripción, Claude puede usarla solo. Si no, llámala tú: barra y su nombre. Y si hace algo delicado, como enviar un correo, haz que solo funcione cuando la llames tú."
+    },
+    {
+      "id": "atajo",
+      "voz": "¿Pereza de escribirla? Cuéntale a Claude cómo lo haces y que te la redacte. O usa skill creator, el complemento oficial de Anthropic, que además la pone a prueba. Yo tengo una para cada pieza de esta serie: el guion, el montaje y la descripción."
+    },
+    {
+      "id": "seguridad",
+      "voz": "Y ahora, gafas de seguridad. Uno: nada de contraseñas ni datos de clientes dentro. Esa carpeta se puede acabar compartiendo. Dos: si en la cabecera ves allowed tools, esas herramientas se usan sin pedirte permiso mientras trabaja. Tres: aunque te la escriba Claude, léela entera. La firma sigue siendo tuya."
+    },
+    {
+      "id": "resumen",
+      "voz": "En resumen: carpeta, descripción, instrucciones y prueba. Lo explicas una vez y lo hace siempre igual."
+    },
+    {
+      "id": "auditoria",
+      "voz": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+    },
+    {
+      "id": "avance",
+      "voz": "En el siguiente episodio, la cara oscura: cómo te pueden atacar con una skill. Sígueme para no perdértelo."
+    }
+  ],
+  "bloques": [
+    {
+      "tipo": "ep16v_gancho",
+      "desde": "gancho"
+    },
+    {
+      "tipo": "intro",
+      "desde": "intro"
+    },
+    {
+      "tipo": "ep16v_hoy",
+      "desde": "hoy"
+    },
+    {
+      "tipo": "ep16v_paso1",
+      "desde": "paso1"
+    },
+    {
+      "tipo": "ep16v_paso2",
+      "desde": "paso2"
+    },
+    {
+      "tipo": "ep16v_paso3",
+      "desde": "paso3"
+    },
+    {
+      "tipo": "ep16v_paso4",
+      "desde": "paso4"
+    },
+    {
+      "tipo": "ep16v_atajo",
+      "desde": "atajo"
+    },
+    {
+      "tipo": "ep16v_seguridad",
+      "desde": "seguridad"
+    },
+    {
+      "tipo": "ep16v_resumen",
+      "desde": "resumen"
+    },
+    {
+      "tipo": "ep16v_cta",
+      "desde": "auditoria"
+    }
+  ]
+}
