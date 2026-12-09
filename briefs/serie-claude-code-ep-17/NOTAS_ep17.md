@@ -93,3 +93,12 @@ verificados que la v1. La v1 queda guardada.
 - Bloques en `src/master/bloques/ep17/` (`Gancho17`, `Historia17`, `Defensa17`, `comun17` con `RejillaEpisodio` y
   `FichaMercado`). CTA reutiliza `ep16a_cta` con los pósits «3 HÁBITOS · SEÑALES · SI YA PASÓ».
 - Iconos nuevos: casa-rural y lupa (PNG en `public/iconos/`).
+
+## Gancho v3 y render final · 9 dic 2026
+- El usuario pidió un gancho más sencillo y con curiosidad real. Eligió: «Esta skill tiene cinco estrellas y hace su
+  trabajo perfecto. El problema es lo que hace cuando no miras.» + arranque «…Te lo cuento con el caso de Lucía. La
+  historia es inventada. El ataque, no.» (`1_guion_y_voz/voz_ep17_gancho_v3.txt`, voz `ep-17_gancho_v3.mp3`,
+  empalmada a 1,02× sobre la v1 desde 14,76 s → `ep-17_montaje.mp3`, 179,1 s; la anterior queda en `ep-17_montaje_v1.mp3`).
+- Imagen nueva del gancho: estrellas que saltan, reseñas, sello PERFECTO; «EL PROBLEMA» con gafas que miran a otro
+  lado; la ficha se da la vuelta y la pantalla se cierra como un párpado; se abre a la rejilla; casa de Lucía.
+- Render final `entregas/serie-claude-code-ep-17.mp4`: QA todo en verde (-14,0 LUFS, pico -1,8 dBTP, hueco máx. 1,17 s).
