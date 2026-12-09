@@ -106,3 +106,14 @@ Antes de grabar, repasar los plazos de datos: pueden cambiar.
   89 bloques. Dos puntos rojos sin efecto: «la» y «tu» se resaltan 0,02 s tarde.
 - Revisado un fotograma cada 2,5 s en las dos partes.
 - Captions: `7_publicacion/caption_ep16_p1.txt` y `_p2.txt`.
+
+## Rehacer · guion v3 en una sola parte · 9 dic 2026
+- Motivo: el EP16 (dos partes, estilo módulo 2) no tuvo visualizaciones. El usuario pide rehacerlo **en una sola
+  parte** y con el **estilo antiguo (EP.1–EP.13: Sora, cuadrícula de 50 casillas, más limpio)** pero a **50 fps con
+  motion blur fuerte**.
+- Guion `1_guion_y_voz/voz_ep16_v3.txt` (~465 palabras, ~2:40): gancho primero, sin nicho (fichas de producto,
+  presupuesto, reseña, cita), cuatro pasos, atajo (pedírsela a Claude o skill-creator) y tres puntos de seguridad.
+- Comprobado hoy en code.claude.com/docs/en/skills: rutas de proyecto y personal; campos opcionales, `description`
+  recomendada y siempre en contexto; la cabecera solo se lee si `---` es la primera línea; invocación automática o
+  con `/nombre`; `disable-model-invocation`; `allowed-tools` sin pedir permiso de forma temporal; archivos de apoyo
+  hay que nombrarlos en SKILL.md; plugin `skill-creator@claude-plugins-official` (con pruebas).

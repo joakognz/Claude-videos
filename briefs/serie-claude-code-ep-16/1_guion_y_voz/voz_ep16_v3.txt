@@ -1,0 +1,21 @@
+Hay algo que le explicas a Claude cada semana. Lo mismo, con las mismas palabras. Hoy lo escribes una vez… y no vuelves a explicarlo nunca.
+
+Episodio dieciséis de cincuenta. Máster de Claude Code. Hoy creas tu primera skill en cuatro pasos. Vamos, dejarle la receta pegada en la nevera.
+
+Paso uno. La carpeta. En tu proyecto, dentro de la carpeta punto claude, crea otra llamada skills. Y dentro, una con el nombre de tu tarea: fichas guion producto, por ejemplo. Y ahí, un archivo: SKILL punto M D. Así sirve en ese proyecto. Para todos tus proyectos, en la carpeta punto claude de tu usuario.
+
+Paso dos. La descripción. Arriba, entre dos líneas de tres guiones, va la cabecera, con la frase que más importa: la descripción. Claude la lee siempre para decidir si usa tu skill. "Ayuda con textos" no le dice nada. "Escribe fichas de producto. Úsala cuando pegue los datos de un producto nuevo", sí. Qué hace y cuándo. Ojo: esas tres rayas tienen que ser la primera línea del archivo. Si no, Claude no lee la cabecera.
+
+Paso tres. Las instrucciones. Debajo, escribe cómo lo haces tú, como si se lo explicaras a alguien nuevo. El orden, el tono, lo que nunca puede faltar y lo que no se puede inventar. Sirve igual para un presupuesto, la respuesta a una reseña o el recordatorio de una cita. Un buen ejemplo dentro vale más que diez reglas. ¿Tienes una plantilla? Métela en la carpeta y nómbrala en el archivo, o Claude puede no saber que existe.
+
+Paso cuatro. Pruébala. Si tus datos encajan con la descripción, Claude puede usarla solo. Si no, llámala tú: barra y su nombre. Y si hace algo delicado, como enviar un correo, haz que solo funcione cuando la llames tú.
+
+¿Pereza de escribirla? Cuéntale a Claude cómo lo haces y que te la redacte. O usa skill creator, el complemento oficial de Anthropic, que además la pone a prueba. Yo tengo una para cada pieza de esta serie: el guion, el montaje y la descripción.
+
+Y ahora, gafas de seguridad. Uno: nada de contraseñas ni datos de clientes dentro. Esa carpeta se puede acabar compartiendo. Dos: si en la cabecera ves allowed tools, esas herramientas se usan sin pedirte permiso mientras trabaja. Tres: aunque te la escriba Claude, léela entera. La firma sigue siendo tuya.
+
+En resumen: carpeta, descripción, instrucciones y prueba. Lo explicas una vez y lo hace siempre igual.
+
+¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.
+
+En el siguiente episodio, la cara oscura: cómo te pueden atacar con una skill. Sígueme para no perdértelo.
