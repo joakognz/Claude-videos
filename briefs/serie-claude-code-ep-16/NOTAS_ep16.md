@@ -117,3 +117,13 @@ Antes de grabar, repasar los plazos de datos: pueden cambiar.
   recomendada y siempre en contexto; la cabecera solo se lee si `---` es la primera línea; invocación automática o
   con `/nombre`; `disable-model-invocation`; `allowed-tools` sin pedir permiso de forma temporal; archivos de apoyo
   hay que nombrarlos en SKILL.md; plugin `skill-creator@claude-plugins-official` (con pruebas).
+
+## Montaje v3 · 9 dic 2026
+- Voz `audio/raw/serie-claude-code/ep-16-v3.mp3` (155,9 s) **sin la frase del avance** (ElevenLabs la cortó): pedida
+  al usuario. Cuando llegue, se empalma detrás de «…tus procesos.», se añade 1 s de silencio, se vuelve a pasar
+  `preparar.py` y se añade el bloque `ep16v_avance` (ya escrito) al JSON.
+- `episodios/ep-16.json` (una parte; los de dos partes siguen en `ep-16-p1/p2.json`). Bloques en
+  `src/master/bloques/ep16v/` con piezas del estilo antiguo (Sello, Etiqueta, Pieza, Chip, ventanas de Visual Studio
+  Code recreadas, rejilla `intro` común). `Intro.tsx` ahora busca la escena que empieza por «Episodio» (el gancho va
+  antes) y, con `"sonidos": "libreria"`, usa sonidos de la librería.
+- Render por trozos ya hecho hasta el fotograma 7500 (150 s) en `out/trozos/claude-code-ep-16/`; falta el final.
