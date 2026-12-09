@@ -7,855 +7,855 @@
   "momento": "cae la ficha del mercado"
  },
  {
-  "inicio_s": 0.56,
-  "fotograma": 28,
-  "archivo": "02 Clicks - textos/Click 03.wav",
-  "volumen": 0.36,
-  "momento": "pulsa INSTALAR"
- },
- {
-  "inicio_s": 1.25,
-  "fotograma": 63,
-  "archivo": "04 Destellos y notificaciones/Notificacion digital 03.wav",
-  "volumen": 0.28,
-  "momento": "instalada"
- },
- {
-  "inicio_s": 1.58,
-  "fotograma": 79,
-  "archivo": "02 Clicks - textos/Pop up SFX.wav",
-  "volumen": 0.28,
-  "momento": "reseña 1"
- },
- {
-  "inicio_s": 1.92,
-  "fotograma": 96,
+  "inicio_s": 1.16,
+  "fotograma": 58,
   "archivo": "02 Clicks - textos/Tick 03.wav",
-  "volumen": 0.26,
-  "momento": "reseña 2"
+  "volumen": 0.24,
+  "momento": "estrella 1"
  },
  {
-  "inicio_s": 2.24,
-  "fotograma": 112,
+  "inicio_s": 1.36,
+  "fotograma": 68,
   "archivo": "02 Clicks - textos/Tick 07.wav",
-  "volumen": 0.26,
-  "momento": "reseña 3"
+  "volumen": 0.24,
+  "momento": "estrella 3"
  },
  {
-  "inicio_s": 2.56,
-  "fotograma": 128,
+  "inicio_s": 1.56,
+  "fotograma": 78,
   "archivo": "02 Clicks - textos/Tick 02.wav",
   "volumen": 0.26,
-  "momento": "reseña 4"
+  "momento": "estrella 5"
  },
  {
-  "inicio_s": 3.48,
-  "fotograma": 174,
-  "archivo": "06 Varios/Interfaz y ventanas/Scroll 02.wav",
+  "inicio_s": 2.44,
+  "fotograma": 122,
+  "archivo": "02 Clicks - textos/Pop up SFX.wav",
+  "volumen": 0.28,
+  "momento": "reseñas contestadas"
+ },
+ {
+  "inicio_s": 3.03,
+  "fotograma": 152,
+  "archivo": "04 Destellos y notificaciones/Notificacion digital 03.wav",
   "volumen": 0.3,
-  "momento": "se deshoja el calendario"
+  "momento": "sello PERFECTO"
  },
  {
-  "inicio_s": 3.8,
-  "fotograma": 190,
-  "archivo": "06 Varios/Interfaz y ventanas/Hover 03.wav",
-  "volumen": 0.3,
-  "momento": "latigazo al calendario"
- },
- {
-  "inicio_s": 4.89,
-  "fotograma": 244,
+  "inicio_s": 3.99,
+  "fotograma": 200,
   "archivo": "01 Woosh - transiciones/Loud Whip.wav",
   "volumen": 0.32,
-  "momento": "latigazo: la vuelta"
+  "momento": "latigazo: el problema"
  },
  {
-  "inicio_s": 5.94,
-  "fotograma": 297,
+  "inicio_s": 4.4,
+  "fotograma": 220,
+  "archivo": "06 Varios/Golpe 05.wav",
+  "volumen": 0.3,
+  "momento": "EL PROBLEMA"
+ },
+ {
+  "inicio_s": 5.12,
+  "fotograma": 256,
   "archivo": "03 Glitches/Electric glitch.wav",
-  "volumen": 0.36,
+  "volumen": 0.34,
   "momento": "cara oscura"
  },
  {
-  "inicio_s": 6.95,
-  "fotograma": 348,
+  "inicio_s": 5.34,
+  "fotograma": 267,
+  "archivo": "06 Varios/Interfaz y ventanas/Hover 03.wav",
+  "volumen": 0.26,
+  "momento": "las gafas miran a otro lado"
+ },
+ {
+  "inicio_s": 5.91,
+  "fotograma": 296,
   "archivo": "06 Varios/Deep Bass Hit 1.wav",
   "volumen": 0.42,
-  "momento": "de verdad"
+  "momento": "se cierra el párpado"
  },
  {
-  "inicio_s": 7.33,
-  "fotograma": 366,
+  "inicio_s": 6.65,
+  "fotograma": 333,
   "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 04.wav",
   "volumen": 0.26,
-  "momento": "a la rejilla"
+  "momento": "se abre a la rejilla"
  },
  {
-  "inicio_s": 7.91,
-  "fotograma": 396,
+  "inicio_s": 7.28,
+  "fotograma": 364,
   "archivo": "02 Clicks - textos/8-bit Game digital typing.wav",
   "volumen": 0.16,
   "momento": "se encienden las casillas"
  },
  {
-  "inicio_s": 8.38,
-  "fotograma": 419,
+  "inicio_s": 7.82,
+  "fotograma": 391,
   "archivo": "06 Varios/Golpe 13.wav",
   "volumen": 0.42,
   "momento": "casilla 17"
  },
  {
-  "inicio_s": 9.2,
-  "fotograma": 460,
+  "inicio_s": 8.64,
+  "fotograma": 432,
   "archivo": "02 Clicks - textos/Click suave 02.wav",
   "volumen": 0.28,
   "momento": "de 50"
  },
  {
-  "inicio_s": 9.77,
-  "fotograma": 489,
+  "inicio_s": 9.27,
+  "fotograma": 464,
   "archivo": "06 Varios/Interfaz y ventanas/Ventana 13.wav",
   "volumen": 0.26,
   "momento": "máster"
  },
  {
-  "inicio_s": 11.92,
-  "fotograma": 596,
+  "inicio_s": 11.32,
+  "fotograma": 566,
+  "archivo": "06 Varios/Interfaz y ventanas/Switch 04.wav",
+  "volumen": 0.28,
+  "momento": "la casa de Lucía"
+ },
+ {
+  "inicio_s": 13.49,
+  "fotograma": 675,
   "archivo": "06 Varios/Golpe 07.wav",
   "volumen": 0.32,
   "momento": "historia inventada"
  },
  {
-  "inicio_s": 13.4,
-  "fotograma": 670,
+  "inicio_s": 15.21,
+  "fotograma": 761,
   "archivo": "06 Varios/Boom 2.wav",
   "volumen": 0.42,
   "momento": "ATAQUE REAL"
  },
  {
-  "inicio_s": 14.605,
-  "fotograma": 730,
+  "inicio_s": 16.19,
+  "fotograma": 810,
   "archivo": "01 Woosh - transiciones/Woosh rapido 24.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep17_promesa"
  },
  {
-  "inicio_s": 15.04,
-  "fotograma": 752,
+  "inicio_s": 16.58,
+  "fotograma": 829,
   "archivo": "04 Destellos y notificaciones/Destello 06.wav",
   "volumen": 0.26,
   "momento": "casa rural"
  },
  {
-  "inicio_s": 16.03,
-  "fotograma": 802,
+  "inicio_s": 17.57,
+  "fotograma": 879,
   "archivo": "06 Varios/Golpe 03.wav",
   "volumen": 0.28,
   "momento": "sello Lucía"
  },
  {
-  "inicio_s": 17.68,
-  "fotograma": 884,
+  "inicio_s": 19.21,
+  "fotograma": 961,
   "archivo": "01 Woosh - transiciones/Woosh rapido 14.wav",
   "volumen": 0.28,
   "momento": "al mercado"
  },
  {
-  "inicio_s": 19.52,
-  "fotograma": 976,
+  "inicio_s": 21.06,
+  "fotograma": 1053,
   "archivo": "02 Clicks - textos/Efecto type de letras.wav",
   "volumen": 0.2,
   "momento": "busca"
  },
  {
-  "inicio_s": 21.24,
-  "fotograma": 1062,
+  "inicio_s": 22.77,
+  "fotograma": 1139,
   "archivo": "06 Varios/Interfaz y ventanas/Ventana 05.wav",
   "volumen": 0.28,
   "momento": "ficha"
  },
  {
-  "inicio_s": 22.19,
-  "fotograma": 1110,
+  "inicio_s": 23.73,
+  "fotograma": 1187,
   "archivo": "04 Destellos y notificaciones/Destello 03.wav",
   "volumen": 0.28,
   "momento": "cinco estrellas"
  },
  {
-  "inicio_s": 24.94,
-  "fotograma": 1247,
+  "inicio_s": 26.47,
+  "fotograma": 1324,
   "archivo": "02 Clicks - textos/Click 01.wav",
   "volumen": 0.36,
   "momento": "instalar"
  },
  {
-  "inicio_s": 25.61,
-  "fotograma": 1281,
+  "inicio_s": 27.14,
+  "fotograma": 1357,
   "archivo": "04 Destellos y notificaciones/Notificacion digital 05.wav",
   "volumen": 0.28,
   "momento": "hecho"
  },
  {
-  "inicio_s": 26.1,
-  "fotograma": 1305,
+  "inicio_s": 27.63,
+  "fotograma": 1382,
   "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 02.wav",
   "volumen": 0.26,
   "momento": "baja a las reseñas"
  },
  {
-  "inicio_s": 27.52,
-  "fotograma": 1376,
+  "inicio_s": 29.05,
+  "fotograma": 1453,
   "archivo": "02 Clicks - textos/Pop up SFX.wav",
   "volumen": 0.26,
   "momento": "respuesta 1"
  },
  {
-  "inicio_s": 28.44,
-  "fotograma": 1422,
+  "inicio_s": 29.97,
+  "fotograma": 1499,
   "archivo": "02 Clicks - textos/Tick 05.wav",
   "volumen": 0.26,
   "momento": "respuesta 2"
  },
  {
-  "inicio_s": 29.34,
-  "fotograma": 1467,
+  "inicio_s": 30.87,
+  "fotograma": 1544,
   "archivo": "02 Clicks - textos/Tick 08.wav",
   "volumen": 0.26,
   "momento": "respuesta 3"
  },
  {
-  "inicio_s": 30.24,
-  "fotograma": 1512,
+  "inicio_s": 31.77,
+  "fotograma": 1589,
   "archivo": "02 Clicks - textos/Tick 01.wav",
   "volumen": 0.26,
   "momento": "respuesta 4"
  },
  {
-  "inicio_s": 33.08,
-  "fotograma": 1654,
+  "inicio_s": 34.61,
+  "fotograma": 1731,
   "archivo": "04 Destellos y notificaciones/Destello 08.wav",
   "volumen": 0.26,
   "momento": "Lucía encantada"
  },
  {
-  "inicio_s": 33.93,
-  "fotograma": 1697,
+  "inicio_s": 35.46,
+  "fotograma": 1773,
   "archivo": "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep17_rebobina"
  },
  {
-  "inicio_s": 33.97,
-  "fotograma": 1699,
+  "inicio_s": 35.5,
+  "fotograma": 1775,
   "archivo": "06 Varios/Sci-fi 02.wav",
   "volumen": 0.24,
   "momento": "cinta hacia atrás"
  },
  {
-  "inicio_s": 34.2,
-  "fotograma": 1710,
+  "inicio_s": 35.73,
+  "fotograma": 1786,
   "archivo": "03 Glitches/Glitch 04.wav",
   "volumen": 0.32,
   "momento": "rebobinado"
  },
  {
-  "inicio_s": 36.95,
-  "fotograma": 1847,
+  "inicio_s": 38.48,
+  "fotograma": 1924,
   "archivo": "06 Varios/Cinematic Bass 2.wav",
   "volumen": 0.3,
   "momento": "lo que no se veía"
  },
  {
-  "inicio_s": 37.56,
-  "fotograma": 1878,
+  "inicio_s": 39.09,
+  "fotograma": 1954,
   "archivo": "01 Woosh - transiciones/Woosh rapido 22.wav",
   "volumen": 0.28,
   "momento": "baja al nombre"
  },
  {
-  "inicio_s": 39.29,
-  "fotograma": 1965,
+  "inicio_s": 40.71,
+  "fotograma": 2035,
   "archivo": "02 Clicks - textos/Click suave 03.wav",
   "volumen": 0.28,
   "momento": "la conocida"
  },
  {
-  "inicio_s": 40.48,
-  "fotograma": 2024,
+  "inicio_s": 42.01,
+  "fotograma": 2101,
   "archivo": "02 Clicks - textos/Click suave 04.wav",
   "volumen": 0.28,
   "momento": "la imitación"
  },
  {
-  "inicio_s": 41.816,
-  "fotograma": 2091,
+  "inicio_s": 43.316,
+  "fotograma": 2166,
   "archivo": "01 Woosh - transiciones/Woosh rapido 28.wav",
   "volumen": 0.28,
   "momento": "baja a la descripción"
  },
  {
-  "inicio_s": 42.08,
-  "fotograma": 2104,
+  "inicio_s": 43.61,
+  "fotograma": 2181,
   "archivo": "06 Varios/Interfaz y ventanas/Hover 04.wav",
   "volumen": 0.3,
   "momento": "lupa"
  },
  {
-  "inicio_s": 42.24,
-  "fotograma": 2112,
+  "inicio_s": 43.77,
+  "fotograma": 2189,
   "archivo": "06 Varios/Error y pregunta 05.wav",
   "volumen": 0.3,
   "momento": "una sola letra"
  },
  {
-  "inicio_s": 45.03,
-  "fotograma": 2251,
+  "inicio_s": 46.51,
+  "fotograma": 2326,
   "archivo": "02 Clicks - textos/Resaltador highlighter Sound Effect.wav",
   "volumen": 0.26,
   "momento": "siempre"
  },
  {
-  "inicio_s": 46.51,
-  "fotograma": 2326,
+  "inicio_s": 48.07,
+  "fotograma": 2404,
   "archivo": "06 Varios/Sci-fi 04.wav",
   "volumen": 0.22,
   "momento": "el radar crece"
  },
  {
-  "inicio_s": 47.97,
-  "fotograma": 2399,
+  "inicio_s": 49.45,
+  "fotograma": 2473,
   "archivo": "02 Clicks - textos/Tick 06.wav",
   "volumen": 0.28,
   "momento": "reservas"
  },
  {
-  "inicio_s": 51.57,
-  "fotograma": 2579,
+  "inicio_s": 53.05,
+  "fotograma": 2653,
   "archivo": "04 Destellos y notificaciones/Destello 04.wav",
   "volumen": 0.26,
   "momento": "la descripción manda"
  },
  {
-  "inicio_s": 51.71,
-  "fotograma": 2586,
+  "inicio_s": 53.24,
+  "fotograma": 2662,
   "archivo": "01 Woosh - transiciones/Woosh rapido 33.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep17_invisibles"
  },
  {
-  "inicio_s": 52.29,
-  "fotograma": 2615,
+  "inicio_s": 53.82,
+  "fotograma": 2691,
   "archivo": "06 Varios/Golpe 02.wav",
   "volumen": 0.3,
   "momento": "punto 3"
  },
  {
-  "inicio_s": 52.88,
-  "fotograma": 2644,
+  "inicio_s": 54.33,
+  "fotograma": 2717,
   "archivo": "06 Varios/Interfaz y ventanas/Ventana 04.wav",
   "volumen": 0.26,
   "momento": "la hoja"
  },
  {
-  "inicio_s": 57.97,
-  "fotograma": 2899,
+  "inicio_s": 59.45,
+  "fotograma": 2973,
   "archivo": "02 Clicks - textos/Click suave 05.wav",
   "volumen": 0.28,
   "momento": "lo que ves tú"
  },
  {
-  "inicio_s": 59.38,
-  "fotograma": 2969,
+  "inicio_s": 60.81,
+  "fotograma": 3041,
   "archivo": "06 Varios/Interfaz y ventanas/Ventana 08.wav",
   "volumen": 0.28,
   "momento": "lo que lee Claude"
  },
  {
-  "inicio_s": 60.33,
-  "fotograma": 3017,
+  "inicio_s": 61.89,
+  "fotograma": 3095,
   "archivo": "03 Glitches/Glitch 06.wav",
   "volumen": 0.3,
   "momento": "aparecen las líneas ocultas"
  },
  {
-  "inicio_s": 61.41,
-  "fotograma": 3071,
+  "inicio_s": 62.94,
+  "fotograma": 3147,
   "archivo": "06 Varios/Sci-fi 05.wav",
   "volumen": 0.24,
   "momento": "escáner"
  },
  {
-  "inicio_s": 62.21,
-  "fotograma": 3111,
+  "inicio_s": 63.74,
+  "fotograma": 3187,
   "archivo": "04 Destellos y notificaciones/Notificacion digital 09.wav",
   "volumen": 0.28,
   "momento": "detectadas"
  },
  {
-  "inicio_s": 63.06,
-  "fotograma": 3153,
+  "inicio_s": 64.59,
+  "fotograma": 3230,
   "archivo": "06 Varios/Error y pregunta 03.wav",
   "volumen": 0.26,
   "momento": "a simple vista no"
  },
  {
-  "inicio_s": 64.675,
-  "fotograma": 3234,
+  "inicio_s": 66.205,
+  "fotograma": 3310,
   "archivo": "01 Woosh - transiciones/SWHOOSH.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep17_script"
  },
  {
-  "inicio_s": 65.2,
-  "fotograma": 3260,
+  "inicio_s": 66.73,
+  "fotograma": 3337,
   "archivo": "06 Varios/Golpe 08.wav",
   "volumen": 0.3,
   "momento": "punto 4"
  },
  {
-  "inicio_s": 65.91,
-  "fotograma": 3296,
+  "inicio_s": 67.44,
+  "fotograma": 3372,
   "archivo": "02 Clicks - textos/8-bit Game digital typing.wav",
   "volumen": 0.18,
   "momento": "configurar.sh"
  },
  {
-  "inicio_s": 68.66,
-  "fotograma": 3433,
+  "inicio_s": 70.19,
+  "fotograma": 3510,
   "archivo": "06 Varios/Sci-fi 01.wav",
   "volumen": 0.24,
   "momento": "la lista se escapa"
  },
  {
-  "inicio_s": 69.45,
-  "fotograma": 3472,
+  "inicio_s": 70.98,
+  "fotograma": 3549,
   "archivo": "06 Varios/Error y pregunta 10.wav",
   "volumen": 0.3,
   "momento": "servidor desconocido"
  },
  {
-  "inicio_s": 69.459,
-  "fotograma": 3473,
+  "inicio_s": 70.989,
+  "fotograma": 3549,
   "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 07.wav",
   "volumen": 0.26,
   "momento": "baja al permiso"
  },
  {
-  "inicio_s": 71.65,
-  "fotograma": 3583,
+  "inicio_s": 73.18,
+  "fotograma": 3659,
   "archivo": "06 Varios/Interfaz y ventanas/Ventana 24.wav",
   "volumen": 0.28,
   "momento": "¿ejecutar?"
  },
  {
-  "inicio_s": 73.59,
-  "fotograma": 3680,
+  "inicio_s": 75.12,
+  "fotograma": 3756,
   "archivo": "06 Varios/Golpe 16.wav",
   "volumen": 0.3,
   "momento": "salvo que"
  },
  {
-  "inicio_s": 77.16,
-  "fotograma": 3858,
+  "inicio_s": 78.69,
+  "fotograma": 3935,
   "archivo": "02 Clicks - textos/Click 04.wav",
   "volumen": 0.34,
   "momento": "sí sin leer"
  },
  {
-  "inicio_s": 78.045,
-  "fotograma": 3902,
+  "inicio_s": 79.58,
+  "fotograma": 3979,
   "archivo": "01 Woosh - transiciones/Woosh rapido 40.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep17_dato"
  },
  {
-  "inicio_s": 78.28,
-  "fotograma": 3914,
+  "inicio_s": 79.82,
+  "fotograma": 3991,
   "archivo": "06 Varios/Error y pregunta 06.wav",
   "volumen": 0.28,
   "momento": "¿exagero?"
  },
  {
-  "inicio_s": 82.47,
-  "fotograma": 4124,
+  "inicio_s": 84.04,
+  "fotograma": 4202,
   "archivo": "06 Varios/106 Counter_9.wav",
   "volumen": 0.2,
   "momento": "contador de skills"
  },
  {
-  "inicio_s": 84.89,
-  "fotograma": 4245,
+  "inicio_s": 86.38,
+  "fotograma": 4319,
   "archivo": "02 Clicks - textos/Pop up SFX.wav",
   "volumen": 0.26,
   "momento": "la muestra"
  },
  {
-  "inicio_s": 86,
-  "fotograma": 4300,
+  "inicio_s": 87.57,
+  "fotograma": 4379,
   "archivo": "06 Varios/Sci-fi 03.wav",
   "volumen": 0.24,
   "momento": "un tercio en rojo"
  },
  {
-  "inicio_s": 88.99,
-  "fotograma": 4450,
+  "inicio_s": 90.56,
+  "fotograma": 4528,
   "archivo": "06 Varios/Golpe 10.wav",
   "volumen": 0.36,
   "momento": "76 maliciosas"
  },
  {
-  "inicio_s": 91.62,
-  "fotograma": 4581,
+  "inicio_s": 93.15,
+  "fotograma": 4658,
   "archivo": "01 Woosh - transiciones/Woosh rapido 17.wav",
   "volumen": 0.28,
   "momento": "baja: ojo"
  },
  {
-  "inicio_s": 91.93,
-  "fotograma": 4597,
+  "inicio_s": 93.46,
+  "fotograma": 4673,
   "archivo": "06 Varios/Golpe 06.wav",
   "volumen": 0.3,
   "momento": "sello ojo"
  },
  {
-  "inicio_s": 94.44,
-  "fotograma": 4722,
+  "inicio_s": 95.93,
+  "fotograma": 4797,
   "archivo": "04 Destellos y notificaciones/Destello 05.wav",
   "volumen": 0.28,
   "momento": "no oficiales"
  },
  {
-  "inicio_s": 95.685,
-  "fotograma": 4784,
+  "inicio_s": 97.215,
+  "fotograma": 4861,
   "archivo": "01 Woosh - transiciones/Woosh Effect 6.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep17_habitos"
  },
  {
-  "inicio_s": 95.92,
-  "fotograma": 4796,
+  "inicio_s": 97.45,
+  "fotograma": 4873,
   "archivo": "06 Varios/Interfaz y ventanas/Hover 05.wav",
   "volumen": 0.3,
   "momento": "caen las gafas"
  },
  {
-  "inicio_s": 96.65,
-  "fotograma": 4833,
+  "inicio_s": 98.27,
+  "fotograma": 4914,
   "archivo": "06 Varios/Golpe 13.wav",
   "volumen": 0.4,
   "momento": "gafas de seguridad"
  },
  {
-  "inicio_s": 98.487,
-  "fotograma": 4924,
+  "inicio_s": 99.92,
+  "fotograma": 4996,
   "archivo": "01 Woosh - transiciones/Woosh rapido 19.wav",
   "volumen": 0.28,
   "momento": "hábito 1"
  },
  {
-  "inicio_s": 98.827,
-  "fotograma": 4941,
+  "inicio_s": 100.26,
+  "fotograma": 5013,
   "archivo": "06 Varios/Golpe 04.wav",
   "volumen": 0.3,
   "momento": "sello 1"
  },
  {
-  "inicio_s": 100.24,
-  "fotograma": 5012,
+  "inicio_s": 101.73,
+  "fotograma": 5087,
   "archivo": "06 Varios/Interfaz y ventanas/Scroll 01.wav",
   "volumen": 0.26,
   "momento": "las gafas leen"
  },
  {
-  "inicio_s": 103.42,
-  "fotograma": 5171,
+  "inicio_s": 104.89,
+  "fotograma": 5245,
   "archivo": "06 Varios/Interfaz y ventanas/Ventana 21.wav",
   "volumen": 0.26,
   "momento": "pregúntale a Claude"
  },
  {
-  "inicio_s": 107.36,
-  "fotograma": 5368,
+  "inicio_s": 108.85,
+  "fotograma": 5443,
   "archivo": "06 Varios/Error y pregunta 04.wav",
   "volumen": 0.26,
   "momento": "también puede fallar"
  },
  {
-  "inicio_s": 110.46,
-  "fotograma": 5523,
+  "inicio_s": 111.95,
+  "fotograma": 5598,
   "archivo": "06 Varios/Golpe 12.wav",
   "volumen": 0.3,
   "momento": "no la instales"
  },
  {
-  "inicio_s": 110.511,
-  "fotograma": 5526,
+  "inicio_s": 112.049,
+  "fotograma": 5602,
   "archivo": "01 Woosh - transiciones/Woosh rapido 31.wav",
   "volumen": 0.28,
   "momento": "hábito 2"
  },
  {
-  "inicio_s": 111.491,
-  "fotograma": 5575,
+  "inicio_s": 113.029,
+  "fotograma": 5651,
   "archivo": "06 Varios/Golpe 05.wav",
   "volumen": 0.3,
   "momento": "sello 2"
  },
  {
-  "inicio_s": 114.26,
-  "fotograma": 5713,
+  "inicio_s": 115.74,
+  "fotograma": 5787,
   "archivo": "04 Destellos y notificaciones/Destello 09.wav",
   "volumen": 0.26,
   "momento": "fuentes fiables"
  },
  {
-  "inicio_s": 115.13,
-  "fotograma": 5757,
+  "inicio_s": 116.639,
+  "fotograma": 5832,
   "archivo": "02 Clicks - textos/Subrayado rotulador.wav",
   "volumen": 0.3,
   "momento": "tachón de las estrellas"
  },
  {
-  "inicio_s": 120.14,
-  "fotograma": 6007,
+  "inicio_s": 121.667,
+  "fotograma": 6083,
   "archivo": "01 Woosh - transiciones/Woosh rapido 36.wav",
   "volumen": 0.28,
   "momento": "hábito 3"
  },
  {
-  "inicio_s": 120.48,
-  "fotograma": 6024,
+  "inicio_s": 122.007,
+  "fotograma": 6100,
   "archivo": "06 Varios/Golpe 09.wav",
   "volumen": 0.3,
   "momento": "sello 3"
  },
  {
-  "inicio_s": 127.9,
-  "fotograma": 6395,
+  "inicio_s": 129.43,
+  "fotograma": 6472,
   "archivo": "06 Varios/Interfaz y ventanas/Scroll 03.wav",
   "volumen": 0.28,
   "momento": "a la papelera"
  },
  {
-  "inicio_s": 129.59,
-  "fotograma": 6480,
+  "inicio_s": 131.12,
+  "fotograma": 6556,
   "archivo": "06 Varios/Interfaz y ventanas/Switch 05.wav",
   "volumen": 0.32,
   "momento": "candado"
  },
  {
-  "inicio_s": 131.805,
-  "fotograma": 6590,
+  "inicio_s": 133.335,
+  "fotograma": 6667,
   "archivo": "01 Woosh - transiciones/Woosh rapido 30.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep17_lucia"
  },
  {
-  "inicio_s": 132.21,
-  "fotograma": 6611,
+  "inicio_s": 133.74,
+  "fotograma": 6687,
   "archivo": "02 Clicks - textos/Click suave 01.wav",
   "volumen": 0.28,
   "momento": "¿y Lucía?"
  },
  {
-  "inicio_s": 133.42,
-  "fotograma": 6671,
+  "inicio_s": 134.95,
+  "fotograma": 6747,
   "archivo": "02 Clicks - textos/Tick 02.wav",
   "volumen": 0.28,
   "momento": "borró"
  },
  {
-  "inicio_s": 134.89,
-  "fotograma": 6744,
+  "inicio_s": 136.42,
+  "fotograma": 6821,
   "archivo": "02 Clicks - textos/Tick 06.wav",
   "volumen": 0.28,
   "momento": "contraseñas"
  },
  {
-  "inicio_s": 136.72,
-  "fotograma": 6836,
+  "inicio_s": 138.25,
+  "fotograma": 6913,
   "archivo": "01 Woosh - transiciones/Woosh rapido 40.wav",
   "volumen": 0.28,
   "momento": "baja a las 72 horas"
  },
  {
-  "inicio_s": 136.997,
-  "fotograma": 6850,
+  "inicio_s": 138.26,
+  "fotograma": 6913,
   "archivo": "06 Varios/RELOJ.wav",
   "volumen": 0.24,
   "momento": "72 horas"
  },
  {
-  "inicio_s": 139.78,
-  "fotograma": 6989,
+  "inicio_s": 141.31,
+  "fotograma": 7066,
   "archivo": "06 Varios/Golpe 18.wav",
   "volumen": 0.34,
   "momento": "72"
  },
  {
-  "inicio_s": 140.82,
-  "fotograma": 7041,
+  "inicio_s": 142.35,
+  "fotograma": 7118,
   "archivo": "06 Varios/Interfaz y ventanas/Ventana 11.wav",
   "volumen": 0.26,
   "momento": "AEPD"
  },
  {
-  "inicio_s": 142.96,
-  "fotograma": 7148,
+  "inicio_s": 144.49,
+  "fotograma": 7224,
   "archivo": "06 Varios/Golpe 15.wav",
   "volumen": 0.3,
   "momento": "salvo"
  },
  {
-  "inicio_s": 146.34,
-  "fotograma": 7317,
+  "inicio_s": 147.87,
+  "fotograma": 7394,
   "archivo": "06 Varios/Interfaz y ventanas/Scroll 04.wav",
   "volumen": 0.26,
   "momento": "la balanza"
  },
  {
-  "inicio_s": 150.44,
-  "fotograma": 7522,
+  "inicio_s": 151.97,
+  "fotograma": 7599,
   "archivo": "04 Destellos y notificaciones/Notificacion digital 07.wav",
   "volumen": 0.28,
   "momento": "avisos a los afectados"
  },
  {
-  "inicio_s": 151.42,
-  "fotograma": 7571,
+  "inicio_s": 152.97,
+  "fotograma": 7649,
   "archivo": "01 Woosh - transiciones/VS_Short Whoosh 1.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep17_resumen"
  },
  {
-  "inicio_s": 151.7,
-  "fotograma": 7585,
+  "inicio_s": 153.25,
+  "fotograma": 7663,
   "archivo": "02 Clicks - textos/Click suave 06.wav",
   "volumen": 0.28,
   "momento": "en resumen"
  },
  {
-  "inicio_s": 153.6,
-  "fotograma": 7680,
+  "inicio_s": 155.15,
+  "fotograma": 7757,
   "archivo": "06 Varios/Interfaz y ventanas/Hover 02.wav",
   "volumen": 0.28,
   "momento": "la skill camina"
  },
  {
-  "inicio_s": 154.5,
-  "fotograma": 7725,
+  "inicio_s": 156.05,
+  "fotograma": 7802,
   "archivo": "02 Clicks - textos/Escribir teclado.wav",
   "volumen": 0.22,
   "momento": "teclea AUDITORIA"
  },
  {
-  "inicio_s": 155.75,
-  "fotograma": 7788,
+  "inicio_s": 157.28,
+  "fotograma": 7864,
   "archivo": "06 Varios/Golpe 14.wav",
   "volumen": 0.34,
   "momento": "mira qué hace"
  },
  {
-  "inicio_s": 157.71,
-  "fotograma": 7886,
+  "inicio_s": 159.25,
+  "fotograma": 7963,
   "archivo": "01 Woosh - transiciones/Woosh rapido 24.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep16a_cta"
  },
  {
-  "inicio_s": 158.02,
-  "fotograma": 7901,
+  "inicio_s": 159.57,
+  "fotograma": 7979,
   "archivo": "02 Clicks - textos/Click suave 01.wav",
   "volumen": 0.28,
   "momento": "¿quieres los esquemas?"
  },
  {
-  "inicio_s": 158.84,
-  "fotograma": 7942,
+  "inicio_s": 160.39,
+  "fotograma": 8019,
   "archivo": "06 Varios/Golpe 06.wav",
   "volumen": 0.3,
   "momento": "notas de esquemas"
  },
  {
-  "inicio_s": 160.9,
-  "fotograma": 8045,
+  "inicio_s": 162.45,
+  "fotograma": 8122,
   "archivo": "06 Varios/Golpe 17.wav",
   "volumen": 0.34,
   "momento": "sello AUDITORÍA"
  },
  {
-  "inicio_s": 162.02,
-  "fotograma": 8101,
+  "inicio_s": 163.57,
+  "fotograma": 8179,
   "archivo": "06 Varios/Interfaz y ventanas/Ventana 23.wav",
   "volumen": 0.28,
   "momento": "respuesta pública"
  },
  {
-  "inicio_s": 162.69,
-  "fotograma": 8135,
+  "inicio_s": 164.26,
+  "fotograma": 8213,
   "archivo": "01 Woosh - transiciones/Woosh rapido 34.wav",
   "volumen": 0.28,
   "momento": "va al perfil"
  },
  {
-  "inicio_s": 164.4,
-  "fotograma": 8220,
+  "inicio_s": 165.95,
+  "fotograma": 8298,
   "archivo": "06 Varios/Interfaz y ventanas/Hover 03.wav",
   "volumen": 0.3,
   "momento": "el dedo se acerca"
  },
  {
-  "inicio_s": 164.71,
-  "fotograma": 8235,
+  "inicio_s": 166.14,
+  "fotograma": 8307,
   "archivo": "01 Woosh - transiciones/Largos (zooms)/Woosh largo 09.wav",
   "volumen": 0.26,
   "momento": "baja a tu negocio"
  },
  {
-  "inicio_s": 164.93,
-  "fotograma": 8246,
+  "inicio_s": 166.4,
+  "fotograma": 8320,
   "archivo": "02 Clicks - textos/Click 03.wav",
   "volumen": 0.36,
   "momento": "pulsa el link"
  },
  {
-  "inicio_s": 168.27,
-  "fotograma": 8414,
+  "inicio_s": 169.73,
+  "fotograma": 8487,
   "archivo": "04 Destellos y notificaciones/Notificacion digital 08.wav",
   "volumen": 0.26,
   "momento": "procesos"
  },
  {
-  "inicio_s": 169.64,
-  "fotograma": 8482,
+  "inicio_s": 171.17,
+  "fotograma": 8559,
   "archivo": "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
   "volumen": 0.26,
   "momento": "transición al bloque ep17_avance"
  },
  {
-  "inicio_s": 170.11,
-  "fotograma": 8506,
+  "inicio_s": 171.7,
+  "fotograma": 8585,
   "archivo": "06 Varios/Golpe 19.wav",
   "volumen": 0.32,
   "momento": "EP.18"
  },
  {
-  "inicio_s": 172.25,
-  "fotograma": 8613,
+  "inicio_s": 173.76,
+  "fotograma": 8688,
   "archivo": "06 Varios/Interfaz y ventanas/Ventana 22.wav",
   "volumen": 0.28,
   "momento": "se levanta el felpudo"
  },
  {
-  "inicio_s": 175.03,
-  "fotograma": 8752,
+  "inicio_s": 176.56,
+  "fotograma": 8828,
   "archivo": "06 Varios/Interfaz y ventanas/Hover 01.wav",
   "volumen": 0.28,
   "momento": "el dedo va a Seguir"
  },
  {
-  "inicio_s": 175.42,
-  "fotograma": 8771,
+  "inicio_s": 176.95,
+  "fotograma": 8848,
   "archivo": "06 Varios/Interfaz y ventanas/Switch 07.wav",
   "volumen": 0.4,
   "momento": "pulsa Seguir"
