@@ -40,7 +40,7 @@ Este archivo cuenta lo que vive en el repositorio.
 | 15 Skills 1/3 · Qué son | — | `episodios/ep-15.json` · `entregas/serie-claude-code-ep-15.mp4` · `briefs/serie-claude-code-ep-15/` (50 fps, glow) |
 | 16 Skills 2/3 · Cómo se crean (2 partes) | — | `episodios/ep-16-p1.json` y `ep-16-p2.json` (campo `parte`) · `entregas/serie-claude-code-ep-16-p1.mp4` y `-p2.mp4` · `briefs/serie-claude-code-ep-16/` |
 | 17 Skills 3/3 · Cómo atacan | — | `episodios/ep-17.json` · `entregas/serie-claude-code-ep-17.mp4` · `briefs/serie-claude-code-ep-17/` (gancho v3) |
-| 18 Tus llaves | — | `episodios/ep-18.json` · `briefs/serie-claude-code-ep-18/` (montado; render en curso) |
+| 18 Tus llaves | — | `episodios/ep-18.json` · `entregas/serie-claude-code-ep-18.mp4` · `briefs/serie-claude-code-ep-18/` |
 | 19–25 Módulo 2 · Ciberseguridad | — | plan en `briefs/serie-claude-code-modulo-2.md` · una carpeta por episodio en `briefs/` |
 
 Cada episodio se hizo en su propia rama: para leer uno, `git fetch origin <rama>` y

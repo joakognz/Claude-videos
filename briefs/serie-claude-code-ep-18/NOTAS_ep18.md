@@ -93,3 +93,7 @@ verificados que la v1. La v1 queda guardada.
   casco»; extra `Read(./.env)`, mito del `.claudeignore`, excepción del script y sandbox; repositorio público con
   sus archivos; resumen y avance con semáforo). CTA reutiliza `ep16a_cta` con «.ENV · GITIGNORE · REVOCAR».
 - Iconos nuevos: felpudo, caja-fuerte y barrera (PNG en `public/iconos/`).
+
+## Render final · 9 dic 2026
+`entregas/serie-claude-code-ep-18.mp4` (175,9 s, 50 fps con motion blur). QA: -13,9 LUFS, pico -1,7 dBTP, hueco máx.
+2,33 s; el único punto rojo es una palabra resaltada fuera de su bloque por centésimas (conocido, inofensivo).
