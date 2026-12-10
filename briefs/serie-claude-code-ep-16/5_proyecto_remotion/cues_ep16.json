@@ -782,5 +782,47 @@
   "archivo": "04 Destellos y notificaciones/Destello 07.wav",
   "volumen": 0.24,
   "momento": "optimiza tus procesos"
+ },
+ {
+  "inicio_s": 155.496,
+  "fotograma": 7775,
+  "archivo": "01 Woosh - transiciones/Woosh rapido 33.wav",
+  "volumen": 0.26,
+  "momento": "transición al bloque ep16v_avance"
+ },
+ {
+  "inicio_s": 156.27,
+  "fotograma": 7814,
+  "archivo": "02 Clicks - textos/Click suave 02.wav",
+  "volumen": 0.26,
+  "momento": "EP.17"
+ },
+ {
+  "inicio_s": 158.11,
+  "fotograma": 7905,
+  "archivo": "03 Glitches/Electric glitch.wav",
+  "volumen": 0.28,
+  "momento": "cara oscura"
+ },
+ {
+  "inicio_s": 160.19,
+  "fotograma": 8010,
+  "archivo": "06 Varios/Golpe 05.wav",
+  "volumen": 0.3,
+  "momento": "cómo te pueden atacar"
+ },
+ {
+  "inicio_s": 161.78,
+  "fotograma": 8089,
+  "archivo": "06 Varios/Interfaz y ventanas/Hover 05.wav",
+  "volumen": 0.26,
+  "momento": "perfil"
+ },
+ {
+  "inicio_s": 162.4,
+  "fotograma": 8120,
+  "archivo": "06 Varios/Interfaz y ventanas/Switch 07.wav",
+  "volumen": 0.36,
+  "momento": "pulsa Seguir"
  }
 ]

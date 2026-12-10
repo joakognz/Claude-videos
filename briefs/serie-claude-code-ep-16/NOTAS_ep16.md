@@ -127,3 +127,7 @@ Antes de grabar, repasar los plazos de datos: pueden cambiar.
   Code recreadas, rejilla `intro` común). `Intro.tsx` ahora busca la escena que empieza por «Episodio» (el gancho va
   antes) y, con `"sonidos": "libreria"`, usa sonidos de la librería.
 - Render por trozos ya hecho hasta el fotograma 7500 (150 s) en `out/trozos/claude-code-ep-16/`; falta el final.
+- 10 dic: llegó la frase del avance (`ep-16-v3_avance.mp3`), empalmada con 0,45 s de pausa → `ep-16_montaje.mp3`
+  (164,7 s). Se conservaron los tiempos por palabra de antes para no desincronizar los trozos ya renderizados.
+  Render final `entregas/serie-claude-code-ep-16.mp4`: -14,0 LUFS, pico -1,5 dBTP, hueco máx. 1,33 s; el único punto
+  rojo es la palabra resaltada fuera de su bloque por centésimas (conocido).

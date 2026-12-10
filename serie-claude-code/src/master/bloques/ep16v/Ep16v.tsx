@@ -927,9 +927,9 @@ export const Avance16v: React.FC<BloqueProps> = ({ t, ep, L, desde }) => {
   const oscura = vuelta > 0.5;
   return (
     <Escena t={t} tomas={tomas}>
-      <Etiqueta texto={`EP.${ep.siguiente_episodio}`} x={540} y={720} t={t} at={T.en} size={86} variante="texto" fuente="titulo" />
+      <Etiqueta texto={`EP.${ep.episodio + 1}`} x={540} y={720} t={t} at={T.en} size={86} variante="texto" fuente="titulo" />
       <Etiqueta texto="LA CARA OSCURA" x={540} y={830} t={t} at={T.oscura - 0.05} size={50} variante="acento" fuente="titulo" />
-      <Pieza x={540} y={1110} t={t} at={T.en + 0.1} out={T.sigueme + 0.2}>
+      <Pieza x={540} y={1110} t={t} at={T.en + 0.1}>
         <div style={{ transform: `perspective(1400px) rotateY(${180 * vuelta}deg)` }}>
           <div style={{ transform: oscura ? "scaleX(-1)" : undefined, width: 460, padding: "30px 32px", boxSizing: "border-box", borderRadius: 26, background: oscura ? "#1A0F12" : "#F6EEDC", border: `4px solid ${oscura ? ROJO : "transparent"}`, boxShadow: oscura ? `0 0 ${50 + 20 * Math.sin(t * 8)}px rgba(229,72,77,0.5)` : "0 30px 70px rgba(0,0,0,0.5)", display: "flex", flexDirection: "column", gap: 16 }}>
             <div style={{ display: "flex", alignItems: "center", gap: 14, fontFamily: MONO, fontWeight: 700, fontSize: 36, color: oscura ? "#FFB4B6" : "#2A2622" }}><IcoArchivo s={44} color={oscura ? ROJO : C.acento} />SKILL.md</div>
@@ -939,7 +939,7 @@ export const Avance16v: React.FC<BloqueProps> = ({ t, ep, L, desde }) => {
           </div>
         </div>
       </Pieza>
-      <Etiqueta texto="CÓMO TE PUEDEN ATACAR" x={540} y={1340} t={t} at={T.atacar - 0.1} out={T.sigueme + 0.2} size={38} variante="borde" fuente="titulo" />
+      <Etiqueta texto="CÓMO TE PUEDEN ATACAR" x={540} y={1340} t={t} at={T.atacar - 0.1} size={38} variante="borde" fuente="titulo" />
       {vPerfil.on && (
         <div style={{ position: "absolute", left: 540, top: 1500, width: 0, height: 0, opacity: vPerfil.opacity }}>
           <div style={{ position: "absolute", transform: `translate(-50%, -50%) translateY(${vPerfil.y}px) scale(${vPerfil.scale})`, display: "flex", alignItems: "center", gap: 24, padding: "20px 22px 20px 20px", borderRadius: 999, background: C.panel, border: `3px solid ${C.borde}`, whiteSpace: "nowrap", boxShadow: "0 24px 60px rgba(0,0,0,0.5)" }}>

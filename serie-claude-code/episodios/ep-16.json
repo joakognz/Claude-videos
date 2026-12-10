@@ -153,6 +153,10 @@
     {
       "tipo": "ep16v_cta",
       "desde": "auditoria"
+    },
+    {
+      "tipo": "ep16v_avance",
+      "desde": "avance"
     }
   ]
 }
