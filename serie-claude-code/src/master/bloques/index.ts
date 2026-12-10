@@ -46,6 +46,7 @@ import { Gancho16b, eventosGancho16b } from "./ep16/Gancho16b";
 import { Gancho17, eventosGancho17 } from "./ep17/Gancho17";
 import { Invisibles17, Promesa17, Rebobina17, Script17, eventosInvisibles17, eventosPromesa17, eventosRebobina17, eventosScript17 } from "./ep17/Historia17";
 import { Gancho18, eventosGancho18 } from "./ep18/Gancho18";
+import { Caminos16w, Cambias16w, Casco16w, Cinco16w, Cuatro16w, Dos16w, Gancho16w, Reglas16w, Resumen16w, Tres16w, eventosCaminos16w, eventosCambias16w, eventosCasco16w, eventosCinco16w, eventosCuatro16w, eventosDos16w, eventosGancho16w, eventosReglas16w, eventosResumen16w, eventosTres16w } from "./ep16v/Parte2_16v";
 import { Atajo16v, Avance16v, Cta16v, Gancho16v, Hoy16v, Paso1_16v, Paso2_16v, Paso3_16v, Paso4_16v, Resumen16v, Seguridad16v, eventosAtajo16v, eventosAvance16v, eventosCta16v, eventosGancho16v, eventosHoy16v, eventosPaso1_16v, eventosPaso2_16v, eventosPaso3_16v, eventosPaso4_16v, eventosResumen16v, eventosSeguridad16v } from "./ep16v/Ep16v";
 import { Avance18, Extra18, Llaves18, Noticia18, Paso1_18, Paso2_18, Paso3_18, Paso4_18, Repo18, eventosAvance18, eventosExtra18, eventosLlaves18, eventosNoticia18, eventosPaso1_18, eventosPaso2_18, eventosPaso3_18, eventosPaso4_18, eventosRepo18 } from "./ep18/Cuerpo18";
 import { Avance17, Dato17, Habitos17, Lucia17, Resumen17, eventosAvance17, eventosDato17, eventosHabitos17, eventosLucia17, eventosResumen17 } from "./ep17/Defensa17";
@@ -167,6 +168,16 @@ export const BLOQUES: Record<string, DefBloque> = {
   ep16v_resumen: { Componente: Resumen16v, eventos: eventosResumen16v },
   ep16v_cta: { Componente: Cta16v, eventos: eventosCta16v },
   ep16v_avance: { Componente: Avance16v, eventos: eventosAvance16v },
+  ep16w_gancho: { Componente: Gancho16w, eventos: eventosGancho16w },
+  ep16w_caminos: { Componente: Caminos16w, eventos: eventosCaminos16w },
+  ep16w_reglas: { Componente: Reglas16w, eventos: eventosReglas16w },
+  ep16w_cambias: { Componente: Cambias16w, eventos: eventosCambias16w },
+  ep16w_casco: { Componente: Casco16w, eventos: eventosCasco16w },
+  ep16w_dos: { Componente: Dos16w, eventos: eventosDos16w },
+  ep16w_tres: { Componente: Tres16w, eventos: eventosTres16w },
+  ep16w_cuatro: { Componente: Cuatro16w, eventos: eventosCuatro16w },
+  ep16w_cinco: { Componente: Cinco16w, eventos: eventosCinco16w },
+  ep16w_resumen: { Componente: Resumen16w, eventos: eventosResumen16w },
   ep18_llaves: { Componente: Llaves18, eventos: eventosLlaves18 },
   ep18_paso1: { Componente: Paso1_18, eventos: eventosPaso1_18 },
   ep18_paso2: { Componente: Paso2_18, eventos: eventosPaso2_18 },

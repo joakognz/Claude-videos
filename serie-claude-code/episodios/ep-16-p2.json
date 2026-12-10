@@ -1,236 +1,175 @@
 {
- "composicion": "Master",
- "serie": "Máster de Claude Code",
- "episodio": 16,
- "parte": 2,
- "total": 50,
- "titulo": "Creamos una skill (parte 2): atajos y lo que puede salir mal",
- "handle": "@aigencyx.labs",
- "voz": {
-  "audio": "episodios/ep-16-p2/voz.wav",
-  "timestamps": "episodios/ep-16-p2/palabras.json"
- },
- "musica": {
-  "audio": "audio/musica.wav",
-  "db": -20,
-  "duckingDb": -8
- },
- "cta": {
-  "tipo": "auditoria",
-  "pregunta": "¿Quieres los esquemas de este episodio?",
-  "palabra_clave": "AUDITORIA",
-  "texto": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
- },
- "siguiente_episodio": 17,
- "avance": {
-  "titulo": "EP.17 · LA CARA OSCURA",
-  "subtitulo": "Cómo te pueden atacar con una skill"
- },
- "sonidos": "libreria",
- "logos": {
-  "claude": "logos/claude.png",
-  "claude_code": "logos/claude-code-mascota.png",
-  "vscode": "logos/vscode.png",
-  "anthropic": "logos/anthropic.png",
-  "aigencyx": "logos/aigencyx.png",
-  "drive": "logos/drive.png",
-  "gmail": "logos/gmail.png"
- },
- "glow": [
-  {
-   "escena": "gancho",
-   "palabra": "permiso."
+  "composicion": "Master",
+  "serie": "Máster de Claude Code",
+  "episodio": 16,
+  "parte": 2,
+  "total": 50,
+  "titulo": "Creamos una skill (parte 2): atajos y lo que puede salir mal",
+  "handle": "@aigencyx.labs",
+  "voz": {
+    "audio": "episodios/ep-16-p2/voz.wav",
+    "timestamps": "episodios/ep-16-p2/palabras.json"
   },
-  {
-   "escena": "caminos",
-   "palabra": "oficial"
+  "musica": {
+    "audio": "audio/musica.wav",
+    "db": -20,
+    "duckingDb": -8
   },
-  {
-   "escena": "reglas",
-   "palabra": "muro."
+  "cta": {
+    "tipo": "auditoria",
+    "pregunta": "¿Quieres los esquemas de este episodio?",
+    "palabra_clave": "AUDITORIA",
+    "texto": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.",
+    "sello": {
+      "texto": "AUDITORÍA PARA TU NEGOCIO",
+      "en": "negocio,"
+    },
+    "remate": {
+      "texto": "Optimiza tus procesos",
+      "en": "optimizar"
+    }
   },
-  {
-   "escena": "cambias",
-   "palabra": "relee"
+  "siguiente_episodio": 17,
+  "avance": {
+    "titulo": "EP.17 · LA CARA OSCURA",
+    "subtitulo": "Cómo te pueden atacar con una skill"
   },
-  {
-   "escena": "una",
-   "palabra": "contraseñas"
+  "sonidos": "libreria",
+  "logos": {
+    "claude": "logos/claude.png",
+    "claude_code": "logos/claude-code-mascota.png",
+    "vscode": "logos/vscode.png",
+    "anthropic": "logos/anthropic.png",
+    "aigencyx": "logos/aigencyx.png",
+    "drive": "logos/drive.png",
+    "gmail": "logos/gmail.png",
+    "claude_code_texto": "logos/claude-code-pixel.png"
   },
-  {
-   "escena": "dos",
-   "palabra": "entrenar"
+  "escenas": [
+    {
+      "id": "arranque",
+      "voz": "Episodio 16 de 50. Máster de Claude Code. Parte 2."
+    },
+    {
+      "id": "gancho",
+      "voz": "Una skill de presupuestos parece lo más inofensivo del mundo. Pero según lo que lleve dentro, puede hacer cosas en tu ordenador sin pedirte permiso. Antes de que te pase, te enseño dónde mirar. Primero, los atajos para crearla. Después, el casco."
+    },
+    {
+      "id": "caminos",
+      "voz": "¿Te da pereza escribirla? Tienes tres caminos. A mano. Pidiéndoselo a Claude: cuéntale cómo haces tus presupuestos y que te la redacte. O con skill-creator, el complemento oficial de Anthropic. Se instala aparte, y además te ayuda a ponerla a prueba."
+    },
+    {
+      "id": "reglas",
+      "voz": "Cinco reglas para que quede fina. Una tarea por skill. Descripción concreta. Un buen ejemplo dentro. Lo que nunca cambia, en una plantilla. Y menos de 500 líneas. Ojo: es una recomendación, no un muro. Si te pasas, mueve el detalle a otros archivos."
+    },
+    {
+      "id": "cambias",
+      "voz": "¿Cambias la skill a mitad de conversación? Lo que Claude ya cargó no se relee solo. Vuelve a llamarla y comprueba que usa la versión nueva."
+    },
+    {
+      "id": "casco",
+      "voz": "Y ahora, casco de seguridad."
+    },
+    {
+      "id": "una",
+      "voz": "Una. En la skill no se guardan contraseñas ni datos de clientes. Una carpeta de proyecto se puede acabar compartiendo."
+    },
+    {
+      "id": "dos",
+      "voz": "Dos. Los datos que pegas en cada encargo salen de tu ordenador hacia Anthropic. En planes personales, Free, Pro, Max o Ultra, si tienes activado ayudar a mejorar los modelos, se pueden usar para entrenar y se guardan 5 años. Si lo desactivas, 30 días. En planes de empresa o por API, por defecto no se entrena con ellos. Excepción: lo que envíes como comentario con /feedback se guarda 5 años. Mi consejo: pega solo lo necesario. Para presupuestar un baño no hace falta el DNI."
+    },
+    {
+      "id": "tres",
+      "voz": "Tres. Mira si la cabecera pone allowed-tools. Esas herramientas se usan sin pedirte permiso, en principio hasta tu siguiente mensaje. Excepciones: tus reglas de bloquear o preguntar siguen mandando, y tu empresa puede anularlo. Las que no estén en la lista siguen tus permisos de siempre. Para un presupuesto, no la pongas."
+    },
+    {
+      "id": "cuatro",
+      "voz": "Cuatro. Una skill puede llevar órdenes con un signo de exclamación que se ejecutan al cargarla, antes de que Claude lea el resultado. Pasan por controles de permisos, pero tú búscalas igual. Y si la skill no es tuya, abre todos sus archivos."
+    },
+    {
+      "id": "cinco",
+      "voz": "Cinco. Aunque la escriba Claude, léela entera. Y revisa cada presupuesto antes de enviarlo. Que la skill ordene bien no significa que acierte. La firma es tuya."
+    },
+    {
+      "id": "resumen",
+      "voz": "En resumen: crearla es fácil; saber qué hace y qué datos le das es lo que te protege. Reduce riesgos, no los borra."
+    },
+    {
+      "id": "auditoria",
+      "voz": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+    },
+    {
+      "id": "avance",
+      "voz": "En el siguiente episodio, la cara oscura: cómo te pueden atacar con una skill. Sígueme para no perdértelo."
+    }
+  ],
+  "bloques": [
+    {
+      "tipo": "intro",
+      "desde": "arranque"
+    },
+    {
+      "tipo": "ep16w_gancho",
+      "desde": "gancho"
+    },
+    {
+      "tipo": "ep16w_caminos",
+      "desde": "caminos"
+    },
+    {
+      "tipo": "ep16w_reglas",
+      "desde": "reglas"
+    },
+    {
+      "tipo": "ep16w_cambias",
+      "desde": "cambias"
+    },
+    {
+      "tipo": "ep16w_casco",
+      "desde": "casco"
+    },
+    {
+      "tipo": "ep16w_dos",
+      "desde": "dos"
+    },
+    {
+      "tipo": "ep16w_tres",
+      "desde": "tres"
+    },
+    {
+      "tipo": "ep16w_cuatro",
+      "desde": "cuatro"
+    },
+    {
+      "tipo": "ep16w_cinco",
+      "desde": "cinco"
+    },
+    {
+      "tipo": "ep16w_resumen",
+      "desde": "resumen"
+    },
+    {
+      "tipo": "ep16v_cta",
+      "desde": "auditoria"
+    },
+    {
+      "tipo": "ep16v_avance",
+      "desde": "avance"
+    }
+  ],
+  "motion_blur": {
+    "samples": 10,
+    "shutterAngle": 360
   },
-  {
-   "escena": "dos",
-   "palabra": "DNI."
-  },
-  {
-   "escena": "tres",
-   "palabra": "permiso,"
-  },
-  {
-   "escena": "tres",
-   "palabra": "pongas."
-  },
-  {
-   "escena": "cuatro",
-   "palabra": "exclamación"
-  },
-  {
-   "escena": "cuatro",
-   "palabra": "archivos."
-  },
-  {
-   "escena": "cinco",
-   "palabra": "tuya."
-  },
-  {
-   "escena": "resumen",
-   "palabra": "borra."
-  },
-  {
-   "escena": "auditoria",
-   "palabra": "AUDITORIA"
-  }
- ],
- "escenas": [
-  {
-   "id": "arranque",
-   "voz": "Episodio 16 de 50. Máster de Claude Code. Parte 2."
-  },
-  {
-   "id": "gancho",
-   "voz": "Una skill de presupuestos parece lo más inofensivo del mundo. Pero según lo que lleve dentro, puede hacer cosas en tu ordenador sin pedirte permiso. Antes de que te pase, te enseño dónde mirar. Primero, los atajos para crearla. Después, el casco."
-  },
-  {
-   "id": "caminos",
-   "voz": "¿Te da pereza escribirla? Tienes tres caminos. A mano. Pidiéndoselo a Claude: cuéntale cómo haces tus presupuestos y que te la redacte. O con skill-creator, el complemento oficial de Anthropic. Se instala aparte, y además te ayuda a ponerla a prueba."
-  },
-  {
-   "id": "reglas",
-   "voz": "Cinco reglas para que quede fina. Una tarea por skill. Descripción concreta. Un buen ejemplo dentro. Lo que nunca cambia, en una plantilla. Y menos de 500 líneas. Ojo: es una recomendación, no un muro. Si te pasas, mueve el detalle a otros archivos."
-  },
-  {
-   "id": "cambias",
-   "voz": "¿Cambias la skill a mitad de conversación? Lo que Claude ya cargó no se relee solo. Vuelve a llamarla y comprueba que usa la versión nueva."
-  },
-  {
-   "id": "casco",
-   "voz": "Y ahora, casco de seguridad."
-  },
-  {
-   "id": "una",
-   "voz": "Una. En la skill no se guardan contraseñas ni datos de clientes. Una carpeta de proyecto se puede acabar compartiendo."
-  },
-  {
-   "id": "dos",
-   "voz": "Dos. Los datos que pegas en cada encargo salen de tu ordenador hacia Anthropic. En planes personales, Free, Pro, Max o Ultra, si tienes activado ayudar a mejorar los modelos, se pueden usar para entrenar y se guardan 5 años. Si lo desactivas, 30 días. En planes de empresa o por API, por defecto no se entrena con ellos. Excepción: lo que envíes como comentario con /feedback se guarda 5 años. Mi consejo: pega solo lo necesario. Para presupuestar un baño no hace falta el DNI."
-  },
-  {
-   "id": "tres",
-   "voz": "Tres. Mira si la cabecera pone allowed-tools. Esas herramientas se usan sin pedirte permiso, en principio hasta tu siguiente mensaje. Excepciones: tus reglas de bloquear o preguntar siguen mandando, y tu empresa puede anularlo. Las que no estén en la lista siguen tus permisos de siempre. Para un presupuesto, no la pongas."
-  },
-  {
-   "id": "cuatro",
-   "voz": "Cuatro. Una skill puede llevar órdenes con un signo de exclamación que se ejecutan al cargarla, antes de que Claude lea el resultado. Pasan por controles de permisos, pero tú búscalas igual. Y si la skill no es tuya, abre todos sus archivos."
-  },
-  {
-   "id": "cinco",
-   "voz": "Cinco. Aunque la escriba Claude, léela entera. Y revisa cada presupuesto antes de enviarlo. Que la skill ordene bien no significa que acierte. La firma es tuya."
-  },
-  {
-   "id": "resumen",
-   "voz": "En resumen: crearla es fácil; saber qué hace y qué datos le das es lo que te protege. Reduce riesgos, no los borra."
-  },
-  {
-   "id": "auditoria",
-   "voz": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
-  },
-  {
-   "id": "avance",
-   "voz": "En el siguiente episodio, la cara oscura: cómo te pueden atacar con una skill. Sígueme para no perdértelo."
-  }
- ],
- "bloques": [
-  {
-   "tipo": "ep16b_gancho",
-   "desde": "arranque"
-  },
-  {
-   "tipo": "ep16b_caminos",
-   "desde": "caminos",
-   "transicion": "izq"
-  },
-  {
-   "tipo": "ep16b_reglas",
-   "desde": "reglas",
-   "transicion": "arriba"
-  },
-  {
-   "tipo": "ep16b_cambias",
-   "desde": "cambias",
-   "transicion": "izq"
-  },
-  {
-   "tipo": "ep16b_casco",
-   "desde": "casco",
-   "transicion": "arriba"
-  },
-  {
-   "tipo": "ep16b_una",
-   "desde": "una",
-   "transicion": "izq"
-  },
-  {
-   "tipo": "ep16b_dos",
-   "desde": "dos",
-   "transicion": "arriba"
-  },
-  {
-   "tipo": "ep16b_tres",
-   "desde": "tres",
-   "transicion": "izq"
-  },
-  {
-   "tipo": "ep16b_cuatro",
-   "desde": "cuatro",
-   "transicion": "arriba"
-  },
-  {
-   "tipo": "ep16b_cinco",
-   "desde": "cinco",
-   "transicion": "izq"
-  },
-  {
-   "tipo": "ep16b_resumen",
-   "desde": "resumen",
-   "transicion": "arriba"
-  },
-  {
-   "tipo": "ep16a_cta",
-   "desde": "auditoria",
-   "transicion": "arriba"
-  },
-  {
-   "tipo": "ep16b_avance",
-   "desde": "avance",
-   "transicion": "izq"
-  }
- ],
- "motion_blur": {
-  "samples": 10,
-  "shutterAngle": 360
- },
- "sfx_cortes": [
-  "01 Woosh - transiciones/Woosh rapido 24.wav",
-  "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
-  "01 Woosh - transiciones/Woosh rapido 33.wav",
-  "01 Woosh - transiciones/SWHOOSH.wav",
-  "01 Woosh - transiciones/Woosh rapido 40.wav",
-  "01 Woosh - transiciones/Woosh Effect 6.wav",
-  "01 Woosh - transiciones/Woosh rapido 30.wav",
-  "01 Woosh - transiciones/VS_Short Whoosh 1.wav"
- ],
- "fps": 50
+  "sfx_cortes": [
+    "01 Woosh - transiciones/Woosh rapido 24.wav",
+    "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
+    "01 Woosh - transiciones/Woosh rapido 33.wav",
+    "01 Woosh - transiciones/SWHOOSH.wav",
+    "01 Woosh - transiciones/Woosh rapido 40.wav",
+    "01 Woosh - transiciones/Woosh Effect 6.wav",
+    "01 Woosh - transiciones/Woosh rapido 30.wav",
+    "01 Woosh - transiciones/VS_Short Whoosh 1.wav"
+  ],
+  "fps": 50
 }

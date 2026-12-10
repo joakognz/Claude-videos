@@ -8,7 +8,7 @@ import { Img, staticFile } from "remotion";
 import { Escena } from "../componentes/Escena";
 import { Logo } from "../componentes/Logo";
 import { GEO_REJILLA, Rejilla, olaEntrada, posCasilla } from "../componentes/Rejilla";
-import { Etiqueta } from "../componentes/Sello";
+import { Etiqueta, Sello } from "../componentes/Sello";
 import { C, EASE, EASE_OUT, TITULO, clamp01, rand, ramp, sp, vis } from "../nucleo";
 import type { Evento, Linea, Toma } from "../nucleo";
 import { lib } from "../sfx";
@@ -29,7 +29,15 @@ const tiempos = (L: Linea, ep: EpisodioMaster) => {
   const enciende = L.en(id, String(ep.episodio));
   const titulo = L.en(id, ep.serie.split(" ")[0]);
   const deshace = Math.max(enciende + 0.65, titulo - 0.55);
-  return { enciende, titulo, deshace };
+  let parte: number | null = null;
+  if (ep.parte) {
+    try {
+      parte = L.en(id, "Parte");
+    } catch {
+      parte = null;
+    }
+  }
+  return { enciende, titulo, deshace, parte };
 };
 
 /** Partículas: 4 por casilla, cada una con un destino dentro del título. */
@@ -59,7 +67,7 @@ const PARTICULAS = (() => {
 })();
 
 export const Intro: React.FC<BloqueProps> = ({ t, ep, L }) => {
-  const { enciende, titulo, deshace } = tiempos(L, ep);
+  const { enciende, titulo, deshace, parte } = tiempos(L, ep);
   const actual = posCasilla(G, ep.episodio);
   const tomas: Toma[] = [
     { t: -1, x: 540, y: 1060, z: 0.94 },
@@ -108,6 +116,7 @@ export const Intro: React.FC<BloqueProps> = ({ t, ep, L }) => {
       <TextoPixel src={ep.logos.claude_code_texto} t={t} at={titulo + 0.05} />
       <Logo src={ep.logos.claude_code} x={TIT.mascota.x} y={TIT.mascota.y} w={TIT.mascota.w} t={t} at={titulo + 0.14} sombra={false} />
       <Serie texto={ep.serie} t={t} at={titulo + 0.2} />
+      {parte !== null && <Sello texto={`PARTE ${ep.parte}`} x={540} y={1380} t={t} at={parte} size={60} rot={-4} />}
     </Escena>
   );
 };
