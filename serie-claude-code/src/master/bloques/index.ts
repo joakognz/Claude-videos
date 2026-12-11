@@ -46,6 +46,7 @@ import { Gancho16b, eventosGancho16b } from "./ep16/Gancho16b";
 import { Gancho17, eventosGancho17 } from "./ep17/Gancho17";
 import { Invisibles17, Promesa17, Rebobina17, Script17, eventosInvisibles17, eventosPromesa17, eventosRebobina17, eventosScript17 } from "./ep17/Historia17";
 import { Gancho18, eventosGancho18 } from "./ep18/Gancho18";
+import { Gancho17o, Caso17o, Promesa17o, Funciona17o, Rebobina17o, Nombre17o, Descripcion17o, Invisibles17o, Script17o, Dato17o, Gafas17o, H1_17o, H2_17o, H3_17o, Lucia17o, Resumen17o, Avance17o, eventosGancho17o, eventosCaso17o, eventosPromesa17o, eventosFunciona17o, eventosRebobina17o, eventosNombre17o, eventosDescripcion17o, eventosInvisibles17o, eventosScript17o, eventosDato17o, eventosGafas17o, eventosH1_17o, eventosH2_17o, eventosH3_17o, eventosLucia17o, eventosResumen17o, eventosAvance17o } from "./ep17o/Ep17o";
 import { Caminos16w, Cambias16w, Casco16w, Cinco16w, Cuatro16w, Dos16w, Gancho16w, Reglas16w, Resumen16w, Tres16w, eventosCaminos16w, eventosCambias16w, eventosCasco16w, eventosCinco16w, eventosCuatro16w, eventosDos16w, eventosGancho16w, eventosReglas16w, eventosResumen16w, eventosTres16w } from "./ep16v/Parte2_16v";
 import { Atajo16v, Avance16v, Cta16v, Gancho16v, Hoy16v, Paso1_16v, Paso2_16v, Paso3_16v, Paso4_16v, Resumen16v, Seguridad16v, eventosAtajo16v, eventosAvance16v, eventosCta16v, eventosGancho16v, eventosHoy16v, eventosPaso1_16v, eventosPaso2_16v, eventosPaso3_16v, eventosPaso4_16v, eventosResumen16v, eventosSeguridad16v } from "./ep16v/Ep16v";
 import { Avance18, Extra18, Llaves18, Noticia18, Paso1_18, Paso2_18, Paso3_18, Paso4_18, Repo18, eventosAvance18, eventosExtra18, eventosLlaves18, eventosNoticia18, eventosPaso1_18, eventosPaso2_18, eventosPaso3_18, eventosPaso4_18, eventosRepo18 } from "./ep18/Cuerpo18";
@@ -168,6 +169,23 @@ export const BLOQUES: Record<string, DefBloque> = {
   ep16v_resumen: { Componente: Resumen16v, eventos: eventosResumen16v },
   ep16v_cta: { Componente: Cta16v, eventos: eventosCta16v },
   ep16v_avance: { Componente: Avance16v, eventos: eventosAvance16v },
+  ep17o_gancho: { Componente: Gancho17o, eventos: eventosGancho17o },
+  ep17o_caso: { Componente: Caso17o, eventos: eventosCaso17o },
+  ep17o_promesa: { Componente: Promesa17o, eventos: eventosPromesa17o },
+  ep17o_funciona: { Componente: Funciona17o, eventos: eventosFunciona17o },
+  ep17o_rebobina: { Componente: Rebobina17o, eventos: eventosRebobina17o },
+  ep17o_nombre: { Componente: Nombre17o, eventos: eventosNombre17o },
+  ep17o_descripcion: { Componente: Descripcion17o, eventos: eventosDescripcion17o },
+  ep17o_invisibles: { Componente: Invisibles17o, eventos: eventosInvisibles17o },
+  ep17o_script: { Componente: Script17o, eventos: eventosScript17o },
+  ep17o_dato: { Componente: Dato17o, eventos: eventosDato17o },
+  ep17o_gafas: { Componente: Gafas17o, eventos: eventosGafas17o },
+  ep17o_h1: { Componente: H1_17o, eventos: eventosH1_17o },
+  ep17o_h2: { Componente: H2_17o, eventos: eventosH2_17o },
+  ep17o_h3: { Componente: H3_17o, eventos: eventosH3_17o },
+  ep17o_lucia: { Componente: Lucia17o, eventos: eventosLucia17o },
+  ep17o_resumen: { Componente: Resumen17o, eventos: eventosResumen17o },
+  ep17o_avance: { Componente: Avance17o, eventos: eventosAvance17o },
   ep16w_gancho: { Componente: Gancho16w, eventos: eventosGancho16w },
   ep16w_caminos: { Componente: Caminos16w, eventos: eventosCaminos16w },
   ep16w_reglas: { Componente: Reglas16w, eventos: eventosReglas16w },

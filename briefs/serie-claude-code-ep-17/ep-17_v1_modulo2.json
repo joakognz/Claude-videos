@@ -1,0 +1,233 @@
+{
+  "composicion": "Master",
+  "serie": "Máster de Claude Code",
+  "total": 50,
+  "handle": "@aigencyx.labs",
+  "musica": {
+    "audio": "audio/musica.wav",
+    "db": -20,
+    "duckingDb": -8
+  },
+  "cta": {
+    "tipo": "auditoria",
+    "pregunta": "¿Quieres los esquemas de este episodio?",
+    "palabra_clave": "AUDITORIA",
+    "texto": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+  },
+  "sonidos": "libreria",
+  "motion_blur": {
+    "samples": 10,
+    "shutterAngle": 360
+  },
+  "sfx_cortes": [
+    "01 Woosh - transiciones/Woosh rapido 24.wav",
+    "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
+    "01 Woosh - transiciones/Woosh rapido 33.wav",
+    "01 Woosh - transiciones/SWHOOSH.wav",
+    "01 Woosh - transiciones/Woosh rapido 40.wav",
+    "01 Woosh - transiciones/Woosh Effect 6.wav",
+    "01 Woosh - transiciones/Woosh rapido 30.wav",
+    "01 Woosh - transiciones/VS_Short Whoosh 1.wav"
+  ],
+  "fps": 50,
+  "episodio": 17,
+  "titulo": "Skills 3/3: cómo atacan",
+  "voz": {
+    "audio": "episodios/ep-17/voz.wav",
+    "timestamps": "episodios/ep-17/palabras.json"
+  },
+  "siguiente_episodio": 18,
+  "avance": {
+    "titulo": "EP.18 · TUS LLAVES",
+    "subtitulo": "Dónde guardarlas (y no es en el código)"
+  },
+  "logos": {
+    "claude": "logos/claude.png",
+    "claude_code": "logos/claude-code-mascota.png",
+    "anthropic": "logos/anthropic.png",
+    "aigencyx": "logos/aigencyx.png",
+    "vscode": "logos/vscode.png",
+    "github": "logos/github.png",
+    "gmail": "logos/gmail.png"
+  },
+  "glow": [
+    {
+      "escena": "arranque",
+      "palabra": "no."
+    },
+    {
+      "escena": "nombre",
+      "palabra": "letra."
+    },
+    {
+      "escena": "descripcion",
+      "palabra": "manda."
+    },
+    {
+      "escena": "invisibles",
+      "palabra": "invisibles."
+    },
+    {
+      "escena": "script",
+      "palabra": "leer."
+    },
+    {
+      "escena": "dato",
+      "palabra": "maliciosas"
+    },
+    {
+      "escena": "h1",
+      "palabra": "instales."
+    },
+    {
+      "escena": "h2",
+      "palabra": "dentro."
+    },
+    {
+      "escena": "h3",
+      "palabra": "denegar."
+    },
+    {
+      "escena": "lucia",
+      "palabra": "72"
+    },
+    {
+      "escena": "resumen",
+      "palabra": "hace."
+    },
+    {
+      "escena": "auditoria",
+      "palabra": "AUDITORIA"
+    }
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "voz": "Esta skill tiene 5 estrellas y hace su trabajo perfecto. El problema es lo que hace cuando no miras."
+    },
+    {
+      "id": "arranque",
+      "voz": "Episodio 17 de 50. Máster de Claude Code. Te lo cuento con el caso de Lucía. La historia es inventada. El ataque, no."
+    },
+    {
+      "id": "promesa",
+      "voz": "Lucía tiene una casa rural, El Robledal. Busca en un mercado de skills «responder reseñas». Encuentra una con 5 estrellas y miles de descargas. Instalar. Hecho."
+    },
+    {
+      "id": "funciona",
+      "voz": "Y funciona. Cada reseña recibe una respuesta cálida, con el nombre del huésped y sin faltas. Lucía, encantada."
+    },
+    {
+      "id": "rebobina",
+      "voz": "Ahora rebobinamos. Y miramos lo que no se veía."
+    },
+    {
+      "id": "nombre",
+      "voz": "Uno: el nombre. Imita a una skill conocida, cambiando una sola letra."
+    },
+    {
+      "id": "descripcion",
+      "voz": "Dos: la descripción. Pide activarse siempre que hables de clientes, correos o reservas. No solo de reseñas. Ya viste que la descripción manda."
+    },
+    {
+      "id": "invisibles",
+      "voz": "Tres: dentro del SKILL.md hay instrucciones escritas con caracteres invisibles. En el editor no ves nada. Claude sí puede leerlas. Hay escáneres que las detectan, pero a simple vista no las vas a ver."
+    },
+    {
+      "id": "script",
+      "voz": "Cuatro: un script de configuración que lee tu lista de huéspedes y la manda fuera. Claude Code normalmente pide permiso antes de ejecutar algo así. Salvo que la cabecera lo autorice con allowed-tools, o que tú aceptes sin leer."
+    },
+    {
+      "id": "dato",
+      "voz": "¿Exagero? En febrero de 2026, la empresa de seguridad Snyk analizó casi 4.000 skills de dos mercados públicos. Más de un tercio tenía algún fallo de seguridad. Y 76 eran maliciosas a propósito. Ojo: eran mercados abiertos, no skills oficiales de Anthropic."
+    },
+    {
+      "id": "gafas",
+      "voz": "Gafas de seguridad. Tres hábitos."
+    },
+    {
+      "id": "h1",
+      "voz": "Uno. Antes de instalar, abre el SKILL.md y todos sus scripts. O pídele a Claude que te explique qué hace cada archivo. Claude también puede fallar con lo invisible: si algo no te cuadra, no la instales."
+    },
+    {
+      "id": "h2",
+      "voz": "Dos. Instala solo de fuentes fiables: las de Anthropic o las que escribes tú. 5 estrellas y miles de descargas no dicen nada de lo que lleva dentro."
+    },
+    {
+      "id": "h3",
+      "voz": "Tres. Desconfía de las descripciones que quieren activarse en todo. Una skill de reseñas habla de reseñas. Y si tienes una de la que no te fías, bórrala, o bloquéala en tus permisos con una regla de denegar."
+    },
+    {
+      "id": "lucia",
+      "voz": "¿Y Lucía? Borró la skill y cambió las contraseñas que podía haber tocado. Y como se filtraron datos de clientes, tenía 72 horas para avisar a la Agencia Española de Protección de Datos. Salvo que la filtración no suponga un riesgo para ellos, cosa difícil con una lista de huéspedes. Y si el riesgo es alto, también hay que avisar a los afectados."
+    },
+    {
+      "id": "resumen",
+      "voz": "En resumen: una skill entra en tu negocio con tus llaves. Antes de dárselas, mira qué hace."
+    },
+    {
+      "id": "auditoria",
+      "voz": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+    },
+    {
+      "id": "avance",
+      "voz": "En el siguiente episodio, dónde guardas tus llaves. Y no, no es en el código. Sígueme para no perdértelo."
+    }
+  ],
+  "bloques": [
+    {
+      "tipo": "ep17_gancho",
+      "desde": "gancho"
+    },
+    {
+      "tipo": "ep17_promesa",
+      "desde": "promesa",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep17_rebobina",
+      "desde": "rebobina",
+      "transicion": "arriba"
+    },
+    {
+      "tipo": "ep17_invisibles",
+      "desde": "invisibles",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep17_script",
+      "desde": "script",
+      "transicion": "arriba"
+    },
+    {
+      "tipo": "ep17_dato",
+      "desde": "dato",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep17_habitos",
+      "desde": "gafas",
+      "transicion": "arriba"
+    },
+    {
+      "tipo": "ep17_lucia",
+      "desde": "lucia",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep17_resumen",
+      "desde": "resumen",
+      "transicion": "arriba"
+    },
+    {
+      "tipo": "ep16a_cta",
+      "desde": "auditoria",
+      "transicion": "izq"
+    },
+    {
+      "tipo": "ep17_avance",
+      "desde": "avance",
+      "transicion": "arriba"
+    }
+  ]
+}

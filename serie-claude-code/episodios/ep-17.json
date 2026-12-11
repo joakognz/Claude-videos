@@ -12,7 +12,15 @@
     "tipo": "auditoria",
     "pregunta": "¿Quieres los esquemas de este episodio?",
     "palabra_clave": "AUDITORIA",
-    "texto": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos."
+    "texto": "¿Quieres los esquemas de este episodio? Comenta AUDITORIA y te respondo con el enlace. Lo tienes siempre en el link de mi bio. Y si tienes un negocio, te preparamos una auditoría para optimizar tus procesos.",
+    "sello": {
+      "texto": "AUDITORÍA PARA TU NEGOCIO",
+      "en": "negocio,"
+    },
+    "remate": {
+      "texto": "Optimiza tus procesos",
+      "en": "optimizar"
+    }
   },
   "sonidos": "libreria",
   "motion_blur": {
@@ -29,7 +37,7 @@
     "01 Woosh - transiciones/Woosh rapido 30.wav",
     "01 Woosh - transiciones/VS_Short Whoosh 1.wav"
   ],
-  "fps": 50,
+  "fps": 30,
   "episodio": 17,
   "titulo": "Skills 3/3: cómo atacan",
   "voz": {
@@ -48,58 +56,9 @@
     "aigencyx": "logos/aigencyx.png",
     "vscode": "logos/vscode.png",
     "github": "logos/github.png",
-    "gmail": "logos/gmail.png"
+    "gmail": "logos/gmail.png",
+    "claude_code_texto": "logos/claude-code-pixel.png"
   },
-  "glow": [
-    {
-      "escena": "arranque",
-      "palabra": "no."
-    },
-    {
-      "escena": "nombre",
-      "palabra": "letra."
-    },
-    {
-      "escena": "descripcion",
-      "palabra": "manda."
-    },
-    {
-      "escena": "invisibles",
-      "palabra": "invisibles."
-    },
-    {
-      "escena": "script",
-      "palabra": "leer."
-    },
-    {
-      "escena": "dato",
-      "palabra": "maliciosas"
-    },
-    {
-      "escena": "h1",
-      "palabra": "instales."
-    },
-    {
-      "escena": "h2",
-      "palabra": "dentro."
-    },
-    {
-      "escena": "h3",
-      "palabra": "denegar."
-    },
-    {
-      "escena": "lucia",
-      "palabra": "72"
-    },
-    {
-      "escena": "resumen",
-      "palabra": "hace."
-    },
-    {
-      "escena": "auditoria",
-      "palabra": "AUDITORIA"
-    }
-  ],
   "escenas": [
     {
       "id": "gancho",
@@ -107,7 +66,11 @@
     },
     {
       "id": "arranque",
-      "voz": "Episodio 17 de 50. Máster de Claude Code. Te lo cuento con el caso de Lucía. La historia es inventada. El ataque, no."
+      "voz": "Episodio 17 de 50. Máster de Claude Code."
+    },
+    {
+      "id": "caso",
+      "voz": "Te lo cuento con el caso de Lucía. La historia es inventada. El ataque, no."
     },
     {
       "id": "promesa",
@@ -176,58 +139,80 @@
   ],
   "bloques": [
     {
-      "tipo": "ep17_gancho",
+      "tipo": "ep17o_gancho",
       "desde": "gancho"
     },
     {
-      "tipo": "ep17_promesa",
-      "desde": "promesa",
-      "transicion": "izq"
+      "tipo": "intro",
+      "desde": "arranque"
     },
     {
-      "tipo": "ep17_rebobina",
-      "desde": "rebobina",
-      "transicion": "arriba"
+      "tipo": "ep17o_caso",
+      "desde": "caso"
     },
     {
-      "tipo": "ep17_invisibles",
-      "desde": "invisibles",
-      "transicion": "izq"
+      "tipo": "ep17o_promesa",
+      "desde": "promesa"
     },
     {
-      "tipo": "ep17_script",
-      "desde": "script",
-      "transicion": "arriba"
+      "tipo": "ep17o_funciona",
+      "desde": "funciona"
     },
     {
-      "tipo": "ep17_dato",
-      "desde": "dato",
-      "transicion": "izq"
+      "tipo": "ep17o_rebobina",
+      "desde": "rebobina"
     },
     {
-      "tipo": "ep17_habitos",
-      "desde": "gafas",
-      "transicion": "arriba"
+      "tipo": "ep17o_nombre",
+      "desde": "nombre"
     },
     {
-      "tipo": "ep17_lucia",
-      "desde": "lucia",
-      "transicion": "izq"
+      "tipo": "ep17o_descripcion",
+      "desde": "descripcion"
     },
     {
-      "tipo": "ep17_resumen",
-      "desde": "resumen",
-      "transicion": "arriba"
+      "tipo": "ep17o_invisibles",
+      "desde": "invisibles"
     },
     {
-      "tipo": "ep16a_cta",
-      "desde": "auditoria",
-      "transicion": "izq"
+      "tipo": "ep17o_script",
+      "desde": "script"
     },
     {
-      "tipo": "ep17_avance",
-      "desde": "avance",
-      "transicion": "arriba"
+      "tipo": "ep17o_dato",
+      "desde": "dato"
+    },
+    {
+      "tipo": "ep17o_gafas",
+      "desde": "gafas"
+    },
+    {
+      "tipo": "ep17o_h1",
+      "desde": "h1"
+    },
+    {
+      "tipo": "ep17o_h2",
+      "desde": "h2"
+    },
+    {
+      "tipo": "ep17o_h3",
+      "desde": "h3"
+    },
+    {
+      "tipo": "ep17o_lucia",
+      "desde": "lucia"
+    },
+    {
+      "tipo": "ep17o_resumen",
+      "desde": "resumen"
+    },
+    {
+      "tipo": "ep16v_cta",
+      "desde": "auditoria"
+    },
+    {
+      "tipo": "ep17o_avance",
+      "desde": "avance"
     }
   ]
 }
