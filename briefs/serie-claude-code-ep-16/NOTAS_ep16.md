@@ -131,3 +131,11 @@ Antes de grabar, repasar los plazos de datos: pueden cambiar.
   (164,7 s). Se conservaron los tiempos por palabra de antes para no desincronizar los trozos ya renderizados.
   Render final `entregas/serie-claude-code-ep-16.mp4`: -14,0 LUFS, pico -1,5 dBTP, hueco máx. 1,33 s; el único punto
   rojo es la palabra resaltada fuera de su bloque por centésimas (conocido).
+
+## Parte 2 rehecha · 11 dic 2026
+- El usuario pidió lo mismo con la parte 2, con la voz que ya había (`ep-16-p2_montaje.mp3`). Bloques nuevos en
+  `src/master/bloques/ep16v/Parte2_16v.tsx` (`ep16w_*`); CTA y avance reutilizan `ep16v_cta` y `ep16v_avance`.
+  `Intro.tsx` enseña un sello «PARTE N» cuando el JSON tiene `parte` y la voz dice «Parte».
+- `episodios/ep-16-p2.json` ahora apunta a los bloques nuevos; el JSON antiguo queda en
+  `briefs/serie-claude-code-ep-16/ep-16-p2_v1_modulo2.json` y el vídeo antiguo en `entregas/…-p2_v1_modulo2.mp4`.
+- Render final `entregas/serie-claude-code-ep-16-p2.mp4`: -14,0 LUFS, pico -1,7 dBTP, hueco máx. 0,67 s.
