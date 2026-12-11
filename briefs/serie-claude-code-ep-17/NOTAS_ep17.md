@@ -102,3 +102,12 @@ verificados que la v1. La v1 queda guardada.
 - Imagen nueva del gancho: estrellas que saltan, reseñas, sello PERFECTO; «EL PROBLEMA» con gafas que miran a otro
   lado; la ficha se da la vuelta y la pantalla se cierra como un párpado; se abre a la rejilla; casa de Lucía.
 - Render final `entregas/serie-claude-code-ep-17.mp4`: QA todo en verde (-14,0 LUFS, pico -1,8 dBTP, hueco máx. 1,17 s).
+
+## Rehecho con el estilo del principio · 11 dic 2026
+- El usuario: el estilo del módulo 2 no le funciona; quiere el tipo de vídeo de los primeros episodios, a 30 fps, con
+  las animaciones antiguas y motion blur. Misma voz (gancho v3).
+- La escena `arranque` se partió en `arranque` («Episodio 17 de 50. Máster de Claude Code.») y `caso` (el resto), para
+  que la cuadrícula común (`intro`) dure solo lo suyo. Bloques `ep17o_*` en `src/master/bloques/ep17o/Ep17o.tsx`; el
+  CTA es `ep16v_cta`.
+- Render `entregas/serie-claude-code-ep-17.mp4` (30 fps): QA todo en verde (-14,0 LUFS, -1,8 dBTP, hueco máx. 0,83 s).
+  El anterior queda como `…-ep-17_v1_modulo2.mp4`.

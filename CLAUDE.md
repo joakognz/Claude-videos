@@ -39,7 +39,7 @@ Este archivo cuenta lo que vive en el repositorio.
 | 14 Ganó Seguridad: así será el módulo 2 | — | `episodios/ep-14.json` · `entregas/serie-claude-code-ep-14.mp4` · `briefs/serie-claude-code-ep-14/` (50 fps) |
 | 15 Skills 1/3 · Qué son | — | `episodios/ep-15.json` · `entregas/serie-claude-code-ep-15.mp4` · `briefs/serie-claude-code-ep-15/` (50 fps, glow) |
 | 16 Skills 2/3 · Cómo se crean | — | **Rehecho en estilo EP.1–13 a 50 fps con blur:** parte 1 nueva (v3) `episodios/ep-16.json` · `entregas/serie-claude-code-ep-16.mp4`; parte 2 (misma voz, montaje nuevo) `episodios/ep-16-p2.json` · `entregas/serie-claude-code-ep-16-p2.mp4`. Lo antiguo: `ep-16-p1.json`, `-p1.mp4`, `-p2_v1_modulo2.mp4` y `briefs/serie-claude-code-ep-16/ep-16-p2_v1_modulo2.json` |
-| 17 Skills 3/3 · Cómo atacan | — | `episodios/ep-17.json` · `entregas/serie-claude-code-ep-17.mp4` · `briefs/serie-claude-code-ep-17/` (gancho v3) |
+| 17 Skills 3/3 · Cómo atacan | — | **Rehecho con el estilo de los primeros episodios (Sora, 30 fps con motion blur, bloques `ep17o_*`):** `episodios/ep-17.json` · `entregas/serie-claude-code-ep-17.mp4`. Lo antiguo (estilo módulo 2): `briefs/serie-claude-code-ep-17/ep-17_v1_modulo2.json` y `entregas/serie-claude-code-ep-17_v1_modulo2.mp4` |
 | 18 Tus llaves | — | `episodios/ep-18.json` · `entregas/serie-claude-code-ep-18.mp4` · `briefs/serie-claude-code-ep-18/` |
 | 19–25 Módulo 2 · Ciberseguridad | — | plan en `briefs/serie-claude-code-modulo-2.md` · una carpeta por episodio en `briefs/` |
 
@@ -110,7 +110,13 @@ cp out/claude-code-ep-NN.mp4 ../entregas/serie-claude-code-ep-NN.mp4
   (código en papel con líneas resaltadas) y `Plataforma` (logo del usuario o su nombre si falta). Las palabras con
   glow de los subtítulos van en la lista `glow` del JSON (`{escena, palabra, n}`).
 
-### Estilo del módulo 2 (desde el EP.14, lo pidió el usuario)
+### Vuelta al estilo del principio (decisión del usuario, 11 dic 2026)
+Los vídeos con el estilo del módulo 2 no le funcionaron en Instagram. Desde el EP.16 se vuelve al **tipo de vídeo de
+los EP.1–13**: letra Sora, piezas grandes y limpias (Sello, Etiqueta, Rotulo, Chip, Pieza, ventanas recreadas), una idea
+cada vez, la cuadrícula `intro` al decir el episodio, **30 fps y con motion blur**. Modelo: `bloques/ep17o/Ep17o.tsx`
+(y `bloques/ep16v/`, piezas en `ep16v/comun16v.tsx`). Los sonidos siguen saliendo de su librería.
+
+### Estilo del módulo 2 (desde el EP.14, lo pidió el usuario; sustituido por el de arriba)
 - Movimiento con slide left / slide up / fade / zoom y curvas que arrancan y frenan suave (`src/master/componentes/Mov.tsx`),
   y transición `slide` entre bloques (`bloques[].transicion` en el JSON).
 - **Motion blur siempre, bastante fuerte:** `"fps": 50` y `"motion_blur": {"samples": 10, "shutterAngle": 360}` en el JSON (la plantilla acepta cualquier fps; por defecto 30). Para
