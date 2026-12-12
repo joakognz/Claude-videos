@@ -111,3 +111,5 @@ verificados que la v1. La v1 queda guardada.
   CTA es `ep16v_cta`.
 - Render `entregas/serie-claude-code-ep-17.mp4` (30 fps): QA todo en verde (-14,0 LUFS, -1,8 dBTP, hueco máx. 0,83 s).
   El anterior queda como `…-ep-17_v1_modulo2.mp4`.
+- 12 dic: el usuario aclara que el estilo del principio es **sin motion blur**. Re-render a 30 fps sin `motion_blur`
+  (QA todo en verde). Sustituye al del 11 dic.

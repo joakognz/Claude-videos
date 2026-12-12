@@ -23,10 +23,6 @@
     }
   },
   "sonidos": "libreria",
-  "motion_blur": {
-    "samples": 10,
-    "shutterAngle": 360
-  },
   "sfx_cortes": [
     "01 Woosh - transiciones/Woosh rapido 24.wav",
     "01 Woosh - transiciones/VS_Short Whoosh 4.wav",
